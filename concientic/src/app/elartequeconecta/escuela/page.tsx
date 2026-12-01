@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { PaginaCurso } from "../_paginas/pagina-curso";
-import { escuelaHtmlB64 } from "../_paginas/escuela.html";
+import { CuerpoEscuela } from "./cuerpo-escuela";
 
 export const metadata: Metadata = {
   title: "Escuela de Macramé: aprende y emprende · 30% por Navidad",
@@ -20,5 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function EscuelaPage() {
-  return <PaginaCurso htmlB64={escuelaHtmlB64} />;
+  return (
+    <PaginaCurso>
+      <CuerpoEscuela />
+    </PaginaCurso>
+  );
 }

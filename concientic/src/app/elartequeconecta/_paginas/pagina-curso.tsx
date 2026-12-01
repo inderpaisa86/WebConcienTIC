@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { type ReactNode, useEffect, useRef } from "react";
 
 import { paginaCssB64 } from "./estilos";
 
@@ -15,10 +15,12 @@ function decode(b64: string): string {
 }
 
 type PaginaCursoProps = {
-  /** HTML del <body> del diseño original, codificado en base64. */
-  htmlB64: string;
+  /** HTML del <body> del diseño original, codificado en base64. Excluyente con children. */
+  htmlB64?: string;
   /** CSS adicional específico de la página (overrides), opcional. */
   extraCss?: string;
+  /** Marcado JSX del cuerpo de la página. Excluyente con htmlB64. */
+  children?: ReactNode;
 };
 
 /**
@@ -27,7 +29,7 @@ type PaginaCursoProps = {
  * (cuenta regresiva, carrusel de niveles, copiar cupón) de forma scopeada
  * al contenedor, sin tocar el documento global.
  */
-export function PaginaCurso({ htmlB64, extraCss = "" }: PaginaCursoProps) {
+export function PaginaCurso({ htmlB64, extraCss = "", children }: PaginaCursoProps) {
   const rootRef = useRef<HTMLDivElement>(null);
   // El CSS original pide las familias por nombre literal ("Fraunces", "DM Sans").
   // El layout de /elartequeconecta ya carga esas fuentes con next/font y las
@@ -44,7 +46,7 @@ export function PaginaCurso({ htmlB64, extraCss = "" }: PaginaCursoProps) {
     }
   `;
   const css = decode(paginaCssB64);
-  const html = decode(htmlB64);
+  const html = htmlB64 === undefined ? undefined : decode(htmlB64);
 
   useEffect(() => {
     const root = rootRef.current;
@@ -123,7 +125,13 @@ export function PaginaCurso({ htmlB64, extraCss = "" }: PaginaCursoProps) {
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css + fontAlias + extraCss }} />
-      <div ref={rootRef} className="eac-curso" dangerouslySetInnerHTML={{ __html: html }} />
+      <div
+        ref={rootRef}
+        className="eac-curso"
+        dangerouslySetInnerHTML={html === undefined ? undefined : { __html: html }}
+      >
+        {children}
+      </div>
     </>
   );
 }
