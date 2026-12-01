@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { PaginaCurso } from "../_paginas/pagina-curso";
-import { navidadHtmlB64 } from "../_paginas/navidad.html";
+import { CuerpoNavidad } from "./cuerpo-navidad";
 
 export const metadata: Metadata = {
   title: "Navidad Mágica · Curso de Navidad en macramé · 30%",
@@ -38,5 +38,9 @@ const navidadExtraCss = `
 `;
 
 export default function NavidadPage() {
-  return <PaginaCurso htmlB64={navidadHtmlB64} extraCss={navidadExtraCss} />;
+  return (
+    <PaginaCurso extraCss={navidadExtraCss}>
+      <CuerpoNavidad />
+    </PaginaCurso>
+  );
 }

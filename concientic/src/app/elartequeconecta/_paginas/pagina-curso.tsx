@@ -15,21 +15,18 @@ function decode(b64: string): string {
 }
 
 type PaginaCursoProps = {
-  /** HTML del <body> del diseño original, codificado en base64. Excluyente con children. */
-  htmlB64?: string;
   /** CSS adicional específico de la página (overrides), opcional. */
   extraCss?: string;
-  /** Marcado JSX del cuerpo de la página. Excluyente con htmlB64. */
-  children?: ReactNode;
+  /** Marcado JSX del cuerpo de la página (landing de curso). */
+  children: ReactNode;
 };
 
 /**
- * Renderiza fielmente una de las landings de curso (escuela/bolsos/navidad)
- * inyectando su HTML y su CSS original, y reactivando sus comportamientos
- * (cuenta regresiva, carrusel de niveles, copiar cupón) de forma scopeada
- * al contenedor, sin tocar el documento global.
+ * Renderiza una landing de curso (escuela/bolsos/navidad) con su CSS original
+ * y reactiva sus comportamientos (cuenta regresiva, carrusel de niveles, copiar
+ * cupón) de forma scopeada al contenedor, sin tocar el documento global.
  */
-export function PaginaCurso({ htmlB64, extraCss = "", children }: PaginaCursoProps) {
+export function PaginaCurso({ extraCss = "", children }: PaginaCursoProps) {
   const rootRef = useRef<HTMLDivElement>(null);
   // El CSS original pide las familias por nombre literal ("Fraunces", "DM Sans").
   // El layout de /elartequeconecta ya carga esas fuentes con next/font y las
@@ -46,7 +43,6 @@ export function PaginaCurso({ htmlB64, extraCss = "", children }: PaginaCursoPro
     }
   `;
   const css = decode(paginaCssB64);
-  const html = htmlB64 === undefined ? undefined : decode(htmlB64);
 
   useEffect(() => {
     const root = rootRef.current;
@@ -125,11 +121,7 @@ export function PaginaCurso({ htmlB64, extraCss = "", children }: PaginaCursoPro
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: css + fontAlias + extraCss }} />
-      <div
-        ref={rootRef}
-        className="eac-curso"
-        dangerouslySetInnerHTML={html === undefined ? undefined : { __html: html }}
-      >
+      <div ref={rootRef} className="eac-curso">
         {children}
       </div>
     </>
