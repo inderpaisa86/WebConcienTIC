@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { PaginaCurso } from "../_paginas/pagina-curso";
-import { bolsosHtmlB64 } from "../_paginas/bolsos.html";
+import { CuerpoBolsos } from "./cuerpo-bolsos";
 
 export const metadata: Metadata = {
   title: "Curso de Bolsos en macramé · 30% por Navidad",
@@ -20,5 +20,9 @@ export const metadata: Metadata = {
 };
 
 export default function BolsosPage() {
-  return <PaginaCurso htmlB64={bolsosHtmlB64} />;
+  return (
+    <PaginaCurso>
+      <CuerpoBolsos />
+    </PaginaCurso>
+  );
 }
