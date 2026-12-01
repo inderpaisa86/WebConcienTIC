@@ -63,7 +63,6 @@ export default function ElArteQueConectaPage() {
                 🎄 Navidad
               </a>
             </VigenteNavidad>
-            <a href="#comunidad">Comunidad</a>
             <a className={styles.navBtn} href="/elartequeconecta/catalogo">
               Ver catálogo
             </a>
