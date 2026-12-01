@@ -99,3 +99,21 @@
 
 /* Requisito de un taller (p. ej. Tula Verona), entrega V3.4. */
 .req { background: #fff3e9; border-left: 3px solid var(--aqc-terra); border-radius: 8px; padding: 8px 12px; font-size: .86rem; color: #6d5848; margin: -4px 0 12px; }
+
+/* Precio de Navidad (V3.7): etiqueta y precio normal tachado */
+.gift {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #b3202c;
+  background: #fbe9ea;
+  border-radius: 999px;
+  padding: 3px 10px;
+  margin-bottom: 4px;
+}
+
+.old {
+  font: 400 0.95rem Georgia, serif;
+  color: #9b8573;
+  margin-left: 6px;
+}

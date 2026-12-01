@@ -170,7 +170,7 @@ function Tarjeta({ t, hoy }: { t: TallerPresencial; hoy: Date }) {
         </span>
       </div>
       <div className={s.body}>
-        <span className={s.pill}>Nivel {t.nivel} · {t.sesiones.length} sesiones · {t.horas} horas</span>
+        <span className={s.pill}>Nivel {t.nivel} · {t.sesiones.length} {t.sesiones.length === 1 ? 'sesión' : 'sesiones'} · {t.horas} horas</span>
         <h3>{t.nombre}</h3>
         <p>{t.descripcion}</p>
         {t.requisito && (<p className={s.req}><strong>Requisito:</strong> {t.requisito}</p>)}
@@ -192,7 +192,14 @@ function Tarjeta({ t, hoy }: { t: TallerPresencial; hoy: Date }) {
           </ul>
         )}
         <div className={s.foot}>
-          <div className={s.price}><b>{cop(t.precio)}</b><small>por persona · kit de materiales incluido</small></div>
+          <div className={s.price}>
+            {t.etiquetaPrecio && <span className={s.gift}>{t.etiquetaPrecio}</span>}
+            <b>
+              {cop(t.precio)}
+              {t.precioAnterior && <s className={s.old}>{cop(t.precioAnterior)}</s>}
+            </b>
+            <small>por persona · incluye kit de insumos, ficha técnica del curso y snack</small>
+          </div>
           {t.cerrado ? (
             <span className={`${s.btn} ${s.btnOff}`} aria-disabled="true">Cupos cerrados</span>
           ) : (
@@ -248,8 +255,9 @@ export default function TalleresPresenciales() {
         ) : (
           <>
             <ul className={s.perks}>
-              <li>Kit de materiales incluido</li>
-              <li>Merienda para compartir</li>
+              <li>Kit de insumos incluido</li>
+              <li>Ficha técnica del curso</li>
+              <li>Snack para compartir</li>
               <li>Acompañamiento paso a paso</li>
               <li>10% con cupón de las ferias Foret y Samaria</li>
             </ul>

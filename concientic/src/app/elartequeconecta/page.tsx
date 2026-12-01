@@ -2,8 +2,9 @@ import Image from "next/image";
 import { preload } from "react-dom";
 
 import styles from "./elartequeconecta.module.css";
+import navidad from "./navidad.module.css";
 import { HeroVideo } from "./hero-video";
-import { PromoNoviembre } from "./promo-noviembre";
+import { VigenteNavidad } from "./navidad-vigente";
 import { Reveal } from "./reveal";
 import TalleresPresenciales from "@/components/elartequeconecta/TalleresPresenciales";
 
@@ -42,6 +43,13 @@ export default function ElArteQueConectaPage() {
         Saltar al contenido
       </a>
 
+      <VigenteNavidad>
+        <div className={navidad.xmBar}>
+          🎄 <b>Navidad en El Arte que Conecta:</b> 30% en formación virtual · precios especiales
+          en talleres presenciales · <a href="#navidad">Ver ofertas</a>
+        </div>
+      </VigenteNavidad>
+
       <header className={styles.siteHeader}>
         <div className={`${styles.wrap} ${styles.nav}`}>
           <a className={styles.brand} href="#inicio">
@@ -50,6 +58,11 @@ export default function ElArteQueConectaPage() {
           <nav aria-label="Principal">
             <a href="#escuela">La escuela</a>
             <a href="#talleres">Talleres presenciales</a>
+            <VigenteNavidad>
+              <a className={navidad.xmNavLink} href="#navidad">
+                🎄 Navidad
+              </a>
+            </VigenteNavidad>
             <a href="#comunidad">Comunidad</a>
             <a className={styles.navBtn} href="/elartequeconecta/catalogo">
               Ver catálogo
@@ -79,6 +92,11 @@ export default function ElArteQueConectaPage() {
           />
           <div className={`${styles.wrap} ${styles.hxGrid}`}>
             <div className={`${styles.hxCopy} ${styles.rise}`}>
+              <VigenteNavidad>
+                <a className={navidad.xmChip} href="#navidad">
+                  🎄 Navidad: 30% en cursos virtuales
+                </a>
+              </VigenteNavidad>
               <p className={styles.eyebrow}>El Arte que Conecta</p>
               <div className={styles.hxDiv} aria-hidden="true">
                 <span className={styles.hxLine} />
@@ -125,6 +143,104 @@ export default function ElArteQueConectaPage() {
           </div>
         </section>
 
+        {/* Navidad (solo durante la campaña, hasta el 31 de diciembre de 2026) */}
+        <VigenteNavidad>
+          <section id="navidad" className={navidad.xm} aria-label="Ofertas de Navidad">
+            <div className={styles.wrap}>
+              <div className={navidad.xmHead}>
+                <span className={navidad.xmSpark}>
+                  <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      d="M12 1.5l2.6 6.6 7 .5-5.4 4.5 1.7 6.9L12 16.2 6.1 20l1.7-6.9L2.4 8.6l7-.5z"
+                    />
+                  </svg>
+                  Temporada de Navidad
+                  <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                    <path
+                      fill="currentColor"
+                      d="M12 1.5l2.6 6.6 7 .5-5.4 4.5 1.7 6.9L12 16.2 6.1 20l1.7-6.9L2.4 8.6l7-.5z"
+                    />
+                  </svg>
+                </span>
+                <h2>
+                  Regala y regálate <em>el arte de tejer</em>
+                </h2>
+                <p>
+                  Hasta el 31 de diciembre: aprende en línea con descuento o ven a tejer en persona
+                  con precios especiales de Navidad.
+                </p>
+              </div>
+              <div className={navidad.xmGrid}>
+                <article className={navidad.xmCard}>
+                  <div className={navidad.xmTop}>
+                    <span className={navidad.xmPct}>-30%</span>
+                    <div>
+                      <span className={navidad.xmEyebrow}>Formación virtual</span>
+                      <h3>30% de descuento en la Escuela y los cursos</h3>
+                    </div>
+                  </div>
+                  <ul className={navidad.xmList}>
+                    <li>
+                      <span>Programa principal</span>
+                      <b>USD 67,90</b>
+                      <s>USD 97</s>
+                    </li>
+                    <li>
+                      <span>Curso de Bolsos</span>
+                      <b>USD 40,60</b>
+                      <s>USD 58</s>
+                    </li>
+                    <li>
+                      <span>Navidad Mágica</span>
+                      <b>USD 40,60</b>
+                      <s>USD 58</s>
+                    </li>
+                  </ul>
+                  <p className={navidad.xmNote}>
+                    Video tutoriales paso a paso, acceso a la comunidad privada, ¡7 días de garantía!
+                  </p>
+                  <a className={`${styles.btn} ${navidad.xmBtn}`} href="#escuela">
+                    Ver cursos con 30%
+                  </a>
+                </article>
+                <article className={navidad.xmCard}>
+                  <div className={navidad.xmTop}>
+                    <span className={`${navidad.xmPct} ${navidad.xmGift}`}>🎁</span>
+                    <div>
+                      <span className={navidad.xmEyebrow}>Talleres presenciales · Ibagué</span>
+                      <h3>Precios especiales de Navidad</h3>
+                    </div>
+                  </div>
+                  <ul className={navidad.xmList}>
+                    <li>
+                      <span>Taller Bolso Santorini</span>
+                      <b>$180.000</b>
+                      <s>$225.000</s>
+                    </li>
+                    <li>
+                      <span>Taller Bolso París</span>
+                      <b>$130.000</b>
+                      <s>$160.000</s>
+                    </li>
+                    <li>
+                      <span>Taller Tula Verona</span>
+                      <b>$220.000</b>
+                      <s>$345.000</s>
+                    </li>
+                  </ul>
+                  <p className={navidad.xmNote}>
+                    Incluye kit de insumos · ficha técnica del curso · snack · cupos limitados.
+                  </p>
+                  <a className={`${styles.btn} ${styles.btnOutline} ${navidad.xmBtn}`} href="#talleres">
+                    Ver agenda y fechas
+                  </a>
+                </article>
+              </div>
+            </div>
+          </section>
+        </VigenteNavidad>
+
         {/* Programas */}
         <section className={styles.section} id="escuela">
           <div className={`${styles.wrap} ${styles.escuelaWrap}`}>
@@ -135,7 +251,10 @@ export default function ElArteQueConectaPage() {
             </div>
             <div className={styles.tiles}>
               <Reveal as="article" className={styles.tile}>
-                <div className={styles.media}>
+                <div className={`${styles.media} ${navidad.mediaRel}`}>
+                  <VigenteNavidad>
+                    <span className={navidad.offTag}>-30%</span>
+                  </VigenteNavidad>
                   <Image
                     src="/elartequeconecta/programa.webp"
                     sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 380px"
@@ -148,13 +267,21 @@ export default function ElArteQueConectaPage() {
                 <div className={styles.tileBody}>
                   <h3>Programa principal</h3>
                   <p>Todos los proyectos que quieres aprender, en un solo lugar.</p>
+                  <VigenteNavidad>
+                    <span className={navidad.tilePrice}>
+                      <b>USD 67,90</b> <s>USD 97</s> · hasta el 31 de diciembre
+                    </span>
+                  </VigenteNavidad>
                   <a className={styles.tileLink} href="/elartequeconecta/escuela">
                     Explora el programa <span aria-hidden="true">→</span>
                   </a>
                 </div>
               </Reveal>
               <Reveal as="article" className={styles.tile} delay={120}>
-                <div className={styles.media}>
+                <div className={`${styles.media} ${navidad.mediaRel}`}>
+                  <VigenteNavidad>
+                    <span className={navidad.offTag}>-30%</span>
+                  </VigenteNavidad>
                   <Image
                     src="/elartequeconecta/bolsos.webp"
                     sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 380px"
@@ -167,13 +294,21 @@ export default function ElArteQueConectaPage() {
                 <div className={styles.tileBody}>
                   <h3>Curso de Bolsos</h3>
                   <p>Aprende a crear bolsos artesanales con técnicas y detalles únicos.</p>
+                  <VigenteNavidad>
+                    <span className={navidad.tilePrice}>
+                      <b>USD 40,60</b> <s>USD 58</s> · hasta el 31 de diciembre
+                    </span>
+                  </VigenteNavidad>
                   <a className={styles.tileLink} href="/elartequeconecta/bolsos">
                     Descubre el curso <span aria-hidden="true">→</span>
                   </a>
                 </div>
               </Reveal>
               <Reveal as="article" className={styles.tile} delay={240}>
-                <div className={styles.media}>
+                <div className={`${styles.media} ${navidad.mediaRel}`}>
+                  <VigenteNavidad>
+                    <span className={navidad.offTag}>-30%</span>
+                  </VigenteNavidad>
                   <Image
                     src="/elartequeconecta/navidad.webp"
                     sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 380px"
@@ -186,6 +321,11 @@ export default function ElArteQueConectaPage() {
                 <div className={styles.tileBody}>
                   <h3>Curso de Navidad</h3>
                   <p>Teje decoraciones cálidas y especiales para la temporada.</p>
+                  <VigenteNavidad>
+                    <span className={navidad.tilePrice}>
+                      <b>USD 40,60</b> <s>USD 58</s> · hasta el 31 de diciembre
+                    </span>
+                  </VigenteNavidad>
                   <a className={styles.tileLink} href="/elartequeconecta/navidad">
                     Descubre el curso <span aria-hidden="true">→</span>
                   </a>
@@ -244,7 +384,11 @@ export default function ElArteQueConectaPage() {
                 Bolsos y piezas tejidas a mano por la comunidad de la Escuela de Macramé en Ibagué.{" "}
                 <b>Con tu compra apoyas el talento de tejedoras locales.</b>
               </p>
-              <PromoNoviembre />
+              <VigenteNavidad>
+                <p className={navidad.cpPromo}>
+                  🎄 <b>Descuento por Navidad:</b> precios especiales hasta el 31 de diciembre
+                </p>
+              </VigenteNavidad>
               <div className={styles.cpCta}>
                 <a className={styles.btn} href="/elartequeconecta/catalogo">
                   Ver el catálogo

@@ -67,7 +67,7 @@ export function PaginaCurso({ htmlB64, extraCss = "" }: PaginaCursoProps) {
     });
 
     // --- Cuenta regresiva (elementos con data-cd) ---
-    const end = new Date("2026-11-30T23:59:59-05:00").getTime();
+    const end = new Date("2026-12-31T23:59:59-05:00").getTime();
     const cdEls = Array.from(root.querySelectorAll<HTMLElement>("[data-cd]"));
     let timer: ReturnType<typeof setTimeout> | undefined;
     const tick = () => {

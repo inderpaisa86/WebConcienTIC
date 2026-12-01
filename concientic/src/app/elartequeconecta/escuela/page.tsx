@@ -4,17 +4,17 @@ import { PaginaCurso } from "../_paginas/pagina-curso";
 import { escuelaHtmlB64 } from "../_paginas/escuela.html";
 
 export const metadata: Metadata = {
-  title: "Escuela de Macramé: aprende y emprende · 50% en Noviembre Black",
+  title: "Escuela de Macramé: aprende y emprende · 30% por Navidad",
   description:
-    "Aprende macramé desde cero con la Escuela de Macramé: proyectos paso a paso en video, ebooks, comunidad y acceso de por vida. 50% de descuento hasta el 30 de noviembre.",
+    "Aprende macramé desde cero con la Escuela de Macramé: proyectos paso a paso en video, ebooks, comunidad y acceso de por vida. 30% de descuento por Navidad hasta el 31 de diciembre.",
   alternates: { canonical: "/elartequeconecta/escuela" },
   openGraph: {
     type: "website",
     locale: "es_ES",
     url: "/elartequeconecta/escuela",
-    title: "Escuela de Macramé: aprende y emprende · 50% en Noviembre Black",
+    title: "Escuela de Macramé: aprende y emprende · 30% por Navidad",
     description:
-      "Aprende macramé desde cero con la Escuela de Macramé: proyectos paso a paso en video, ebooks, comunidad y acceso de por vida.",
+      "Aprende macramé desde cero con la Escuela de Macramé: proyectos paso a paso en video, ebooks, comunidad y acceso de por vida. 30% de descuento por Navidad hasta el 31 de diciembre.",
     images: ["/elartequeconecta/assets/fotos/v3_1.webp"],
   },
 };

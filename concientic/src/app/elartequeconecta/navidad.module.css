@@ -1,0 +1,283 @@
+/* Toque navideño de /elartequeconecta (V3.7). Solo se muestra mientras la
+   campaña esté vigente: el componente VigenteNavidad decide en el navegador. */
+
+.xmBar {
+  background: linear-gradient(90deg, #7a1520, #b3202c 30%, #1f6b3a 70%, #14502b);
+  color: #fef8f1;
+  text-align: center;
+  font-size: 0.86rem;
+  padding: 9px 14px;
+  letter-spacing: 0.01em;
+}
+
+.xmBar b {
+  color: #ffe0a3;
+}
+
+.xmBar a {
+  color: #fef8f1;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.xmNavLink {
+  color: #b3202c;
+  font-weight: 700;
+}
+
+.xmChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fbe9ea;
+  color: #b3202c;
+  border: 1px solid #f1c6c9;
+  font-weight: 700;
+  font-size: 0.8rem;
+  border-radius: 999px;
+  padding: 5px 12px;
+  margin-bottom: 12px;
+  text-decoration: none;
+}
+
+.xm {
+  padding: 54px 0 46px;
+  background: linear-gradient(180deg, #fff8f0 0, #fbeee6 40%, #fff8f0 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.xm::before,
+.xm::after {
+  content: "✦  ✧  ✦  ✧  ✦";
+  position: absolute;
+  font-size: 1.1rem;
+  letter-spacing: 0.6em;
+  color: #d9a441;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.xm::before {
+  left: 4%;
+  top: 22px;
+}
+
+.xm::after {
+  right: 4%;
+  bottom: 18px;
+}
+
+.xmHead {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 26px;
+}
+
+.xmSpark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(90deg, #b3202c, #1f6b3a);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 7px 16px;
+  box-shadow: 0 6px 16px rgba(179, 32, 44, 0.22);
+}
+
+.xmSpark svg {
+  color: #ffd56a;
+}
+
+.xmHead h2 {
+  font: 500 clamp(2rem, 4vw, 2.9rem) Georgia, serif;
+  margin: 14px 0 8px;
+}
+
+.xmHead h2 em {
+  color: #b3202c;
+}
+
+.xmHead p {
+  color: #786451;
+  margin: 0;
+}
+
+.xmGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 4%;
+}
+
+.xmCard {
+  background: #fffaf5;
+  border: 1px solid #ead4c0;
+  border-top: 4px solid #b3202c;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(92, 51, 22, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.xmCard:nth-child(2) {
+  border-top-color: #1f6b3a;
+}
+
+.xmTop {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.xmTop h3 {
+  font: 500 1.35rem Georgia, serif;
+  margin: 2px 0 0;
+  color: #63300e;
+}
+
+.xmEyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #b9653f;
+}
+
+.xmPct {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #b3202c, #7a1520);
+  color: #fff;
+  font: 700 1.1rem Georgia, serif;
+  box-shadow: 0 0 0 4px #f6d9da;
+}
+
+.xmGift {
+  background: linear-gradient(135deg, #1f6b3a, #14502b);
+  font-size: 1.6rem;
+  box-shadow: 0 0 0 4px #d9ecdf;
+}
+
+.xmList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.xmList li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  border-bottom: 1px dashed #ead4c0;
+  padding: 6px 0;
+  color: #6d5848;
+  font-size: 0.94rem;
+}
+
+.xmList li span {
+  flex: 1;
+}
+
+.xmList b {
+  font: 600 1.08rem Georgia, serif;
+  color: #b3202c;
+}
+
+.xmList s {
+  font-size: 0.8rem;
+  color: #9b8573;
+}
+
+.xmCard:nth-child(2) .xmList b {
+  color: #1f6b3a;
+}
+
+.xmNote {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #8b7765;
+}
+
+.xmCard .xmBtn {
+  align-self: flex-start;
+  margin: 4px 0 0;
+}
+
+/* Etiqueta de descuento sobre la foto de cada curso */
+.offTag {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  background: linear-gradient(90deg, #b3202c, #1f6b3a);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  border: 1.5px solid #f4c35a;
+  border-radius: 999px;
+  padding: 5px 11px;
+  z-index: 2;
+}
+
+.tilePrice {
+  display: block;
+  margin: -4px 0 8px;
+  padding: 0 4px;
+  font-size: 0.88rem;
+  color: #6d5848;
+}
+
+.tilePrice b {
+  color: #b3202c;
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+}
+
+.tilePrice s {
+  color: #9b8573;
+  font-size: 0.8rem;
+  margin-left: 4px;
+}
+
+.cpPromo {
+  color: #c23d28;
+  margin: 4px 0 0;
+}
+
+.mediaRel {
+  position: relative;
+}
+
+@media (max-width: 820px) {
+  .xmGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .xmCard {
+    padding: 20px;
+  }
+
+  .xmBar {
+    font-size: 0.78rem;
+  }
+
+  .xm::before,
+  .xm::after {
+    display: none;
+  }
+}

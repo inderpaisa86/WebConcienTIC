@@ -25,10 +25,11 @@ type Pieza = {
   p: string; // precio (HTML)
   w: string; // enlace de WhatsApp
   o?: Opcion[]; // opciones de color, combinación o tamaño
+  e?: string; // disponibilidad: "● Entrega inmediata" o "Tejido por pedido: entrega en 10 días hábiles"
 };
 
-// Fin de la promoción Noviembre Black: 30/11/2026 23:59 (UTC-5). Ver generator/catalogo_v3.py.
-const PROMO_FIN = new Date("2026-11-30T23:59:59-05:00");
+// Fin de la promoción "Descuento por Navidad": 31/12/2026 23:59 (UTC-5).
+const PROMO_FIN = new Date("2026-12-31T23:59:59-05:00");
 
 function decode(b64: string): string {
   if (typeof window === "undefined") {
@@ -54,9 +55,9 @@ const fontAlias = `
 `;
 
 /**
- * Catálogo de piezas de El Arte que Conecta (V3). Renderiza el HTML y el CSS
- * generados por generator/catalogo_v3.py y reproduce su JavaScript (filtros,
- * promoción Noviembre Black, vista rápida con opciones) scopeado al contenedor.
+ * Catálogo de piezas de El Arte que Conecta (V3.7). Renderiza el HTML y el CSS
+ * de la referencia y reproduce su JavaScript (filtros, entrega inmediata,
+ * promoción Descuento por Navidad, vista rápida con opciones) scopeado al contenedor.
  */
 export function PaginaCatalogo() {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -103,7 +104,10 @@ export function PaginaCatalogo() {
       });
       root.querySelectorAll<HTMLElement>("#grid .pc").forEach((card) => {
         const visible =
-          f === "all" || card.dataset.cat === f || (f === "promo" && card.dataset.promo === "1");
+          f === "all" ||
+          card.dataset.cat === f ||
+          (f === "promo" && card.dataset.promo === "1") ||
+          (f === "stock" && card.dataset.stock === "1");
         card.style.display = visible ? "" : "none";
         if (visible) n++;
       });
@@ -129,6 +133,12 @@ export function PaginaCatalogo() {
       set("#mcat", d.c);
       set("#mname", d.n);
       set("#mdesc", d.d);
+      const ment = q<HTMLElement>("#ment");
+      if (ment) {
+        const texto = d.e ?? "";
+        ment.textContent = texto;
+        ment.className = `ment${texto.includes("inmediata") ? " ok" : ""}`;
+      }
       const precio = q<HTMLElement>("#mprice");
       if (precio) precio.innerHTML = d.p;
       if (wa) wa.href = d.w;
