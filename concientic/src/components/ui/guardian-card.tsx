@@ -6,11 +6,13 @@ type Guardian = (typeof guardians)[number];
 
 type GuardianCardProps = {
   guardian: Guardian;
+  id?: string;
 };
 
-export function GuardianCard({ guardian }: GuardianCardProps) {
+export function GuardianCard({ guardian, id }: GuardianCardProps) {
   return (
     <article
+      id={id}
       className="guardian-card"
       style={{ "--guardian-color": guardian.color } as React.CSSProperties}
     >

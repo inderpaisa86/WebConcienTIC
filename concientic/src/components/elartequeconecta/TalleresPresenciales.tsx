@@ -49,6 +49,7 @@ function useModo(): [Modo, (m: Modo) => void] {
     if (q) {
       const m: Modo = normalizar(q).startsWith('ibag') ? 'ibague' : 'fuera';
       try { sessionStorage.setItem(STORAGE_KEY, m); } catch {}
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- sincroniza con la URL al montar; comportamiento sin cambios
       setModo(m);
       return;
     }

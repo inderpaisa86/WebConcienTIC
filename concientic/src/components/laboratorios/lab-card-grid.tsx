@@ -1,74 +1,67 @@
-"use client";
+import Link from "next/link";
+import { GuardianAvatar } from "@/components/ecosistema/guardian-avatar";
+import { StatusPill, type EstadoPill } from "@/components/ecosistema/status-pill";
+import { guardians } from "@/content/guardians";
+import { laboratorios, ordenHome } from "@/content/laboratorios";
+import { laboratoriosPagina } from "@/content/laboratorios-pagina";
 
-import { useRef, useState } from "react";
+type Laboratorio = (typeof laboratorios)[number];
 
-import { laboratorios } from "@/content/laboratorios";
+const { tarjetas } = laboratoriosPagina.labs;
 
-// URLs reales de los artefactos. Igual que el mock: todas vacías. NO inventar.
-const ARTIFACT_URLS: Record<string, string> = {
-  SIGINEX: "/laboratorios/siginex",
-  EmprendeCreativo: "",
-  "DQ-Nexus": "",
-  TutorIA: "",
-};
+const porSlug = (slug: string) => laboratorios.find((lab) => lab.slug === slug) as Laboratorio;
 
+function nombreTarjeta(lab: Laboratorio): string {
+  return lab.slug in tarjetas.nombres
+    ? tarjetas.nombres[lab.slug as keyof typeof tarjetas.nombres]
+    : lab.nombre;
+}
+
+function estadoTarjeta(lab: Laboratorio): EstadoPill {
+  return lab.slug in tarjetas.estados
+    ? tarjetas.estados[lab.slug as keyof typeof tarjetas.estados]
+    : lab.estado;
+}
+
+function nombreGuardian(slug: string): string {
+  return guardians.find((guardian) => guardian.slug === slug)?.name ?? slug;
+}
+
+/** Tarjetas de los cinco laboratorios (spec §23), en el orden de la home. */
 export function LabCardGrid() {
-  const { cards } = laboratorios.labs;
-  const [notice, setNotice] = useState<string | null>(null);
-  const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  function handleArtifactClick(
-    event: React.MouseEvent<HTMLAnchorElement>,
-    name: string,
-  ) {
-    // Si el enlace apunta a una ruta interna del sitio (p. ej. /laboratorios),
-    // dejar que navegue con normalidad.
-    const href = event.currentTarget.getAttribute("href") ?? "";
-    if (href.startsWith("/")) {
-      return;
-    }
-    // Si en el futuro se configura una URL real, dejar que el enlace navegue.
-    if (ARTIFACT_URLS[name]) {
-      return;
-    }
-    event.preventDefault();
-    setNotice(`El enlace del artefacto ${name} está pendiente de configurar.`);
-    if (timeoutRef.current) {
-      clearTimeout(timeoutRef.current);
-    }
-    timeoutRef.current = setTimeout(() => setNotice(null), 4500);
-  }
-
   return (
-    <>
-      <div className="lab-grid">
-        {cards.map((card) => (
-          <article
-            className={`lab-card${card.variant ? ` ${card.variant}` : ""}`}
-            key={card.key}
-          >
-            <div className="tag">{card.tag}</div>
-            <h3>{card.name}</h3>
-            <p>{card.description}</p>
-            <div className="card-bottom">
-              <span className="card-number">{card.cardNumber}</span>
-              <a
-                className="card-link artifact-link"
-                data-lab={card.dataLab}
-                href={card.href}
-                target={"newTab" in card && card.newTab ? "_blank" : undefined}
-                rel={"newTab" in card && card.newTab ? "noopener noreferrer" : undefined}
-                onClick={(event) => handleArtifactClick(event, card.dataLab)}
-              >
-                {card.linkLabel} <span aria-hidden="true">↗</span>
-              </a>
+    <div className="lab-grid">
+      {ordenHome.map(porSlug).map((lab) => (
+        <article
+          className="lab-card"
+          key={lab.slug}
+          style={{ "--accent": lab.color, "--g": lab.color } as React.CSSProperties}
+        >
+          <div className="card-top">
+            <div className="lab-guide">
+              <GuardianAvatar
+                slug={lab.guardian}
+                alt={`${tarjetas.guiaAlt} ${nombreGuardian(lab.guardian)}`}
+                sizes="70px"
+              />
             </div>
-          </article>
-        ))}
-      </div>
-      <div className="lab-notice" role="status" data-visible={notice ? "true" : "false"}>
-        {notice}
-      </div>
-    </>
+            <StatusPill estado={estadoTarjeta(lab)} />
+          </div>
+          <div className="tag">
+            {String(lab.numero).padStart(2, "0")} · {lab.area}
+          </div>
+          <h3>{nombreTarjeta(lab)}</h3>
+          <p>{lab.descripcion}</p>
+          <div className="card-bottom">
+            <span className="card-number">
+              {tarjetas.numeroLabel} {String(lab.numero).padStart(2, "0")}
+            </span>
+            <Link className="card-link" href={lab.ruta}>
+              {tarjetas.enlaces[lab.slug]} <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </article>
+      ))}
+    </div>
   );
 }

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
+import "@/components/ecosistema/ecosistema.css";
 
-import { Header } from "@/components/layout/header";
-import { Footer } from "@/components/layout/footer";
+import { HeaderEcosistema } from "@/components/ecosistema/header-ecosistema";
+import { FooterEcosistema } from "@/components/ecosistema/footer-ecosistema";
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { VercelAnalyticsComponent } from "@/components/analytics/vercel-analytics";
 import { CookieConsent } from "@/components/analytics/cookie-consent";
@@ -54,9 +55,7 @@ export const metadata: Metadata = {
     canonical: site.domain,
   },
   icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-    ],
+    icon: [{ url: "/favicon.ico", sizes: "any" }],
   },
 };
 
@@ -67,11 +66,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <a className="skip-link" href="#main">
           Saltar al contenido
         </a>
-        <Header />
+        <HeaderEcosistema />
         <main id="main" className="flex-1">
           {children}
         </main>
-        <Footer />
+        <FooterEcosistema />
         <VercelAnalyticsComponent />
         <GoogleAnalytics />
         <CookieConsent />

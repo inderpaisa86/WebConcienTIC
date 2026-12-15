@@ -71,6 +71,34 @@
   --input: var(--ct-line);
   --ring: var(--ct-primary);
   --radius: 0.75rem;
+
+  /* v8 — Guardianes (color territorial) */
+  --ct-emi: #ff6eb6;
+  --ct-locky: #0077ff;
+  --ct-lex: #ffc857;
+  --ct-byte: #00c49a;
+  --ct-dq: #6c63ff;
+  --ct-nexo: #00b4d8;
+  --ct-nova: #ff7a00;
+
+  /* v8 — Degradados de marca (entregables_v8/reference-code/styles/design-tokens.css) */
+  --ct-grad-brand: linear-gradient(90deg, #2ecc71, #00b4d8 55%, #0077ff);
+  --ct-grad-siginex: linear-gradient(120deg, #0057d9, #0077ff 45%, #00b4d8);
+  --ct-grad-dqnexus: linear-gradient(120deg, #6c63ff, #0077ff 55%, #00b4d8);
+  --ct-grad-academia: linear-gradient(120deg, #00b4d8, #00c49a 50%, #ffc857);
+  --ct-grad-tutoria: linear-gradient(120deg, #00c49a, #00b4d8 50%, #6c63ff);
+  --ct-grad-creativo: linear-gradient(90deg, #e0503a, #f28c4b);
+
+  /* v8 — Paleta cálida del laboratorio Emprendimiento creativo */
+  --ct-crema: #fbf5ee;
+  --ct-terracota: #b9653f;
+  --ct-cafe: #5c3316;
+
+  /* Acentos manuscritos (Caveat se carga solo en las rutas que lo usan) */
+  --ct-font-hand: var(--eac-font-hand, "Caveat"), cursive;
+
+  --ct-motion-fast: 160ms;
+  --ct-motion-base: 240ms;
 }
 
 * {

@@ -1,0 +1,749 @@
+/*
+ * Landing Academia ConcienTIC. Reconstruido desde el <style> de
+ * entregables_v8/docs/reference-v14/academia.html.
+ * Todas las reglas van prefijadas por .lab-ac (el CSS global no se descarga al navegar).
+ * Bloques comunes en src/components/ecosistema/ecosistema.css.
+ */
+.lab-ac {
+  --lab-grad: var(--ct-grad-academia);
+  --lab-grad-light: linear-gradient(120deg, #5fe3f5, #3fe0b8 50%, #ffd77a);
+  --ac-soft: #f6f8fa;
+  --ac-line: #e3e8ee;
+  --ac-celeste: #dff6fa;
+  --ac-celeste-texto: #0087a3;
+  overflow-x: clip;
+  background: var(--ac-soft);
+  color: var(--ct-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.lab-ac :where(h1, h2, h3, h4) {
+  color: inherit;
+  font-family: var(--font-poppins), Poppins, sans-serif;
+  font-weight: 700;
+}
+.lab-ac :focus-visible {
+  outline: 3px solid var(--ct-cyan);
+  outline-offset: 3px;
+}
+/* Degradado de la Academia en versión oscura para títulos sobre fondo claro. */
+.lab-ac .eco-grad {
+  background: linear-gradient(120deg, #0096b7, #00a884 55%, #e0a21b);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.lab-ac .ac-head--claro .eco-grad {
+  background: var(--lab-grad-light);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.lab-ac .eco-pill {
+  background: var(--ac-celeste);
+  color: var(--ac-celeste-texto);
+}
+.lab-ac .eco-btn--lab {
+  color: var(--ct-dark);
+  box-shadow: 0 10px 28px rgba(0, 180, 216, 0.35);
+}
+.lab-ac .ac-btn-dark {
+  background: var(--ct-dark);
+  color: #ffffff;
+  --eco-btn-fill: var(--ct-nexo);
+  --eco-btn-fill-text: var(--ct-dark);
+}
+.lab-ac .ac-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.lab-ac .eco-lab-bar__name b {
+  box-shadow: 0 0 0 4px #cdf1f8;
+}
+
+/* ===== Portada ===== */
+.lab-ac .ac-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 76px 0 90px;
+  background:
+    radial-gradient(700px 480px at 90% 0%, rgba(255, 200, 87, 0.35), transparent 60%),
+    radial-gradient(800px 520px at 0% 100%, rgba(0, 180, 216, 0.22), transparent 60%),
+    radial-gradient(600px 400px at 55% 60%, rgba(0, 196, 154, 0.14), transparent 60%), #fbfcfd;
+}
+.lab-ac .ac-hero__wrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 44px;
+  align-items: center;
+}
+.lab-ac .ac-hero h1 {
+  margin: 18px 0 0;
+  font-size: clamp(2.5rem, 5.6vw, 4.6rem);
+  font-weight: 800;
+}
+.lab-ac .ac-hero__lead {
+  max-width: 52ch;
+  margin: 22px 0 30px;
+  color: var(--ct-muted);
+  font-size: 1.15rem;
+}
+.lab-ac .ac-formats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+}
+.lab-ac .ac-formats li {
+  border: 1.5px solid var(--c);
+  border-radius: 999px;
+  padding: 7px 14px;
+  background: #ffffff;
+  font:
+    600 0.82rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+
+/* Ficha de evidencia */
+.lab-ac .ac-ficha {
+  position: relative;
+  border-radius: 28px;
+  padding: 26px 26px 24px;
+  background: var(--ct-dark);
+  color: #ffffff;
+  box-shadow: 0 30px 70px rgba(13, 27, 42, 0.28);
+}
+.lab-ac .ac-ficha__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-right: 90px;
+}
+.lab-ac .ac-ficha__top b {
+  font:
+    700 1.02rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+.lab-ac .ac-ficha__top small {
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+  font:
+    600 0.72rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+  white-space: nowrap;
+}
+.lab-ac .ac-ficha__task {
+  margin: 8px 0 16px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+.lab-ac .ac-ficha__task strong {
+  color: #ffffff;
+}
+.lab-ac .ac-ficha__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.lab-ac .ac-ficha__grid div {
+  border-left: 4px solid var(--c);
+  border-radius: 16px;
+  padding: 13px 14px;
+  background: rgba(255, 255, 255, 0.06);
+}
+.lab-ac .ac-ficha__grid span {
+  display: block;
+  color: var(--c);
+  font:
+    700 0.72rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.lab-ac .ac-ficha__grid p {
+  margin: 4px 0 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.88rem;
+}
+.lab-ac .ac-ficha__arrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.88rem;
+}
+.lab-ac .ac-ficha__arrow i {
+  border-radius: 999px;
+  padding: 5px 11px;
+  background: var(--ct-grad-academia);
+  color: var(--ct-dark);
+  font:
+    700 0.78rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+  font-style: normal;
+  white-space: nowrap;
+}
+.lab-ac .ac-ficha__note {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.72rem;
+}
+.lab-ac .ac-ficha__nexo {
+  position: absolute;
+  top: -70px;
+  right: -46px;
+  width: auto;
+  height: 180px;
+  filter: drop-shadow(0 14px 20px rgba(0, 0, 0, 0.25));
+  pointer-events: none;
+}
+
+/* ===== Secciones ===== */
+.lab-ac .ac-section {
+  position: relative;
+  padding: 100px 0;
+}
+.lab-ac .ac-section--blanco {
+  background: #ffffff;
+}
+.lab-ac .ac-section--ruta,
+.lab-ac .ac-section--sin-arriba {
+  padding-top: 0;
+}
+.lab-ac .ac-section--cierre {
+  padding: 0 0 100px;
+}
+.lab-ac .eco-head {
+  margin-bottom: 50px;
+}
+.lab-ac .eco-head h2 {
+  margin-top: 14px;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+}
+.lab-ac .eco-head p {
+  margin-top: 16px;
+  font-size: 1.08rem;
+}
+
+/* Dolores: 5 columnas */
+.lab-ac .eco-pains {
+  grid-template-columns: repeat(5, 1fr);
+}
+.lab-ac .eco-pains > div {
+  display: block;
+  border-color: var(--ac-line);
+  background: var(--ac-soft);
+}
+.lab-ac .eco-pains > div:hover {
+  transform: translateY(-5px) rotate(-0.8deg);
+}
+.lab-ac .eco-pains__ico {
+  font-size: 1.7rem;
+}
+.lab-ac .eco-pains h3 {
+  margin: 10px 0 6px;
+}
+
+/* ===== Del laboratorio al aula ===== */
+.lab-ac .ac-flow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.lab-ac .ac-flow li {
+  position: relative;
+  border-top: 6px solid var(--c);
+  border-radius: 24px;
+  padding: 26px 22px;
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(30, 41, 59, 0.07);
+}
+.lab-ac .ac-flow__n {
+  display: block;
+  color: var(--c);
+  font:
+    800 2rem/1 var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+.lab-ac .ac-flow h3 {
+  margin: 10px 0 6px;
+  font-size: 1.2rem;
+}
+.lab-ac .ac-flow p {
+  margin: 0;
+  color: var(--ct-muted);
+  font-size: 0.94rem;
+}
+.lab-ac .ac-flow__arrow {
+  position: absolute;
+  top: 46px;
+  right: -17px;
+  color: #c5cdd8;
+  font-size: 1.3rem;
+}
+.lab-ac .ac-quote {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 26px;
+  border-radius: 24px;
+  padding: 22px 26px;
+  background: var(--ct-dark);
+  color: #ffffff;
+}
+.lab-ac .ac-quote img {
+  width: auto;
+  height: 96px;
+}
+.lab-ac .ac-quote p {
+  margin: 0;
+  font:
+    600 1.15rem/1.4 var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+.lab-ac .ac-quote small {
+  display: block;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.7);
+  font:
+    400 0.9rem var(--font-inter),
+    Inter,
+    sans-serif;
+}
+
+/* ===== Programas ===== */
+.lab-ac .ac-programas {
+  overflow: hidden;
+  background: var(--ct-dark);
+  color: #ffffff;
+}
+.lab-ac .ac-programas::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(800px 420px at 85% 0%, rgba(0, 180, 216, 0.28), transparent 60%),
+    radial-gradient(700px 420px at 0% 100%, rgba(255, 200, 87, 0.16), transparent 60%);
+}
+.lab-ac .ac-programas .ct-container {
+  position: relative;
+}
+.lab-ac .ac-programas .eco-pill {
+  background: rgba(0, 180, 216, 0.18);
+  color: #8fe6f5;
+}
+.lab-ac .ac-programas .eco-head p {
+  color: rgba(255, 255, 255, 0.72);
+}
+.lab-ac .ac-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+.lab-ac .ac-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  padding: 10px 18px;
+  background: transparent;
+  color: #ffffff;
+  font:
+    600 0.9rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    border-color 0.2s,
+    color 0.2s;
+}
+.lab-ac .ac-tabs button i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--c);
+}
+.lab-ac .ac-tabs button[aria-selected="true"] {
+  border-color: var(--c);
+  background: var(--c);
+  color: var(--ct-dark);
+}
+.lab-ac .ac-tabs button[aria-selected="true"] i {
+  background: var(--ct-dark);
+}
+.lab-ac .ac-prog {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 28px;
+  align-items: start;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 30px;
+  padding: 34px;
+  background: rgba(255, 255, 255, 0.05);
+}
+.lab-ac .ac-prog[hidden] {
+  display: none;
+}
+.lab-ac .ac-prog__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.lab-ac .ac-prog__meta span {
+  border-radius: 999px;
+  padding: 5px 11px;
+  background: rgba(255, 255, 255, 0.1);
+  font:
+    600 0.76rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+.lab-ac .ac-prog__meta .ac-prog__st {
+  background: var(--c);
+  color: var(--ct-dark);
+}
+.lab-ac .ac-prog__meta .ac-prog__st[data-claro] {
+  color: #ffffff;
+}
+.lab-ac .ac-prog h3 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+}
+.lab-ac .ac-prog__desc {
+  margin: 12px 0 18px;
+  color: rgba(255, 255, 255, 0.75);
+}
+.lab-ac .ac-prog__out {
+  border-radius: 18px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 0.93rem;
+}
+.lab-ac .ac-prog__out b {
+  color: var(--c);
+  font-family: var(--font-poppins), Poppins, sans-serif;
+}
+.lab-ac .ac-prog__art {
+  display: flex;
+  align-items: flex-end;
+  height: 190px;
+  margin-top: 20px;
+}
+.lab-ac .ac-prog__art img {
+  width: auto;
+  height: 100%;
+}
+.lab-ac .ac-prog__art img + img {
+  height: 88%;
+  margin-left: -26px;
+}
+.lab-ac .ac-prog__fases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.lab-ac .ac-prog__fases span {
+  border-radius: 999px;
+  padding: 5px 10px;
+  background: rgba(255, 255, 255, 0.1);
+  font:
+    700 0.74rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+.lab-ac .ac-prog__fases span[data-oscuro] {
+  color: var(--ct-dark);
+}
+.lab-ac .ac-mods {
+  display: grid;
+  gap: 8px;
+}
+.lab-ac .ac-mods li {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  border-left: 4px solid var(--g, #ffffff);
+  border-radius: 14px;
+  padding: 11px 14px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 0.93rem;
+}
+.lab-ac .ac-mods__n {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--g, #ffffff);
+  color: var(--ct-dark);
+  font:
+    800 0.85rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+.lab-ac .ac-mods b {
+  font-family: var(--font-poppins), Poppins, sans-serif;
+  font-weight: 600;
+}
+.lab-ac .ac-mods em {
+  display: block;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.82rem;
+  font-style: normal;
+}
+.lab-ac .ac-mods small {
+  color: var(--g, #ffffff);
+  font:
+    600 0.74rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+  white-space: nowrap;
+}
+
+/* ===== Formatos ===== */
+.lab-ac .ac-fmts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.lab-ac .ac-fmt {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 26px 22px;
+  background: #ffffff;
+  box-shadow: 0 12px 34px rgba(30, 41, 59, 0.07);
+}
+.lab-ac .ac-fmt::after {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: var(--c);
+  opacity: 0.16;
+}
+.lab-ac .ac-fmt__ico {
+  font-size: 1.9rem;
+}
+.lab-ac .ac-fmt h3 {
+  margin: 10px 0 6px;
+  font-size: 1.25rem;
+}
+.lab-ac .ac-fmt p {
+  margin: 0;
+  color: var(--ct-muted);
+  font-size: 0.93rem;
+}
+.lab-ac .ac-fmt small {
+  display: inline-block;
+  margin-top: 12px;
+  color: color-mix(in srgb, var(--c) 70%, #000000);
+  font:
+    600 0.76rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+}
+
+/* ===== Cómo aprendes ===== */
+.lab-ac .ac-learn {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.lab-ac .ac-learn > div {
+  border: 1px solid var(--ac-line);
+  border-radius: 24px;
+  padding: 24px 22px;
+  background: var(--ac-soft);
+}
+.lab-ac .ac-learn__who {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.lab-ac .ac-learn__who img {
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--c);
+  border-radius: 50%;
+  background: #ffffff;
+  object-fit: cover;
+}
+.lab-ac .ac-learn h3 {
+  font-size: 1.12rem;
+}
+.lab-ac .ac-learn p {
+  margin: 0;
+  color: var(--ct-muted);
+  font-size: 0.93rem;
+}
+
+/* ===== Ruta en el ecosistema ===== */
+.lab-ac .ac-eco {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.lab-ac .ac-eco a {
+  display: block;
+  border: 2px solid transparent;
+  border-radius: 24px;
+  padding: 22px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(30, 41, 59, 0.07);
+  transition:
+    border-color 0.25s,
+    transform 0.25s;
+}
+.lab-ac .ac-eco a:hover {
+  border-color: var(--c);
+  transform: translateY(-4px);
+}
+.lab-ac .ac-eco .ac-eco--here {
+  border-color: var(--c);
+  background: var(--ct-dark);
+  color: #ffffff;
+}
+.lab-ac .ac-eco__n {
+  color: var(--c);
+  font:
+    800 0.78rem var(--font-poppins),
+    Poppins,
+    sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.lab-ac .ac-eco h3 {
+  margin: 6px 0;
+  font-size: 1.15rem;
+}
+.lab-ac .ac-eco p {
+  margin: 0;
+  color: var(--ct-muted);
+  font-size: 0.9rem;
+}
+.lab-ac .ac-eco .ac-eco--here p {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ===== Para quién ===== */
+.lab-ac .eco-profile {
+  border-top: 0;
+  border-left: 5px solid var(--c);
+}
+.lab-ac .eco-profile h3 {
+  margin: 10px 0 6px;
+  font-size: 1.08rem;
+}
+.lab-ac .eco-profile__nota {
+  display: block;
+  border-radius: 0;
+  padding: 0;
+  background: none;
+  color: color-mix(in srgb, var(--c) 70%, #000000);
+  font-size: 0.76rem;
+}
+.lab-ac .eco-trust > div {
+  background: var(--ac-celeste);
+}
+.lab-ac .eco-trust b {
+  color: var(--ac-celeste-texto);
+}
+
+/* ===== Cierre ===== */
+.lab-ac .eco-final::before {
+  background:
+    radial-gradient(600px 340px at 85% 100%, rgba(0, 180, 216, 0.45), transparent 65%),
+    radial-gradient(500px 300px at 0% 0%, rgba(255, 200, 87, 0.25), transparent 60%);
+}
+.lab-ac .eco-final h2 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1000px) {
+  .lab-ac .ac-hero__wrap,
+  .lab-ac .ac-prog {
+    grid-template-columns: 1fr;
+  }
+  .lab-ac .eco-pains,
+  .lab-ac .ac-flow,
+  .lab-ac .ac-fmts,
+  .lab-ac .ac-learn,
+  .lab-ac .ac-eco {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .lab-ac .ac-flow__arrow {
+    display: none;
+  }
+  .lab-ac .ac-ficha__nexo {
+    top: -60px;
+    right: -10px;
+    height: 130px;
+  }
+}
+@media (max-width: 760px) {
+  .lab-ac .ac-section {
+    padding: 72px 0;
+  }
+  .lab-ac .ac-section--ruta,
+  .lab-ac .ac-section--sin-arriba {
+    padding-top: 0;
+  }
+  .lab-ac .ac-section--cierre {
+    padding: 0 0 72px;
+  }
+  .lab-ac .ac-prog {
+    padding: 24px;
+  }
+}
+@media (max-width: 560px) {
+  .lab-ac .eco-pains,
+  .lab-ac .ac-flow,
+  .lab-ac .ac-fmts,
+  .lab-ac .ac-learn,
+  .lab-ac .ac-eco,
+  .lab-ac .ac-ficha__grid {
+    grid-template-columns: 1fr;
+  }
+  .lab-ac .ac-mods li {
+    grid-template-columns: 34px 1fr;
+  }
+  .lab-ac .ac-mods small {
+    grid-column: 2;
+    white-space: normal;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lab-ac .ac-tabs button,
+  .lab-ac .ac-eco a,
+  .lab-ac .eco-pains > div {
+    transition: none;
+  }
+  .lab-ac .ac-eco a:hover,
+  .lab-ac .eco-pains > div:hover {
+    transform: none;
+  }
+}

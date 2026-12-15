@@ -2,17 +2,7 @@
 
 import { type ReactNode, useEffect, useRef } from "react";
 
-import { paginaCssB64 } from "./estilos";
-
-function decode(b64: string): string {
-  if (typeof window === "undefined") {
-    return Buffer.from(b64, "base64").toString("utf-8");
-  }
-  // atob da binario; reinterpretar como UTF-8 para conservar acentos/emojis.
-  const binary = atob(b64);
-  const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
-  return new TextDecoder("utf-8").decode(bytes);
-}
+import { paginaCss } from "./estilos";
 
 type PaginaCursoProps = {
   /** CSS adicional específico de la página (overrides), opcional. */
@@ -42,7 +32,7 @@ export function PaginaCurso({ extraCss = "", children }: PaginaCursoProps) {
       font-family: var(--sans);
     }
   `;
-  const css = decode(paginaCssB64);
+  const css = paginaCss;
 
   useEffect(() => {
     const root = rootRef.current;

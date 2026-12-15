@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 import { footer, site } from "@/content/site";
@@ -18,12 +19,12 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="ct-container footer-grid">
-        <a className="footer-brand brand" href="/" aria-label={`${site.name}, inicio`}>
+        <Link className="footer-brand brand" href="/" aria-label={`${site.name}, inicio`}>
           <span className="brand-wordmark">
             concienTIC
             <small>INTELIGENCIA DIGITAL CONSCIENTE</small>
           </span>
-        </a>
+        </Link>
         <nav className="footer-links" aria-label="Pie de página">
           {footer.links.map((link) => (
             <a key={link.href} href={link.href}>

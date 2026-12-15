@@ -1,3 +1,4 @@
+// Archivado v8 (spec §17): fuera de la home y del menú; no publicado. Pendiente decisión de Jeimy (pregunta 4).
 import type { CSSProperties } from "react";
 
 import { methodology } from "@/content/site";

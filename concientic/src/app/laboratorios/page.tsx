@@ -2,18 +2,26 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { LabCardGrid } from "@/components/laboratorios/lab-card-grid";
-import { laboratorios } from "@/content/laboratorios";
+import { laboratoriosPagina } from "@/content/laboratorios-pagina";
+import "./laboratorios-v8.css";
 
-const { hero, labs, enfoque, finalCta } = laboratorios;
+const { meta, hero, labs, enfoque, finalCta } = laboratoriosPagina;
 
 export const metadata: Metadata = {
-  title: laboratorios.meta.title,
-  description: laboratorios.meta.description,
+  title: { absolute: meta.title },
+  description: meta.description,
+  alternates: { canonical: "/laboratorios" },
+  openGraph: {
+    title: meta.title,
+    description: meta.description,
+    url: "/laboratorios",
+    images: ["/brand/logo-concientic.png"],
+  },
 };
 
 export default function LaboratoriosPage() {
   return (
-    <div className="labs-page">
+    <div className="eco labs-v8 labs-page">
       <section className="section-tint" id={labs.id}>
         <div className="ct-container">
           <div className="section-head">

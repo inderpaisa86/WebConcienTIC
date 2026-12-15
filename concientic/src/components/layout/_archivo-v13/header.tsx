@@ -37,9 +37,9 @@ export function Header() {
         </nav>
 
         <div className="header-actions">
-          <a className="ct-button ct-button--dark" href="/#experiencia">
+          <Link className="ct-button ct-button--dark" href="/#experiencia">
             Encuentra tu ruta ↗
-          </a>
+          </Link>
           <button
             className="mobile-menu-button"
             type="button"
@@ -64,9 +64,9 @@ export function Header() {
               </li>
             ))}
             <li>
-              <a href="/#experiencia" onClick={() => setOpen(false)}>
+              <Link href="/#experiencia" onClick={() => setOpen(false)}>
                 Encuentra tu ruta ↗
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

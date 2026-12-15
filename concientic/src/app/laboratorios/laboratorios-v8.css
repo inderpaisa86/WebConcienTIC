@@ -1,0 +1,61 @@
+/*
+ * /laboratorios v8 (spec §23). La página conserva los estilos vigentes de .labs-page
+ * (globals.css) y aquí solo se agrega lo nuevo de las cinco tarjetas: Guardián guía,
+ * estado (StatusPill), color de acento por laboratorio y foco visible del enlace.
+ * Todas las reglas van prefijadas por .labs-v8.
+ */
+
+/* El preflight de Tailwind quita la negrita por defecto de h2/h3; la referencia vigente la usa. */
+.labs-v8 :where(h2, h3) {
+  font-weight: 700;
+}
+
+.labs-v8 .lab-guide {
+  width: 70px;
+  height: 70px;
+  flex: none;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, white);
+  border-radius: 19px;
+  background: color-mix(in srgb, var(--accent) 12%, white);
+}
+
+.labs-v8 .lab-guide .eco-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.labs-v8 .card-top .eco-status {
+  flex: none;
+}
+
+.labs-v8 .tag {
+  color: color-mix(in srgb, var(--accent) 78%, black);
+}
+
+.labs-v8 .card-link {
+  color: color-mix(in srgb, var(--accent) 78%, black);
+  text-decoration: none;
+}
+
+.labs-v8 .card-link:focus-visible {
+  outline: 3px solid var(--ct-cyan);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* Cinco tarjetas en dos columnas: la última ocupa el ancho completo. */
+@media (min-width: 651px) {
+  .labs-v8 .lab-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .labs-v8 .lab-card:hover {
+    transform: none;
+  }
+}
