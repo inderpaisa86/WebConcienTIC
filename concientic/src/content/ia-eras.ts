@@ -3,7 +3,7 @@
 
 export const eras = [
   {
-    y: "Antes de 1950",
+    y: "1943 – 1955",
     s: "Raíces",
     t: "Los sueños mecánicos",
     c: "#94A3B8",
@@ -16,10 +16,11 @@ export const eras = [
       ["Antigüedad", "El ábaco: la primera tecnología para calcular"],
       ["1843", "Ada Lovelace escribe lo que hoy se considera el primer algoritmo"],
       ["1936", "Alan Turing describe una máquina capaz de ejecutar cualquier cálculo"],
+      ["1950", "Turing propone su famosa prueba de inteligencia"],
     ],
   },
   {
-    y: "1950 – 1969",
+    y: "1956 – 1973",
     s: "Nacimiento",
     t: "¿Pueden pensar las máquinas?",
     c: "#00B4D8",
@@ -29,16 +30,15 @@ export const eras = [
     lesson:
       "Los nombres y las promesas llegan antes que los resultados. Verifica siempre qué puede hacer de verdad una tecnología.",
     m: [
-      ["1950", "Turing propone su famosa prueba de inteligencia"],
       ["1956", "En Dartmouth nace el término «inteligencia artificial»"],
       ["1958", "El perceptrón: una primera neurona artificial"],
       ["1966", "ELIZA conversa con personas siguiendo reglas simples"],
     ],
   },
   {
-    y: "1970 – 1996",
-    s: "Inviernos",
-    t: "Inviernos y sistemas expertos",
+    y: "1974 – 1993",
+    s: "Inviernos y sistemas expertos",
+    t: "Cuando las promesas se enfrían",
     c: "#0077FF",
     g: "lex",
     story:
@@ -53,7 +53,7 @@ export const eras = [
     ],
   },
   {
-    y: "1997 – 2016",
+    y: "1993 – 2016",
     s: "Aprendizaje",
     t: "Las máquinas aprenden de los datos",
     c: "#00C49A",
@@ -69,7 +69,7 @@ export const eras = [
     ],
   },
   {
-    y: "2017 – 2023",
+    y: "2017 – 2024",
     s: "Generativa",
     t: "La IA que crea",
     c: "#6C63FF",
@@ -83,22 +83,22 @@ export const eras = [
       ["2018 – 2021", "Los grandes modelos de lenguaje crecen en escala"],
       ["2022", "La IA conversacional llega a millones de personas"],
       ["2023", "Modelos multimodales: texto, imagen, voz y código"],
+      ["2023", "ISO/IEC 42001: primera norma de gestión de IA"],
+      ["2024", "Entra en vigor la Ley de IA de la Unión Europea"],
     ],
   },
   {
-    y: "2024 – 2026",
+    y: "2025 – 2026",
     s: "Agéntica",
     t: "La IA que actúa",
     c: "#FF7A00",
     g: "locky",
     story:
-      "Los modelos ya no solo responden: usan herramientas, navegan, programan y ejecutan tareas de varios pasos. Laboratorios de todo el mundo compiten en una arena global, y llegan las primeras reglas: la Ley de IA de la Unión Europea y la norma ISO/IEC 42001.",
+      "Los modelos ya no solo responden: usan herramientas, navegan, programan y ejecutan tareas de varios pasos. Laboratorios de todo el mundo compiten en una arena global, y las reglas que llegaron en la era anterior, como la Ley de IA de la Unión Europea y la norma ISO/IEC 42001, empiezan a aplicarse.",
     lesson:
       "Cuando la IA actúa, la gobernanza deja de ser opcional. Supervisión humana, riesgos gestionados y responsabilidad clara.",
     m: [
-      ["2023", "ISO/IEC 42001: primera norma de gestión de IA"],
-      ["2024", "Entra en vigor la Ley de IA de la Unión Europea"],
-      ["2024 – 2026", "Agentes que usan herramientas y completan tareas"],
+      ["2025 – 2026", "Agentes que usan herramientas y completan tareas"],
       ["2026", "Competencia global entre laboratorios de IA"],
     ],
   },

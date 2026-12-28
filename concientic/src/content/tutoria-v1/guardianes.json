@@ -1,0 +1,58 @@
+{
+ "byte": {
+  "nombre": "Byte",
+  "genero": "masculino",
+  "competencia": "Alfabetización digital",
+  "color": "#00c49a",
+  "imagen": "/tutoria/guardianes/byte.webp",
+  "voz_azure": "es-CO-GonzaloNeural"
+ },
+ "nova": {
+  "nombre": "Nova",
+  "genero": "masculino",
+  "competencia": "Innovación",
+  "color": "#ff7a00",
+  "imagen": "/tutoria/guardianes/nova.webp",
+  "voz_azure": "es-CO-GonzaloNeural"
+ },
+ "nexo": {
+  "nombre": "Nexo",
+  "genero": "masculino",
+  "competencia": "Conexión",
+  "color": "#00b4d8",
+  "imagen": "/tutoria/guardianes/nexo.webp",
+  "voz_azure": "es-CO-GonzaloNeural"
+ },
+ "lex": {
+  "nombre": "Lex",
+  "genero": "masculino",
+  "competencia": "Pensamiento crítico",
+  "color": "#ffc857",
+  "imagen": "/tutoria/guardianes/lex.webp",
+  "voz_azure": "es-CO-GonzaloNeural"
+ },
+ "dq": {
+  "nombre": "Detective DQ",
+  "genero": "femenino",
+  "competencia": "Discernimiento",
+  "color": "#6c63ff",
+  "imagen": "/tutoria/guardianes/detective.webp",
+  "voz_azure": "es-CO-SalomeNeural"
+ },
+ "locky": {
+  "nombre": "Locky",
+  "genero": "masculino",
+  "competencia": "Seguridad",
+  "color": "#0077ff",
+  "imagen": "/tutoria/guardianes/locky.webp",
+  "voz_azure": "es-CO-GonzaloNeural"
+ },
+ "emi": {
+  "nombre": "Emi",
+  "genero": "femenino",
+  "competencia": "Empatía y bienestar",
+  "color": "#ff6eb6",
+  "imagen": "/tutoria/guardianes/emi.webp",
+  "voz_azure": "es-CO-SalomeNeural"
+ }
+}

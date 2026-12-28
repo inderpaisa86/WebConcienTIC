@@ -501,7 +501,7 @@ export const acComo = {
       color: "var(--ct-emi)",
       guardian: "emi",
       titulo: "Con TutorIA",
-      texto: "Un acompañamiento según tu cargo o rol para resolver dudas y practicar.",
+      texto: "Cápsulas cortas y retos según tu oficio para practicar.",
     },
     {
       color: "var(--ct-lex)",
@@ -544,7 +544,7 @@ export const acRuta = {
       color: "var(--ct-nova)",
       etiqueta: "Acompañamiento",
       titulo: "TutorIA",
-      texto: "Practica con un acompañamiento según tu rol.",
+      texto: "Practica con cápsulas y retos según tu oficio.",
       // La referencia enlazaba a /laboratorios porque TutorIA aún no tenía landing.
       href: "/laboratorios/tutoria",
     },

@@ -1,103 +1,85 @@
-// Copy literal de entregables_v8/docs/reference-v14/tutoria.html.
-// Las eras de la IA viven en ./ia-eras.ts y los roles en ./tutoria-roles.ts.
+// Copy de la landing de TutorIA v1 (spec tutoria-v1 y correcciones-concientic, 28 de diciembre de 2026).
+// Las eras de la IA viven en ./ia-eras.ts; las cápsulas, retos y familias en ./tutoria-v1/*.json.
 // Las cadenas pueden contener <b>…</b>; se renderizan con TextoConEnfasis (sin HTML crudo).
 
 export const tuMeta = {
-  title: "TutorIA · Tu tutor de inteligencia artificial según tu rol | ConcienTIC",
+  title: "TutorIA · Entiende la IA y prepárate para el trabajo que viene | ConcienTIC",
   description:
-    "TutorIA es el tutor de inteligencia artificial de ConcienTIC: aprende IA según tu rol, acompañado por los Guardianes y entrenado con la evidencia real de nuestros laboratorios.",
+    "TutorIA es una IA de ConcienTIC para mayores de 18 años: rutas de cápsulas de máximo 10 minutos sobre qué es la IA, su impacto en el trabajo y las habilidades para adquirir, cambiar y potenciar.",
   ruta: "/laboratorios/tutoria",
   imagen: "/guardians/byte.png",
 } as const;
 
+export const rutaApp = "/laboratorios/tutoria/ruta";
+
 export const tuLabBar = {
-  nombre: "TutorIA · Tutor de IA",
+  nombre: "TutorIA · Laboratorio 04",
   anclas: [
+    { label: "Tus tres ejes", href: "#ejes" },
+    { label: "Tu oficio", href: "#oficio" },
+    { label: "Cómo funciona", href: "#funciona" },
     { label: "Evolución de la IA", href: "#historia" },
-    { label: "Tu rol", href: "#roles" },
-    { label: "Cómo aprende", href: "#entrenamiento" },
-    { label: "Cómo te acompaña", href: "#sesion" },
   ],
-  cta: { label: "Quiero mi tutor", href: "#lista" },
+  cta: { label: "Quiero mi tutor", href: rutaApp },
 } as const;
 
 export const tuHero = {
   pill: "● Laboratorio 04 · En entrenamiento",
-  titulo: "Tu tutor de IA,",
-  destacado: "a la medida de tu rol.",
-  lead: "TutorIA te guía para aprender inteligencia artificial desde lo que haces todos los días. Está entrenado con el trabajo teórico y práctico de nuestros laboratorios, y te acompaña con los Guardianes, paso a paso y a tu ritmo.",
-  ctaPrincipal: { label: "Elige tu rol →", href: "#roles" },
+  titulo: "Entiende la IA y",
+  destacado: "prepárate para el trabajo que viene.",
+  lead: "Rutas de cápsulas de máximo 10 minutos sobre qué es la IA, cómo cambia el trabajo y qué habilidades adquirir, cambiar y potenciar. Los Guardianes te lo cuentan en conversación y practicas con casos reales de tu oficio.",
+  nota: "TutorIA es una IA de ConcienTIC para personas mayores de 18 años. No pide registro, nombre ni datos personales.",
+  ctaPrincipal: { label: "Armar mi ruta →", href: "#diagnostico" },
   ctaSecundario: { label: "Cómo llegamos aquí", href: "#historia" },
-  rolesLabel: "Algunos roles",
-  roles: [
-    "🧶 Emprendimiento",
-    "🦺 SST y gestión",
-    "⚖️ Cumplimiento",
-    "🍎 Docencia",
-    "📊 Datos",
-    "+3 roles",
-  ],
 } as const;
 
-export type MensajeChat =
-  | { tipo: "usuario"; avatar: string; texto: string; retraso: number }
-  | { tipo: "ruta"; texto: string; retraso: number }
-  | {
-      tipo: "guardian";
-      slug: "locky" | "detective-dq";
-      alt: string;
-      rotulo: string;
-      color: string;
-      texto: string;
-      retraso: number;
-    };
+export const tuEjes = {
+  pill: "Tres ejes",
+  titulo: "Una ruta de 10 cápsulas",
+  destacado: "en tres ejes.",
+  lead: "El diagnóstico ordena los ejes según lo que quieras resolver primero.",
+  cierre: "cápsulas",
+} as const;
 
-export const tuChat = {
-  label: "Ejemplo de conversación con TutorIA",
-  nombre: "TutorIA",
-  rotulo: "Ejemplo ilustrativo",
-  // `retraso` en segundos: orden de aparición de la animación (una sola vez).
-  mensajes: [
+export const tuFamilias = {
+  pill: "Tu oficio",
+  titulo: "Siete familias de oficio,",
+  destacado: "una ruta para cada una.",
+  lead: "En cada cápsula, los ejemplos y los retos son de tu familia de oficio. Eliges la tuya en la primera pregunta del diagnóstico.",
+} as const;
+
+export const tuFunciona = {
+  pill: "Cómo funciona",
+  titulo: "Cada cápsula tiene",
+  destacado: "tres partes.",
+  pasos: [
     {
-      tipo: "usuario",
-      avatar: "SST",
-      texto:
-        "Soy responsable de SST. ¿Cómo puedo usar IA para actualizar mi matriz de peligros sin perder rigor?",
-      retraso: 0.3,
-    },
-    {
-      tipo: "ruta",
-      texto: "El orquestador elige a <b>Locky</b> y <b>Detective DQ</b> para tu pregunta",
-      retraso: 1.3,
-    },
-    {
-      tipo: "guardian",
-      slug: "locky",
-      alt: "Locky",
-      rotulo: "Locky · Seguridad",
-      color: "var(--ct-locky)",
-      texto:
-        "La IA puede proponerte peligros por actividad, pero tú validas en campo. Empecemos con un prompt que cite el Decreto 1072 y la Resolución 0312.",
-      retraso: 2,
-    },
-    {
-      tipo: "guardian",
-      slug: "detective-dq",
-      alt: "Detective DQ",
-      rotulo: "Detective DQ · Discernimiento",
       color: "var(--ct-dq)",
+      titulo: "Mira y escucha",
       texto:
-        "Te muestro cómo verificar lo que te propone la IA. Practícalo luego en Siginex: es tu reto de esta semana.",
-      retraso: 3.4,
+        "Una conversación entre el Guardián experto y Detective DQ, la curiosa. El texto aparece al ritmo de la voz.",
     },
-  ] satisfies readonly MensajeChat[],
+    {
+      color: "var(--ct-nova)",
+      titulo: "Reto práctico",
+      texto:
+        "Un reto guiado de tu familia de oficio, con tres decisiones y la explicación de cada una.",
+    },
+    {
+      color: "var(--ct-lex)",
+      titulo: "Comprueba",
+      texto:
+        "Una mini evaluación de 3 preguntas. Con 2 o más aciertos sigues la ruta; con menos, Emi te propone repasar.",
+    },
+  ],
+  nota: "Todo el contenido viene de una biblioteca revisada y aprobada por ConcienTIC, con sus fuentes a la vista. TutorIA no genera respuestas en vivo.",
 } as const;
 
 export const tuEvolucion = {
   pill: "La evolución del aprendizaje en ConcienTIC",
   titulo: "De los recursos a los cursos,",
-  destacado: "y de los cursos a un tutor.",
-  lead: "La Academia ConcienTIC en Hotmart sigue siendo nuestra escuela. TutorIA es el siguiente paso: un acompañamiento continuo que se adapta a ti.",
+  destacado: "y de los cursos a las rutas.",
+  lead: "La Academia ConcienTIC en Hotmart sigue siendo nuestra escuela. TutorIA es el siguiente paso: rutas cortas para entender la IA y prepararte para el trabajo que viene.",
   peldanos: [
     {
       color: "var(--ct-byte)",
@@ -115,9 +97,9 @@ export const tuEvolucion = {
     },
     {
       color: "#7FF0D2",
-      etiqueta: "Practica · Acompañado",
+      etiqueta: "Practica · A tu ritmo",
       titulo: "TutorIA",
-      texto: "Un tutor que conoce tu rol, recuerda tu progreso y te propone el siguiente reto.",
+      texto: "Cápsulas de máximo 10 minutos y retos de tu oficio, a tu ritmo y sin registro.",
       nuevo: "Nuevo",
       guardianAlt: "Byte",
     },
@@ -137,11 +119,11 @@ export const tuHistoria = {
   inicial: 5,
 } as const;
 
+/**
+ * OBSOLETO: lo usa solo components/labs/selector-roles.tsx, que ya no se muestra en ninguna página.
+ * Se elimina junto con selector-roles.tsx y content/tutoria-roles.ts cuando Jose autorice borrarlos.
+ */
 export const tuRoles = {
-  pill: "Tu rol, tu ruta",
-  titulo: "Elige tu rol y mira",
-  destacado: "cómo te acompaña TutorIA.",
-  lead: "Estos son los roles que hoy trabajan en nuestros laboratorios. Para cada uno, TutorIA sabe qué tareas transforma la IA, qué aprender primero y qué riesgos cuidar.",
   tablistLabel: "Roles",
   acompana: "Te acompaña",
   usosTitulo: "Hoy la IA te ayuda a",
@@ -149,99 +131,20 @@ export const tuRoles = {
   nivel: "Nivel",
   retoTitulo: "Tu primer reto",
   riesgoTitulo: "El riesgo que cuidamos",
-  /** Índice de "SST y sistemas de gestión" en tutoria-roles.ts. */
   inicial: 1,
 } as const;
 
-export const tuEntrenamiento = {
-  pill: "Cómo aprende TutorIA",
-  titulo: "Entrenado con lo que",
-  destacado: "ya hicimos de verdad.",
-  lead: "TutorIA no aprende de internet en general: aprende de la evidencia de nuestros laboratorios, de la Academia y de la Biblioteca abierta. Un orquestador decide qué Guardián te responde según tu pregunta, tu rol y tu momento.",
-  fuentes: [
-    {
-      color: "var(--ct-nova)",
-      titulo: "El Arte que Conecta",
-      texto: "Fichas de evidencia de emprendimiento creativo",
-      href: "/laboratorios/emprendimiento-creativo",
-    },
-    {
-      color: "var(--ct-locky)",
-      titulo: "Siginex",
-      texto: "521 preguntas normativas y planes de mejora",
-      href: "/laboratorios/siginex",
-    },
-    {
-      color: "var(--ct-dq)",
-      titulo: "DQNexus",
-      texto: "Diagnóstico de 7 dimensiones digitales",
-      href: "/laboratorios/dqnexus",
-    },
-    {
-      color: "var(--ct-nexo)",
-      titulo: "Academia y Biblioteca",
-      texto: "Programas, lecciones y recursos verificados",
-      href: "/laboratorios/academia",
-    },
-  ],
-  nucleo: {
-    titulo: "Orquestador TutorIA",
-    lineas: ["7 Guardianes especializados", "+ memoria de tu progreso"],
-  },
-  salidas: [
-    { color: "var(--ct-byte)", titulo: "Explica", texto: "Conceptos según tu nivel y tu rol" },
-    {
-      color: "var(--ct-nova)",
-      titulo: "Propone retos",
-      texto: "Prácticas cortas con tus tareas reales",
-    },
-    {
-      color: "var(--ct-dq)",
-      titulo: "Revisa",
-      texto: "Te da retroalimentación sobre tu evidencia",
-    },
-    { color: "var(--ct-emi)", titulo: "Cuida tu ritmo", texto: "Pausas y equilibrio, sin presión" },
-  ],
-} as const;
-
-export const tuSesion = {
-  pill: "Cómo te acompaña",
-  titulo: "Un ciclo de aprendizaje",
-  destacado: "que no se queda en teoría.",
-  pasos: [
-    { color: "var(--ct-dq)", titulo: "Te conoce", texto: "Tu rol y tu diagnóstico de DQNexus." },
-    {
-      color: "var(--ct-byte)",
-      titulo: "Traza tu ruta",
-      texto: "Un plan de 30 días según tu nivel.",
-    },
-    { color: "var(--ct-nova)", titulo: "Te reta", texto: "Un reto semanal con tus tareas reales." },
-    {
-      color: "var(--ct-nexo)",
-      titulo: "Practicas",
-      texto: "En un laboratorio o en tu propio trabajo.",
-    },
-    {
-      color: "var(--ct-lex)",
-      titulo: "Muestras evidencia",
-      texto: "Antes, con IA y tiempo liberado.",
-    },
-    { color: "var(--ct-emi)", titulo: "Subes de nivel", texto: "Y el ciclo vuelve a empezar." },
-  ],
-  nota: "Tu evidencia también enriquece la Academia: lo que aprendes ayuda a quien viene detrás.",
-} as const;
-
 export const tuResponsable = {
-  pill: "Un tutor con criterio",
+  pill: "Una IA con criterio",
   titulo: "La IA tiene un papel.",
   destacado: "Tú conservas el protagonismo.",
   items: [
     {
       color: "var(--ct-emi)",
       guardian: "emi",
-      titulo: "Bienestar primero",
+      titulo: "Tu salud, con un profesional",
       texto:
-        "Emi cuida tu ritmo: sin rankings, sin presión para permanecer. Si notas agotamiento, TutorIA te invita a pausar.",
+        "TutorIA no acompaña temas de salud mental ni asume responsabilidad en ellos. Si notas malestar, busca a un profesional de la salud y las líneas de atención de tu ciudad o de tu país.",
     },
     {
       color: "var(--ct-lex)",
@@ -255,23 +158,24 @@ export const tuResponsable = {
       guardian: "locky",
       titulo: "Tus datos, protegidos",
       texto:
-        "Tratamiento de datos según la Ley 1581 de 2012 y riesgos de IA gestionados con ISO/IEC 23894.",
+        "El diagnóstico no pide nombre ni datos personales y tu avance se guarda solo en tu navegador, según la Ley 1581 de 2012.",
     },
     {
       color: "var(--ct-dq)",
       guardian: "detective-dq",
       titulo: "Transparencia",
-      texto: "Siempre sabrás que hablas con una IA y de dónde viene lo que te enseña.",
+      texto:
+        "Siempre sabrás que TutorIA es una IA y de dónde viene lo que te enseña: cada cápsula muestra sus fuentes.",
     },
   ],
 } as const;
 
 export const tuCierre = {
-  titulo: "Aprende IA",
-  destacado: "desde lo que haces.",
+  titulo: "Entiende la IA",
+  destacado: "a tu ritmo.",
   texto:
-    "TutorIA está en entrenamiento. Déjanos tu correo y tu rol, y te invitamos a la primera cohorte de prueba. También podemos acompañar pilotos con equipos de organizaciones.",
-  tutor: { cta: "Quiero mi tutor →", dialogoTitulo: "TutorIA · Quiero mi tutor" },
+    "TutorIA está en entrenamiento. Arma tu ruta ahora, sin registro ni datos personales. También podemos acompañar pilotos con equipos de organizaciones.",
+  tutor: { cta: "Quiero mi tutor →", href: rutaApp },
   piloto: { cta: "Piloto para mi equipo", dialogoTitulo: "TutorIA · Piloto para mi equipo" },
   guardianes: [
     { slug: "emi", alt: "" },

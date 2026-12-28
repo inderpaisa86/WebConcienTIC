@@ -315,7 +315,7 @@ export const dqRuta = {
       guardian: "nova",
       etiqueta: "Paso 3 · Acompañamiento",
       titulo: "TutorIA",
-      texto: "Un acompañamiento según tu cargo o rol, para practicar y no avanzar sola o solo.",
+      texto: "Rutas de cápsulas cortas según tu oficio, para practicar y no avanzar sola o solo.",
       enlace: { label: "Conocer TutorIA →", href: "/laboratorios/tutoria" },
     },
   ],

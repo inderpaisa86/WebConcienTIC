@@ -1,0 +1,72 @@
+{
+ "oecd": {
+  "nombre": "OCDE, definición de sistema de IA",
+  "url": "https://oecd.ai/en/wonk/ai-system-definition-update",
+  "en_ingles": true
+ },
+ "goo": {
+  "nombre": "Google, introducción a los modelos de lenguaje",
+  "url": "https://developers.google.com/machine-learning/resources/intro-llms",
+  "en_ingles": true
+ },
+ "oai": {
+  "nombre": "OpenAI, ¿ChatGPT dice la verdad?",
+  "url": "https://help.openai.com/en/articles/8313428",
+  "en_ingles": true
+ },
+ "w1": {
+  "nombre": "WEF, Future of Jobs 2027 (comunicado)",
+  "url": "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032",
+  "en_ingles": true
+ },
+ "w2": {
+  "nombre": "WEF, Future of Jobs 2027, capítulo 2",
+  "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/2-jobs-outlook",
+  "en_ingles": true
+ },
+ "w0": {
+  "nombre": "WEF, Future of Jobs 2027",
+  "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027/",
+  "en_ingles": true
+ },
+ "ws": {
+  "nombre": "WEF, cinco historias del trabajo en 2026",
+  "url": "https://www.weforum.org/stories/education-and-skills/future-of-work-2026-five-stories-that-shaped-employment",
+  "en_ingles": true
+ },
+ "gpriv": {
+  "nombre": "Google, Centro de privacidad de Gemini",
+  "url": "https://support.google.com/gemini/answer/13594961?hl=es-419",
+  "en_ingles": false
+ },
+ "aa": {
+  "nombre": "Anthropic Academy",
+  "url": "https://www.anthropic.com/learn",
+  "en_ingles": true
+ },
+ "bid": {
+  "nombre": "BID, De la digitalización a la inteligencia artificial (2026)",
+  "url": "https://publications.iadb.org/es/de-la-digitalizacion-la-inteligencia-artificial-como-transformar-las-promesas-en-productividad",
+  "en_ingles": false
+ },
+ "ant": {
+  "nombre": "Anthropic, cómo pedir con claridad",
+  "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/be-clear-and-direct",
+  "en_ingles": true
+ },
+ "l1581": {
+  "nombre": "Ley 1581 de 2012",
+  "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981",
+  "en_ingles": false
+ },
+ "ibm": {
+  "nombre": "IBM, ¿qué son los agentes de IA?",
+  "url": "https://www.ibm.com/think/topics/ai-agents",
+  "en_ingles": true
+ },
+ "dart": {
+  "nombre": "Dartmouth College, origen del término IA",
+  "url": "https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth",
+  "en_ingles": true
+ }
+}

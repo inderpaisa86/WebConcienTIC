@@ -48,7 +48,7 @@ export const ecosistema = {
       number: "02 · Aprendizaje inteligente",
       name: "TutorIA",
       description:
-        "Un acompañante para comprender conceptos, practicar, resolver dudas y avanzar con mayor autonomía.",
+        "Rutas de cápsulas de máximo 10 minutos para entender la IA, su impacto en el trabajo y las habilidades que necesitas, con práctica de tu oficio.",
       cta: { label: "Conocer la experiencia ↗", href: "#experiencia" },
     },
     {

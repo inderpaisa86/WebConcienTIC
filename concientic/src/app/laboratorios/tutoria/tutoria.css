@@ -50,41 +50,17 @@
   gap: 12px;
 }
 
-/* ===== Barra del laboratorio (oscura) ===== */
-.lab-tu .eco-lab-bar {
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  border-bottom: 0;
-  background: rgba(18, 36, 55, 0.92);
-  --eco-btn-fill: #ffffff;
-  --eco-btn-fill-text: var(--ct-dark);
-}
-.lab-tu .eco-lab-bar__name {
-  color: #ffffff;
-}
+/* ===== Portada (estilo claro de laboratorio, como Academia y Siginex) ===== */
 .lab-tu .eco-lab-bar__name b {
-  box-shadow: 0 0 0 4px rgba(0, 196, 154, 0.3);
+  box-shadow: 0 0 0 4px #cdf1e6;
 }
-.lab-tu .eco-lab-bar a:not(.eco-btn) {
-  color: rgba(255, 255, 255, 0.72);
-}
-.lab-tu .eco-lab-bar a:not(.eco-btn):hover {
-  color: #ffffff;
-}
-
-/* ===== Portada ===== */
 .lab-tu .tu-hero {
   position: relative;
   overflow: hidden;
-  padding: 80px 0 110px;
+  padding: 76px 0 90px;
   background:
-    radial-gradient(900px 520px at 90% 10%, rgba(108, 99, 255, 0.4), transparent 60%),
-    radial-gradient(800px 480px at 0% 90%, rgba(0, 196, 154, 0.32), transparent 60%), var(--ct-dark);
-  color: #ffffff;
-  --eco-btn-fill: #ffffff;
-  --eco-btn-fill-text: var(--ct-dark);
-}
-.lab-tu .tu-hero .eco-network {
-  opacity: 0.5;
+    radial-gradient(800px 480px at 92% 0%, rgba(108, 99, 255, 0.16), transparent 60%),
+    radial-gradient(800px 520px at 0% 100%, rgba(0, 196, 154, 0.2), transparent 60%), #fbfcfd;
 }
 .lab-tu .tu-hero__wrap {
   position: relative;
@@ -92,45 +68,98 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 44px;
-  align-items: center;
+  align-items: start;
 }
 .lab-tu .tu-hero__pill {
-  border: 1px solid rgba(0, 196, 154, 0.4);
-  background: rgba(0, 196, 154, 0.16);
-  color: #7ff0d2;
+  border: 1px solid rgba(0, 168, 132, 0.3);
 }
 .lab-tu .tu-hero h1 {
   margin: 20px 0 0;
-  font-size: clamp(2.4rem, 5.2vw, 4.2rem);
+  font-size: clamp(2.2rem, 4.8vw, 3.8rem);
   font-weight: 800;
+}
+.lab-tu .tu-hero .tu-light {
+  background: linear-gradient(120deg, #008f70, #0087a3 50%, #5a52e0);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 .lab-tu .tu-hero__lead {
   max-width: 52ch;
-  margin: 22px 0 30px;
-  color: rgba(255, 255, 255, 0.75);
+  margin: 22px 0 14px;
+  color: var(--ct-muted);
   font-size: 1.15rem;
 }
+.lab-tu .tu-hero__nota {
+  max-width: 52ch;
+  margin: 0 0 28px;
+  color: var(--ct-muted);
+  font-size: 0.95rem;
+}
 .lab-tu .tu-hero .eco-btn--line {
-  border-color: rgba(255, 255, 255, 0.35);
-  color: #ffffff;
+  border-color: rgba(13, 27, 42, 0.3);
+  color: var(--ct-dark);
 }
-.lab-tu .tu-roles-mini {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 28px;
-}
-.lab-tu .tu-roles-mini li {
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 999px;
-  padding: 7px 13px;
-  background: rgba(255, 255, 255, 0.08);
-  font:
-    600 0.8rem var(--font-poppins),
-    Poppins,
-    sans-serif;
+.lab-tu .tu-diag {
+  scroll-margin-top: 96px;
 }
 
+/* ===== Tres ejes y familias de oficio ===== */
+.lab-tu .tu-ejes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.lab-tu .tu-eje {
+  border-top: 5px solid var(--c);
+  border-radius: 24px;
+  padding: 24px 22px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(30, 41, 59, 0.07);
+}
+.lab-tu .tu-eje img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.lab-tu .tu-eje h3 {
+  margin: 12px 0 2px;
+  font-size: 1.25rem;
+}
+.lab-tu .tu-eje__n {
+  margin: 0 0 10px;
+  color: var(--ct-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.lab-tu .tu-eje ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.95rem;
+}
+.lab-tu .tu-familias {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 12px;
+}
+.lab-tu .tu-familias li {
+  display: grid;
+  gap: 4px;
+  border: 1px solid var(--tu-line);
+  border-radius: 20px;
+  padding: 18px;
+  background: #ffffff;
+}
+.lab-tu .tu-familias b {
+  font-family: var(--font-poppins), Poppins, sans-serif;
+}
+.lab-tu .tu-familias span {
+  color: var(--ct-muted);
+  font-size: 0.88rem;
+}
 /* Conversación de ejemplo */
 .lab-tu .chat {
   position: relative;
@@ -857,6 +886,9 @@
   grid-template-columns: repeat(6, 1fr);
   gap: 12px;
 }
+.lab-tu .tu-loop--tres {
+  grid-template-columns: repeat(3, 1fr);
+}
 .lab-tu .tu-loop li {
   position: relative;
   border-top: 5px solid var(--c);
@@ -938,6 +970,7 @@
   .lab-tu .tu-hero__wrap,
   .lab-tu .eras__panel,
   .lab-tu .roles__card,
+  .lab-tu .tu-ejes,
   .lab-tu .tu-ladder {
     grid-template-columns: 1fr;
   }

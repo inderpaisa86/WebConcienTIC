@@ -53,7 +53,7 @@ export const laboratorios = [
     nombre: "TutorIA",
     area: "Aprendizaje acompañado",
     descripcion:
-      "Tutor de inteligencia artificial que acompaña a cada persona según su cargo o rol, entrenado con la evidencia de los laboratorios.",
+      "Rutas de cápsulas de máximo 10 minutos para entender la IA, su impacto en el trabajo y las habilidades que necesitas, según tu oficio.",
     esencia: "Aprender a tu ritmo, sin perder el criterio propio.",
     estado: "proximamente" as EstadoLab, // landing: "En entrenamiento"
     guardian: "byte",

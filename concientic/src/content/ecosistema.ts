@@ -26,7 +26,7 @@ export const notasLegales: Readonly<Record<string, string>> = {
   "/laboratorios/academia":
     "La Academia ConcienTIC es el laboratorio de formación del ecosistema. Sus programas se publican en Hotmart.",
   "/laboratorios/tutoria":
-    "TutorIA es un laboratorio de ConcienTIC en entrenamiento. Es una herramienta de acompañamiento educativo basada en IA y no reemplaza el criterio profesional ni la asesoría especializada.",
+    "TutorIA es un laboratorio de ConcienTIC en entrenamiento. Es una herramienta educativa basada en IA para personas mayores de 18 años. No reemplaza el criterio profesional ni la asesoría especializada, y no ofrece acompañamiento en salud mental: ante cualquier malestar, consulta a un profesional de la salud.",
 };
 
 export const copyrightHome = "© 2026 ConcienTIC · Conciencia · Aprendizaje · Transformación";

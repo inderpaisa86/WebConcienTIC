@@ -1,0 +1,2846 @@
+[
+ {
+  "clave": "c1-0-0",
+  "archivo": "audio/c1-0-0.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Byte, todo el mundo habla de la IA. Pero, en serio, ¿qué es?"
+ },
+ {
+  "clave": "c1-0-1",
+  "archivo": "audio/c1-0-1.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 1,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Es un sistema hecho con máquinas que, con lo que recibe, deduce cómo producir un resultado: una predicción, un texto, una recomendación o una decisión."
+ },
+ {
+  "clave": "c1-0-2",
+  "archivo": "audio/c1-0-2.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "O sea, ¿no piensa como nosotros?"
+ },
+ {
+  "clave": "c1-0-3",
+  "archivo": "audio/c1-0-3.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 1,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "No. Produce resultados, pero no tiene ideas propias ni intenciones."
+ },
+ {
+  "clave": "c1-1-0",
+  "archivo": "audio/c1-1-0.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y cómo aprende a hacer eso? ¿Alguien le escribe todas las reglas?"
+ },
+ {
+  "clave": "c1-1-1",
+  "archivo": "audio/c1-1-1.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 2,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Al contrario. Encuentra patrones en millones de ejemplos. Por eso acierta mucho."
+ },
+ {
+  "clave": "c1-1-2",
+  "archivo": "audio/c1-1-2.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y por eso también se equivoca?"
+ },
+ {
+  "clave": "c1-1-3",
+  "archivo": "audio/c1-1-3.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 2,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Exacto. Y a veces se equivoca con total seguridad."
+ },
+ {
+  "clave": "c1-2-0",
+  "archivo": "audio/c1-2-0.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Cuando le escribo a un chat de IA, ¿de dónde saca la respuesta?"
+ },
+ {
+  "clave": "c1-2-1",
+  "archivo": "audio/c1-2-1.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 3,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Calcula qué pedazo de texto es más probable que siga, y lo repite hasta formar la respuesta. A esos pedazos se les llama tokens."
+ },
+ {
+  "clave": "c1-2-2",
+  "archivo": "audio/c1-2-2.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Entonces escribe muy bien, pero eso no garantiza que sea cierto."
+ },
+ {
+  "clave": "c1-2-3",
+  "archivo": "audio/c1-2-3.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 3,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Esa es la clave: fluidez no es lo mismo que verdad."
+ },
+ {
+  "clave": "c1-3-0",
+  "archivo": "audio/c1-3-0.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Déjame anotar lo que no es."
+ },
+ {
+  "clave": "c1-3-1",
+  "archivo": "audio/c1-3-1.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 4,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "No es una persona, no tiene intenciones y no sabe lo que pasó después de que aprendió, salvo que busque en internet."
+ },
+ {
+  "clave": "c1-3-2",
+  "archivo": "audio/c1-3-2.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y si me da una respuesta equivocada, quién responde?"
+ },
+ {
+  "clave": "c1-3-3",
+  "archivo": "audio/c1-3-3.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 4,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Quien decide qué hacer con la respuesta eres tú. La IA es una herramienta."
+ },
+ {
+  "clave": "c1-4-0-of",
+  "archivo": "audio/c1-4-0-of.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto qué tiene que ver con quien trabaja en oficina y administración?"
+ },
+ {
+  "clave": "c1-4-0-co",
+  "archivo": "audio/c1-4-0-co.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto qué tiene que ver con quien trabaja en comercio y ventas?"
+ },
+ {
+  "clave": "c1-4-0-pr",
+  "archivo": "audio/c1-4-0-pr.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto qué tiene que ver con quien trabaja en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c1-4-0-cr",
+  "archivo": "audio/c1-4-0-cr.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto qué tiene que ver con quien trabaja en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c1-4-0-mo",
+  "archivo": "audio/c1-4-0-mo.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto qué tiene que ver con quien trabaja en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c1-4-0-ed",
+  "archivo": "audio/c1-4-0-ed.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto qué tiene que ver con quien trabaja en educación?"
+ },
+ {
+  "clave": "c1-4-0-ot",
+  "archivo": "audio/c1-4-0-ot.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto qué tiene que ver con quien trabaja en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c1-4-1-of",
+  "archivo": "audio/c1-4-1-of.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En una oficina, la IA ya redacta borradores de correos, resume actas y ordena datos de una hoja de cálculo."
+ },
+ {
+  "clave": "c1-4-1-co",
+  "archivo": "audio/c1-4-1-co.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En el comercio, la IA sugiere qué pedir, escribe mensajes de promoción y responde preguntas frecuentes de clientes."
+ },
+ {
+  "clave": "c1-4-1-pr",
+  "archivo": "audio/c1-4-1-pr.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En contabilidad o derecho, la IA resume documentos largos y propone borradores; pero una cifra o una cita inventada puede costar caro."
+ },
+ {
+  "clave": "c1-4-1-cr",
+  "archivo": "audio/c1-4-1-cr.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En un emprendimiento creativo, la IA ayuda con descripciones, nombres e ideas de publicaciones; la voz y el estilo siguen siendo tuyos."
+ },
+ {
+  "clave": "c1-4-1-mo",
+  "archivo": "audio/c1-4-1-mo.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En los oficios, el campo o el cuidado, la IA ayuda a cotizar, planear compras o explicar una instrucción técnica en palabras sencillas."
+ },
+ {
+  "clave": "c1-4-1-ed",
+  "archivo": "audio/c1-4-1-ed.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En educación, la IA ayuda a preparar guías y ejemplos; el criterio pedagógico y el trato con cada estudiante siguen siendo humanos."
+ },
+ {
+  "clave": "c1-4-1-ot",
+  "archivo": "audio/c1-4-1-ot.mp3",
+  "capsula": "Qué es la IA y qué no es",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En la vida diaria, la IA ayuda a escribir un mensaje, entender un documento o preparar una hoja de vida. También se usa para estafas, así que conviene conocerla."
+ },
+ {
+  "clave": "c2-0-0",
+  "archivo": "audio/c2-0-0.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Lex, la IA me respondió con mucha seguridad. ¿Puedo confiar?"
+ },
+ {
+  "clave": "c2-0-1",
+  "archivo": "audio/c2-0-1.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 1,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "No por la seguridad. A veces da respuestas falsas con total confianza; a eso se le llama alucinación."
+ },
+ {
+  "clave": "c2-0-2",
+  "archivo": "audio/c2-0-2.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y por qué pasa?"
+ },
+ {
+  "clave": "c2-0-3",
+  "archivo": "audio/c2-0-3.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 1,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Porque predice el texto más probable, no comprueba si es verdad."
+ },
+ {
+  "clave": "c2-1-0",
+  "archivo": "audio/c2-1-0.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué es lo que más suele inventar?"
+ },
+ {
+  "clave": "c2-1-1",
+  "archivo": "audio/c2-1-1.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 2,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Citas, cifras, fechas, nombres de leyes o sentencias, y fuentes que no existen."
+ },
+ {
+  "clave": "c2-1-2",
+  "archivo": "audio/c2-1-2.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y lo que pasó hace poco?"
+ },
+ {
+  "clave": "c2-1-3",
+  "archivo": "audio/c2-1-3.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 2,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Si no busca en internet, no sabe lo que pasó después de la fecha en que aprendió."
+ },
+ {
+  "clave": "c2-2-0",
+  "archivo": "audio/c2-2-0.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo la compruebo sin ser experta?"
+ },
+ {
+  "clave": "c2-2-1",
+  "archivo": "audio/c2-2-1.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 3,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Pregúntate: ¿de dónde sale este dato?, ¿puedo verlo en una fuente oficial?, ¿qué pasa si está mal?"
+ },
+ {
+  "clave": "c2-2-2",
+  "archivo": "audio/c2-2-2.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Si el error sale caro, reviso dos veces."
+ },
+ {
+  "clave": "c2-2-3",
+  "archivo": "audio/c2-2-3.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 3,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Exacto: cuanto más importa, más se comprueba."
+ },
+ {
+  "clave": "c2-3-0",
+  "archivo": "audio/c2-3-0.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y si le pido la fuente?"
+ },
+ {
+  "clave": "c2-3-1",
+  "archivo": "audio/c2-3-1.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 4,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Sirve, pero abre el enlace y lee la parte que respalda el dato. Una fuente que no abre, o que no dice eso, no cuenta."
+ },
+ {
+  "clave": "c2-3-2",
+  "archivo": "audio/c2-3-2.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "O sea, la fuente también se comprueba."
+ },
+ {
+  "clave": "c2-3-3",
+  "archivo": "audio/c2-3-3.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 4,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Así es."
+ },
+ {
+  "clave": "c2-4-0-of",
+  "archivo": "audio/c2-4-0-of.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto cómo se ve en oficina y administración?"
+ },
+ {
+  "clave": "c2-4-0-co",
+  "archivo": "audio/c2-4-0-co.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto cómo se ve en comercio y ventas?"
+ },
+ {
+  "clave": "c2-4-0-pr",
+  "archivo": "audio/c2-4-0-pr.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto cómo se ve en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c2-4-0-cr",
+  "archivo": "audio/c2-4-0-cr.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto cómo se ve en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c2-4-0-mo",
+  "archivo": "audio/c2-4-0-mo.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto cómo se ve en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c2-4-0-ed",
+  "archivo": "audio/c2-4-0-ed.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto cómo se ve en educación?"
+ },
+ {
+  "clave": "c2-4-0-ot",
+  "archivo": "audio/c2-4-0-ot.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y esto cómo se ve en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c2-4-1-of",
+  "archivo": "audio/c2-4-1-of.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un acta con un acuerdo que nadie tomó o una fecha cambiada puede enredar a todo el equipo. Revisa cada acuerdo con tus notas."
+ },
+ {
+  "clave": "c2-4-1-co",
+  "archivo": "audio/c2-4-1-co.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un precio o una promoción mal escritos llegan a todos tus clientes. Revisa cifras y fechas antes de publicar."
+ },
+ {
+  "clave": "c2-4-1-pr",
+  "archivo": "audio/c2-4-1-pr.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Una cita de una sentencia o un artículo que no existe puede costarte un caso o una sanción. Búscala siempre en la fuente oficial."
+ },
+ {
+  "clave": "c2-4-1-cr",
+  "archivo": "audio/c2-4-1-cr.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Una característica inventada en la descripción de tu producto genera reclamos. Compara siempre con el producto real."
+ },
+ {
+  "clave": "c2-4-1-mo",
+  "archivo": "audio/c2-4-1-mo.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Una medida o una cantidad errada en una cotización la pagas tú. Y la seguridad de un trabajo nunca la decide la IA."
+ },
+ {
+  "clave": "c2-4-1-ed",
+  "archivo": "audio/c2-4-1-ed.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un dato erróneo en una guía se multiplica en todo tu grupo. Comprueba las respuestas antes de entregarla."
+ },
+ {
+  "clave": "c2-4-1-ot",
+  "archivo": "audio/c2-4-1-ot.mp3",
+  "capsula": "Por qué se equivoca y cómo comprobarlo",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un dato falso en tu hoja de vida o un enlace equivocado en un trámite te puede perjudicar. Verifica en las páginas oficiales."
+ },
+ {
+  "clave": "c3-0-0",
+  "archivo": "audio/c3-0-0.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Byte, ¿la IA es un invento de hace poco?"
+ },
+ {
+  "clave": "c3-0-1",
+  "archivo": "audio/c3-0-1.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 1,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "No. Sus raíces van de 1943 a 1955, con las primeras ideas de neuronas artificiales. En 1950, Alan Turing preguntó si las máquinas pueden pensar."
+ },
+ {
+  "clave": "c3-0-2",
+  "archivo": "audio/c3-0-2.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¡Eso fue hace más de setenta años!"
+ },
+ {
+  "clave": "c3-0-3",
+  "archivo": "audio/c3-0-3.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 1,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Y la pregunta sigue viva."
+ },
+ {
+  "clave": "c3-1-0",
+  "archivo": "audio/c3-1-0.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cuándo nace oficialmente?"
+ },
+ {
+  "clave": "c3-1-1",
+  "archivo": "audio/c3-1-1.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 2,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En el verano de 1956, en Dartmouth College, un grupo de científicos dio nacimiento a la IA como campo de investigación."
+ },
+ {
+  "clave": "c3-1-2",
+  "archivo": "audio/c3-1-2.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y les fue bien?"
+ },
+ {
+  "clave": "c3-1-3",
+  "archivo": "audio/c3-1-3.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 2,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Hubo mucho entusiasmo, y promesas que tardaron décadas en cumplirse."
+ },
+ {
+  "clave": "c3-2-0",
+  "archivo": "audio/c3-2-0.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Por qué se habla de inviernos de la IA?"
+ },
+ {
+  "clave": "c3-2-1",
+  "archivo": "audio/c3-2-1.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 3,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Porque los resultados no llegaron tan rápido, se recortó la financiación y el interés cayó. En medio, los sistemas expertos funcionaron con reglas escritas a mano."
+ },
+ {
+  "clave": "c3-2-2",
+  "archivo": "audio/c3-2-2.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Reglas escritas a mano… eso no alcanza para todo."
+ },
+ {
+  "clave": "c3-2-3",
+  "archivo": "audio/c3-2-3.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 3,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Por eso llegó otro enfoque."
+ },
+ {
+  "clave": "c3-3-0",
+  "archivo": "audio/c3-3-0.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cuál enfoque?"
+ },
+ {
+  "clave": "c3-3-1",
+  "archivo": "audio/c3-3-1.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 4,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Que las máquinas aprendan de los datos. Con más datos y computadores más potentes, el aprendizaje profundo dio saltos en reconocer imágenes y voz."
+ },
+ {
+  "clave": "c3-3-2",
+  "archivo": "audio/c3-3-2.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Ahí aparece la IA del celular?"
+ },
+ {
+  "clave": "c3-3-3",
+  "archivo": "audio/c3-3-3.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 4,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Sí: traductores, recomendaciones y asistentes de voz."
+ },
+ {
+  "clave": "c3-4-0",
+  "archivo": "audio/c3-4-0.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y ChatGPT?"
+ },
+ {
+  "clave": "c3-4-1",
+  "archivo": "audio/c3-4-1.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En 2017 llegó la arquitectura Transformer, la base de los modelos de lenguaje. En 2022, ChatGPT llevó la IA generativa a millones de personas, y desde 2025 los agentes hacen tareas por su cuenta."
+ },
+ {
+  "clave": "c3-4-2",
+  "archivo": "audio/c3-4-2.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y cuál es la séptima era?"
+ },
+ {
+  "clave": "c3-4-3",
+  "archivo": "audio/c3-4-3.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "La del criterio: aprender a usarla bien. Esa la construyes tú."
+ },
+ {
+  "clave": "c3-5-0-of",
+  "archivo": "audio/c3-5-0-of.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esta historia para quien trabaja en oficina y administración?"
+ },
+ {
+  "clave": "c3-5-0-co",
+  "archivo": "audio/c3-5-0-co.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esta historia para quien trabaja en comercio y ventas?"
+ },
+ {
+  "clave": "c3-5-0-pr",
+  "archivo": "audio/c3-5-0-pr.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esta historia para quien trabaja en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c3-5-0-cr",
+  "archivo": "audio/c3-5-0-cr.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esta historia para quien trabaja en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c3-5-0-mo",
+  "archivo": "audio/c3-5-0-mo.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esta historia para quien trabaja en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c3-5-0-ed",
+  "archivo": "audio/c3-5-0-ed.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esta historia para quien trabaja en educación?"
+ },
+ {
+  "clave": "c3-5-0-ot",
+  "archivo": "audio/c3-5-0-ot.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esta historia para quien trabaja en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c3-5-1-of",
+  "archivo": "audio/c3-5-1-of.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Cada era cambió el trabajo de oficina: de la máquina de escribir a las hojas de cálculo, y ahora a asistentes que redactan y resumen."
+ },
+ {
+  "clave": "c3-5-1-co",
+  "archivo": "audio/c3-5-1-co.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "El comercio pasó de la caja registradora a los pagos digitales y las recomendaciones; ahora la IA ayuda a vender y a atender."
+ },
+ {
+  "clave": "c3-5-1-pr",
+  "archivo": "audio/c3-5-1-pr.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "De los sistemas expertos con reglas a modelos que leen documentos en segundos: el criterio profesional sigue siendo el centro."
+ },
+ {
+  "clave": "c3-5-1-cr",
+  "archivo": "audio/c3-5-1-cr.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "La IA generativa puso herramientas de texto e imagen al alcance de cualquiera; lo que distingue tu trabajo es tu voz."
+ },
+ {
+  "clave": "c3-5-1-mo",
+  "archivo": "audio/c3-5-1-mo.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Muchas eras pasaron sin tocar los oficios; la generativa llega por el papeleo: cotizar, agendar y responder."
+ },
+ {
+  "clave": "c3-5-1-ed",
+  "archivo": "audio/c3-5-1-ed.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Cada era cambió la forma de aprender; hoy la pregunta es cómo enseñar con criterio en tiempos de IA."
+ },
+ {
+  "clave": "c3-5-1-ot",
+  "archivo": "audio/c3-5-1-ot.mp3",
+  "capsula": "De Turing a los agentes: la IA en siete eras",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Esta historia muestra que la IA no es magia ni una moda: es una herramienta que lleva décadas mejorando."
+ },
+ {
+  "clave": "c4-0-0",
+  "archivo": "audio/c4-0-0.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Nexo, la pregunta que todos se hacen: ¿la IA nos va a quitar el trabajo?"
+ },
+ {
+  "clave": "c4-0-1",
+  "archivo": "audio/c4-0-1.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 1,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "El Foro Económico Mundial espera 89 millones de empleos netos nuevos en el mundo hacia 2032. Se crean más de los que se pierden."
+ },
+ {
+  "clave": "c4-0-2",
+  "archivo": "audio/c4-0-2.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Suena bien… ¿pero hay letra pequeña?"
+ },
+ {
+  "clave": "c4-0-3",
+  "archivo": "audio/c4-0-3.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 1,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Sí: no son los mismos empleos ni están en los mismos lugares."
+ },
+ {
+  "clave": "c4-1-0",
+  "archivo": "audio/c4-1-0.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cuáles son los que más disminuyen?"
+ },
+ {
+  "clave": "c4-1-1",
+  "archivo": "audio/c4-1-1.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 2,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Cajeros, con 11 millones menos; asistentes administrativos, con 5 millones menos; también digitadores y servicio al cliente."
+ },
+ {
+  "clave": "c4-1-2",
+  "archivo": "audio/c4-1-2.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué tienen en común?"
+ },
+ {
+  "clave": "c4-1-3",
+  "archivo": "audio/c4-1-3.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 2,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Muchas tareas repetitivas, que la IA y la automatización hacen rápido."
+ },
+ {
+  "clave": "c4-2-0",
+  "archivo": "audio/c4-2-0.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y los que crecen?"
+ },
+ {
+  "clave": "c4-2-1",
+  "archivo": "audio/c4-2-1.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 3,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "El trabajo agrícola, con 12 millones más; los oficios de la construcción, con 10 millones más, y la enfermería, con 8 millones más."
+ },
+ {
+  "clave": "c4-2-2",
+  "archivo": "audio/c4-2-2.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Ninguno de tecnología?"
+ },
+ {
+  "clave": "c4-2-3",
+  "archivo": "audio/c4-2-3.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 3,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En porcentaje crecen más rápido los especialistas en IA, automatización y seguridad. Pero en número ganan los trabajos con las manos y el cuidado."
+ },
+ {
+  "clave": "c4-3-0",
+  "archivo": "audio/c4-3-0.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Si mi cargo está entre los que bajan, ¿desaparece?"
+ },
+ {
+  "clave": "c4-3-1",
+  "archivo": "audio/c4-3-1.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 4,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "No necesariamente. Lo primero que cambia son las tareas, no siempre el cargo."
+ },
+ {
+  "clave": "c4-3-2",
+  "archivo": "audio/c4-3-2.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y qué hace entonces la persona?"
+ },
+ {
+  "clave": "c4-3-3",
+  "archivo": "audio/c4-3-3.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 4,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Muchas pasan de hacer la tarea a revisar lo que hace la IA y decidir."
+ },
+ {
+  "clave": "c4-4-0",
+  "archivo": "audio/c4-4-0.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Una duda de detective: ¿estas cifras aplican a Colombia?"
+ },
+ {
+  "clave": "c4-4-1",
+  "archivo": "audio/c4-4-1.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Con cuidado. Son expectativas de grandes empleadores de 55 economías, no pronósticos, y el informe no trae cifras de América Latina."
+ },
+ {
+  "clave": "c4-4-2",
+  "archivo": "audio/c4-4-2.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Entonces qué sabemos de la región?"
+ },
+ {
+  "clave": "c4-4-3",
+  "archivo": "audio/c4-4-3.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "El BID muestra que en América Latina la IA todavía se usa poco, y que hacen falta habilidades, datos e infraestructura para aprovecharla."
+ },
+ {
+  "clave": "c4-5-0-of",
+  "archivo": "audio/c4-5-0-of.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y para alguien que trabaja en oficina y administración?"
+ },
+ {
+  "clave": "c4-5-0-co",
+  "archivo": "audio/c4-5-0-co.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y para alguien que trabaja en comercio y ventas?"
+ },
+ {
+  "clave": "c4-5-0-pr",
+  "archivo": "audio/c4-5-0-pr.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y para alguien que trabaja en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c4-5-0-cr",
+  "archivo": "audio/c4-5-0-cr.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y para alguien que trabaja en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c4-5-0-mo",
+  "archivo": "audio/c4-5-0-mo.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y para alguien que trabaja en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c4-5-0-ed",
+  "archivo": "audio/c4-5-0-ed.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y para alguien que trabaja en educación?"
+ },
+ {
+  "clave": "c4-5-0-ot",
+  "archivo": "audio/c4-5-0-ot.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y para alguien que trabaja en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c4-5-1-of",
+  "archivo": "audio/c4-5-1-of.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Tu área está entre las que más cambian. La oportunidad: pasar de digitar y transcribir a revisar, organizar y decidir."
+ },
+ {
+  "clave": "c4-5-1-co",
+  "archivo": "audio/c4-5-1-co.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "La caja y la venta en tienda están entre lo que más cae. Lo que suma valor: conocer a tus clientes y comunicarte mejor con ellos, con la IA como apoyo."
+ },
+ {
+  "clave": "c4-5-1-pr",
+  "archivo": "audio/c4-5-1-pr.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Contadores y auditores están entre los roles que más cambian. El trabajo operativo se automatiza; el análisis y el criterio profesional valen más."
+ },
+ {
+  "clave": "c4-5-1-cr",
+  "archivo": "audio/c4-5-1-cr.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "El diseño gráfico está entre los roles que más cambian, pero la creatividad es una de las habilidades que más sube. Tu sello propio es la ventaja."
+ },
+ {
+  "clave": "c4-5-1-mo",
+  "archivo": "audio/c4-5-1-mo.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "El campo, la construcción y el cuidado están entre lo que más crece. La IA no reemplaza tus manos: te ayuda a cotizar, planear y verte profesional."
+ },
+ {
+  "clave": "c4-5-1-ed",
+  "archivo": "audio/c4-5-1-ed.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "La docencia de primaria e inicial crece (2 millones más). La IA puede ahorrarte tiempo de preparación para dedicarlo a tus estudiantes."
+ },
+ {
+  "clave": "c4-5-1-ot",
+  "archivo": "audio/c4-5-1-ot.mp3",
+  "capsula": "Cargos que disminuyen y cargos que crecen",
+  "escena": 6,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Si buscas empleo, esta lista muestra hacia dónde se mueve la demanda. Si estás en casa o pensionado, te ayuda a entender lo que viven tus hijos, nietos o vecinos."
+ },
+ {
+  "clave": "c5-0-0",
+  "archivo": "audio/c5-0-0.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Nexo, lo que vimos de empleos, ¿aplica igual a Colombia?"
+ },
+ {
+  "clave": "c5-0-1",
+  "archivo": "audio/c5-0-1.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 1,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Con cuidado. El Future of Jobs encuesta a grandes empleadores de 55 economías y no publica cifras para América Latina."
+ },
+ {
+  "clave": "c5-0-2",
+  "archivo": "audio/c5-0-2.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Entonces necesitamos otra fuente."
+ },
+ {
+  "clave": "c5-0-3",
+  "archivo": "audio/c5-0-3.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 1,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Por eso traemos al BID, que estudia la región."
+ },
+ {
+  "clave": "c5-1-0",
+  "archivo": "audio/c5-1-0.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué dice el BID?"
+ },
+ {
+  "clave": "c5-1-1",
+  "archivo": "audio/c5-1-1.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 2,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Que hay nuevas pruebas de que las tecnologías digitales, y la IA en especial, pueden mejorar la productividad y los servicios públicos."
+ },
+ {
+  "clave": "c5-1-2",
+  "archivo": "audio/c5-1-2.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y la región ya la está aprovechando?"
+ },
+ {
+  "clave": "c5-1-3",
+  "archivo": "audio/c5-1-3.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 2,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Todavía poco: la adopción sigue siendo limitada."
+ },
+ {
+  "clave": "c5-2-0",
+  "archivo": "audio/c5-2-0.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué hace falta?"
+ },
+ {
+  "clave": "c5-2-1",
+  "archivo": "audio/c5-2-1.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 3,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Según el BID: instituciones más sólidas, mejores habilidades, datos digitales, infraestructura adecuada y resolver fallas de mercado y de coordinación."
+ },
+ {
+  "clave": "c5-2-2",
+  "archivo": "audio/c5-2-2.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Habilidades… ahí entramos nosotros."
+ },
+ {
+  "clave": "c5-2-3",
+  "archivo": "audio/c5-2-3.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 3,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Exacto: cada persona que aprende ayuda a cerrar la brecha."
+ },
+ {
+  "clave": "c5-3-0",
+  "archivo": "audio/c5-3-0.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "En Colombia mucha gente trabaja por su cuenta. ¿Eso aparece en las encuestas globales?"
+ },
+ {
+  "clave": "c5-3-1",
+  "archivo": "audio/c5-3-1.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 4,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "No bien. Las encuestas a grandes empleadores no representan el trabajo informal ni a los independientes. Para el país, las cifras de empleo están en el DANE."
+ },
+ {
+  "clave": "c5-3-2",
+  "archivo": "audio/c5-3-2.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Anotado: para Colombia, el DANE."
+ },
+ {
+  "clave": "c5-3-3",
+  "archivo": "audio/c5-3-3.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 4,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Y para la región, el BID."
+ },
+ {
+  "clave": "c5-4-0-of",
+  "archivo": "audio/c5-4-0-of.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esto para quien trabaja en oficina y administración?"
+ },
+ {
+  "clave": "c5-4-0-co",
+  "archivo": "audio/c5-4-0-co.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esto para quien trabaja en comercio y ventas?"
+ },
+ {
+  "clave": "c5-4-0-pr",
+  "archivo": "audio/c5-4-0-pr.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esto para quien trabaja en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c5-4-0-cr",
+  "archivo": "audio/c5-4-0-cr.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esto para quien trabaja en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c5-4-0-mo",
+  "archivo": "audio/c5-4-0-mo.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esto para quien trabaja en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c5-4-0-ed",
+  "archivo": "audio/c5-4-0-ed.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esto para quien trabaja en educación?"
+ },
+ {
+  "clave": "c5-4-0-ot",
+  "archivo": "audio/c5-4-0-ot.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué significa esto para quien trabaja en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c5-4-1-of",
+  "archivo": "audio/c5-4-1-of.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Muchas oficinas apenas empiezan a usar IA. Quien aprende hoy a usarla con criterio llega primero."
+ },
+ {
+  "clave": "c5-4-1-co",
+  "archivo": "audio/c5-4-1-co.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Frente a las cadenas grandes, un pequeño comercio que usa la IA para vender y organizarse gana tiempo y clientes."
+ },
+ {
+  "clave": "c5-4-1-pr",
+  "archivo": "audio/c5-4-1-pr.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Muchas pequeñas empresas necesitan apoyo para digitalizarse; contadores y abogados que entienden la IA pueden acompañarlas."
+ },
+ {
+  "clave": "c5-4-1-cr",
+  "archivo": "audio/c5-4-1-cr.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Emprender con IA es posible con herramientas gratuitas; la brecha está en saber usarlas bien."
+ },
+ {
+  "clave": "c5-4-1-mo",
+  "archivo": "audio/c5-4-1-mo.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En los oficios, aprender a cotizar o responder con IA te pone adelante sin cambiar tu trabajo."
+ },
+ {
+  "clave": "c5-4-1-ed",
+  "archivo": "audio/c5-4-1-ed.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "La brecha de habilidades se cierra en las aulas: enseñar con criterio sobre IA es parte de la solución."
+ },
+ {
+  "clave": "c5-4-1-ot",
+  "archivo": "audio/c5-4-1-ot.mp3",
+  "capsula": "América Latina: la promesa y la brecha",
+  "escena": 5,
+  "personaje": "Nexo",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Cerrar la brecha empieza por cada persona: aprender lo básico de IA ya es avanzar."
+ },
+ {
+  "clave": "c6-0-0",
+  "archivo": "audio/c6-0-0.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Nova, ¿qué es un agente de IA?"
+ },
+ {
+  "clave": "c6-0-1",
+  "archivo": "audio/c6-0-1.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 1,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un sistema que no solo responde: hace tareas por su cuenta, arma los pasos y usa herramientas como un buscador o un calendario."
+ },
+ {
+  "clave": "c6-0-2",
+  "archivo": "audio/c6-0-2.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Como un asistente que trabaja solo?"
+ },
+ {
+  "clave": "c6-0-3",
+  "archivo": "audio/c6-0-3.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 1,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Sí, pero alguien tiene que decirle qué hacer y revisar lo que hizo."
+ },
+ {
+  "clave": "c6-1-0",
+  "archivo": "audio/c6-1-0.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y qué hace entonces la persona?"
+ },
+ {
+  "clave": "c6-1-1",
+  "archivo": "audio/c6-1-1.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 2,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Pasa de hacer cada paso a definir la tarea, supervisar el resultado y decidir."
+ },
+ {
+  "clave": "c6-1-2",
+  "archivo": "audio/c6-1-2.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Como quien dirige un equipo."
+ },
+ {
+  "clave": "c6-1-3",
+  "archivo": "audio/c6-1-3.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 2,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Algo así: tú diriges y la IA ejecuta."
+ },
+ {
+  "clave": "c6-2-0",
+  "archivo": "audio/c6-2-0.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y quien está empezando su vida laboral?"
+ },
+ {
+  "clave": "c6-2-1",
+  "archivo": "audio/c6-2-1.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 3,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "El Foro Económico Mundial advierte que la IA está reduciendo los puestos de entrada donde se aprendía trabajando."
+ },
+ {
+  "clave": "c6-2-2",
+  "archivo": "audio/c6-2-2.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Entonces cómo gano experiencia?"
+ },
+ {
+  "clave": "c6-2-3",
+  "archivo": "audio/c6-2-3.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 3,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Practicando con casos reales, como los retos de TutorIA, y mostrando lo que sabes hacer."
+ },
+ {
+  "clave": "c6-3-0",
+  "archivo": "audio/c6-3-0.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Hay algo que nunca le dejo a un agente?"
+ },
+ {
+  "clave": "c6-3-1",
+  "archivo": "audio/c6-3-1.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 4,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Las decisiones que afectan a personas, el dinero, la seguridad y todo lo que no puedes revisar."
+ },
+ {
+  "clave": "c6-3-2",
+  "archivo": "audio/c6-3-2.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Si no lo puedo revisar, no lo delego."
+ },
+ {
+  "clave": "c6-3-3",
+  "archivo": "audio/c6-3-3.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 4,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Esa es la regla."
+ },
+ {
+  "clave": "c6-4-0-of",
+  "archivo": "audio/c6-4-0-of.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en oficina y administración?"
+ },
+ {
+  "clave": "c6-4-0-co",
+  "archivo": "audio/c6-4-0-co.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en comercio y ventas?"
+ },
+ {
+  "clave": "c6-4-0-pr",
+  "archivo": "audio/c6-4-0-pr.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c6-4-0-cr",
+  "archivo": "audio/c6-4-0-cr.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c6-4-0-mo",
+  "archivo": "audio/c6-4-0-mo.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c6-4-0-ed",
+  "archivo": "audio/c6-4-0-ed.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en educación?"
+ },
+ {
+  "clave": "c6-4-0-ot",
+  "archivo": "audio/c6-4-0-ot.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c6-4-1-of",
+  "archivo": "audio/c6-4-1-of.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un agente puede ordenar correos y preparar el resumen de pendientes; tú decides las prioridades y lo que se envía."
+ },
+ {
+  "clave": "c6-4-1-co",
+  "archivo": "audio/c6-4-1-co.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un agente puede responder preguntas frecuentes y avisar cuando algo se agota; tú decides precios y promociones."
+ },
+ {
+  "clave": "c6-4-1-pr",
+  "archivo": "audio/c6-4-1-pr.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un agente puede revisar documentos y señalar cláusulas; la conclusión y la firma son tuyas."
+ },
+ {
+  "clave": "c6-4-1-cr",
+  "archivo": "audio/c6-4-1-cr.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un agente puede programar publicaciones y responder mensajes simples; tu marca y tu voz las cuidas tú."
+ },
+ {
+  "clave": "c6-4-1-mo",
+  "archivo": "audio/c6-4-1-mo.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un agente puede agendar visitas y enviar recordatorios; la seguridad y la calidad del trabajo son tuyas."
+ },
+ {
+  "clave": "c6-4-1-ed",
+  "archivo": "audio/c6-4-1-ed.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un agente puede organizar materiales y recordatorios para las familias; la evaluación y el trato con cada estudiante son tuyos."
+ },
+ {
+  "clave": "c6-4-1-ot",
+  "archivo": "audio/c6-4-1-ot.mp3",
+  "capsula": "De hacer la tarea a supervisar a la IA",
+  "escena": 5,
+  "personaje": "Nova",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un agente puede ayudarte a buscar ofertas y ordenar tus postulaciones; tú decides a cuáles aplicar y verificas que sean reales."
+ },
+ {
+  "clave": "c7-0-0",
+  "archivo": "audio/c7-0-0.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Lex, si tuviera que aprender una sola habilidad para el trabajo que viene, ¿cuál sería?"
+ },
+ {
+  "clave": "c7-0-1",
+  "archivo": "audio/c7-0-1.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 1,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "La alfabetización en IA. Encabeza la lista de habilidades clave del Future of Jobs 2027."
+ },
+ {
+  "clave": "c7-0-2",
+  "archivo": "audio/c7-0-2.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Eso es aprender a programar?"
+ },
+ {
+  "clave": "c7-0-3",
+  "archivo": "audio/c7-0-3.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 1,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "No. Es saber usar la IA, entender sus límites y comprobar lo que entrega."
+ },
+ {
+  "clave": "c7-1-0",
+  "archivo": "audio/c7-1-0.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Por dónde empiezo?"
+ },
+ {
+  "clave": "c7-1-1",
+  "archivo": "audio/c7-1-1.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 2,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Por pedir bien. Una buena petición dice qué necesitas, para qué es y cómo quieres la respuesta."
+ },
+ {
+  "clave": "c7-1-2",
+  "archivo": "audio/c7-1-2.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Como cuando le explico una tarea a alguien nuevo en el equipo."
+ },
+ {
+  "clave": "c7-1-3",
+  "archivo": "audio/c7-1-3.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 2,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Exactamente así."
+ },
+ {
+  "clave": "c7-2-0",
+  "archivo": "audio/c7-2-0.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y qué hábito tengo que cambiar?"
+ },
+ {
+  "clave": "c7-2-1",
+  "archivo": "audio/c7-2-1.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 3,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Confiar en la primera respuesta. La IA puede inventar datos o citas."
+ },
+ {
+  "clave": "c7-2-2",
+  "archivo": "audio/c7-2-2.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Entonces el hábito nuevo es comprobar."
+ },
+ {
+  "clave": "c7-2-3",
+  "archivo": "audio/c7-2-3.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 3,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Sí, en una fuente oficial, antes de usar el resultado."
+ },
+ {
+  "clave": "c7-3-0",
+  "archivo": "audio/c7-3-0.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y lo que ya sé hacer, sirve?"
+ },
+ {
+  "clave": "c7-3-1",
+  "archivo": "audio/c7-3-1.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 4,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Muchísimo. Siete de las diez habilidades clave no son técnicas. Entre ellas: resiliencia, pensamiento analítico, creatividad, liderazgo, curiosidad y colaboración."
+ },
+ {
+  "clave": "c7-3-2",
+  "archivo": "audio/c7-3-2.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¡La curiosidad está en la lista!"
+ },
+ {
+  "clave": "c7-3-3",
+  "archivo": "audio/c7-3-3.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 4,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Por eso estás aquí. La IA rinde más en manos de quien tiene esas habilidades."
+ },
+ {
+  "clave": "c7-4-0",
+  "archivo": "audio/c7-4-0.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y los títulos, ya no importan?"
+ },
+ {
+  "clave": "c7-4-1",
+  "archivo": "audio/c7-4-1.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Importan, pero 64 de cada 100 empleadores esperan evaluar a los candidatos sobre todo por su experiencia práctica."
+ },
+ {
+  "clave": "c7-4-2",
+  "archivo": "audio/c7-4-2.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Entonces practicar con la IA en tareas reales también cuenta como experiencia."
+ },
+ {
+  "clave": "c7-4-3",
+  "archivo": "audio/c7-4-3.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 5,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Así es."
+ },
+ {
+  "clave": "c7-5-0-of",
+  "archivo": "audio/c7-5-0-of.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en oficina y administración?"
+ },
+ {
+  "clave": "c7-5-0-co",
+  "archivo": "audio/c7-5-0-co.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en comercio y ventas?"
+ },
+ {
+  "clave": "c7-5-0-pr",
+  "archivo": "audio/c7-5-0-pr.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c7-5-0-cr",
+  "archivo": "audio/c7-5-0-cr.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c7-5-0-mo",
+  "archivo": "audio/c7-5-0-mo.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c7-5-0-ed",
+  "archivo": "audio/c7-5-0-ed.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en educación?"
+ },
+ {
+  "clave": "c7-5-0-ot",
+  "archivo": "audio/c7-5-0-ot.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo se ve esto en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c7-5-1-of",
+  "archivo": "audio/c7-5-1-of.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: pedirle el acta de una reunión con decisiones, responsables y fechas. Cambiar: revisar cada acuerdo antes de enviarla. Potenciar: tu capacidad de organizar."
+ },
+ {
+  "clave": "c7-5-1-co",
+  "archivo": "audio/c7-5-1-co.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: pedirle un mensaje de promoción de 30 palabras. Cambiar: no publicar precios sin revisarlos. Potenciar: el trato con tus clientes."
+ },
+ {
+  "clave": "c7-5-1-pr",
+  "archivo": "audio/c7-5-1-pr.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: pedirle el resumen de una norma con un caso ficticio. Cambiar: nunca usar una cita sin buscarla en la fuente. Potenciar: tu criterio profesional."
+ },
+ {
+  "clave": "c7-5-1-cr",
+  "archivo": "audio/c7-5-1-cr.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: pedirle tres ideas de publicación. Cambiar: no copiar su estilo tal cual. Potenciar: tu voz propia."
+ },
+ {
+  "clave": "c7-5-1-mo",
+  "archivo": "audio/c7-5-1-mo.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: pedirle una cotización ordenada con tus precios. Cambiar: revisar medidas y cantidades. Potenciar: tu oficio y tu palabra con el cliente."
+ },
+ {
+  "clave": "c7-5-1-ed",
+  "archivo": "audio/c7-5-1-ed.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: pedirle una guía con ejemplos para tu grupo. Cambiar: revisar que los datos sean correctos. Potenciar: tu cercanía con los estudiantes."
+ },
+ {
+  "clave": "c7-5-1-ot",
+  "archivo": "audio/c7-5-1-ot.mp3",
+  "capsula": "La habilidad número uno: alfabetización en IA",
+  "escena": 6,
+  "personaje": "Lex",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: pedirle ayuda con tu hoja de vida. Cambiar: no inventar experiencia que no tienes. Potenciar: contar con tus palabras lo que sabes hacer."
+ },
+ {
+  "clave": "c8-0-0",
+  "archivo": "audio/c8-0-0.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Emi, con tanta IA, ¿todavía importan las habilidades humanas?"
+ },
+ {
+  "clave": "c8-0-1",
+  "archivo": "audio/c8-0-1.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 1,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Más que nunca. En el Future of Jobs 2027, siete de las diez habilidades clave no son técnicas."
+ },
+ {
+  "clave": "c8-0-2",
+  "archivo": "audio/c8-0-2.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cuáles son?"
+ },
+ {
+  "clave": "c8-0-3",
+  "archivo": "audio/c8-0-3.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 1,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Entre ellas: resiliencia, pensamiento analítico, creatividad, liderazgo, curiosidad y colaboración."
+ },
+ {
+  "clave": "c8-1-0",
+  "archivo": "audio/c8-1-0.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Alguna sirve más para cambiar de trabajo?"
+ },
+ {
+  "clave": "c8-1-1",
+  "archivo": "audio/c8-1-1.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 2,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "La curiosidad, la creatividad y el pensamiento analítico son las que más ayudan a pasar de un rol que disminuye a uno que crece."
+ },
+ {
+  "clave": "c8-1-2",
+  "archivo": "audio/c8-1-2.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¡La curiosidad otra vez!"
+ },
+ {
+  "clave": "c8-1-3",
+  "archivo": "audio/c8-1-3.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 2,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Es tu superpoder, detective."
+ },
+ {
+  "clave": "c8-2-0",
+  "archivo": "audio/c8-2-0.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y la empatía?"
+ },
+ {
+  "clave": "c8-2-1",
+  "archivo": "audio/c8-2-1.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 3,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "La IA puede escribir un mensaje amable, pero escuchar, consolar o negociar con alguien sigue siendo humano."
+ },
+ {
+  "clave": "c8-2-2",
+  "archivo": "audio/c8-2-2.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Entonces la IA ayuda con el texto y yo pongo el trato."
+ },
+ {
+  "clave": "c8-2-3",
+  "archivo": "audio/c8-2-3.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 3,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Exacto."
+ },
+ {
+  "clave": "c8-3-0",
+  "archivo": "audio/c8-3-0.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Por qué está la resiliencia en la lista?"
+ },
+ {
+  "clave": "c8-3-1",
+  "archivo": "audio/c8-3-1.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 4,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Porque las herramientas cambian cada pocos meses. Quien se adapta sin agotarse aprende más. Ir a tu ritmo también cuenta."
+ },
+ {
+  "clave": "c8-3-2",
+  "archivo": "audio/c8-3-2.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Diez minutos a la vez."
+ },
+ {
+  "clave": "c8-3-3",
+  "archivo": "audio/c8-3-3.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 4,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Así es, y con pausas."
+ },
+ {
+  "clave": "c8-4-0-of",
+  "archivo": "audio/c8-4-0-of.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué habilidad humana conviene potenciar en oficina y administración?"
+ },
+ {
+  "clave": "c8-4-0-co",
+  "archivo": "audio/c8-4-0-co.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué habilidad humana conviene potenciar en comercio y ventas?"
+ },
+ {
+  "clave": "c8-4-0-pr",
+  "archivo": "audio/c8-4-0-pr.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué habilidad humana conviene potenciar en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c8-4-0-cr",
+  "archivo": "audio/c8-4-0-cr.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué habilidad humana conviene potenciar en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c8-4-0-mo",
+  "archivo": "audio/c8-4-0-mo.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué habilidad humana conviene potenciar en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c8-4-0-ed",
+  "archivo": "audio/c8-4-0-ed.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué habilidad humana conviene potenciar en educación?"
+ },
+ {
+  "clave": "c8-4-0-ot",
+  "archivo": "audio/c8-4-0-ot.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué habilidad humana conviene potenciar en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c8-4-1-of",
+  "archivo": "audio/c8-4-1-of.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Tu capacidad de organizar y de anticipar lo que necesita el equipo. La IA redacta; tú coordinas."
+ },
+ {
+  "clave": "c8-4-1-co",
+  "archivo": "audio/c8-4-1-co.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "El trato con tus clientes: saber qué necesitan y lograr que vuelvan."
+ },
+ {
+  "clave": "c8-4-1-pr",
+  "archivo": "audio/c8-4-1-pr.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Tu pensamiento analítico y tu ética: la IA propone, tú respondes por el criterio."
+ },
+ {
+  "clave": "c8-4-1-cr",
+  "archivo": "audio/c8-4-1-cr.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Tu creatividad y tu voz propia: es lo que nadie puede copiar."
+ },
+ {
+  "clave": "c8-4-1-mo",
+  "archivo": "audio/c8-4-1-mo.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Tu oficio y tu palabra: cumplir, explicar con claridad y generar confianza."
+ },
+ {
+  "clave": "c8-4-1-ed",
+  "archivo": "audio/c8-4-1-ed.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "La empatía con cada estudiante y la capacidad de motivar."
+ },
+ {
+  "clave": "c8-4-1-ot",
+  "archivo": "audio/c8-4-1-ot.mp3",
+  "capsula": "Habilidades humanas que la IA potencia",
+  "escena": 5,
+  "personaje": "Emi",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Tu experiencia de vida: escuchar, resolver problemas y adaptarte. Son habilidades que puedes contar en una hoja de vida."
+ },
+ {
+  "clave": "c9-0-0",
+  "archivo": "audio/c9-0-0.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Locky, ¿qué no le debo escribir nunca a una IA?"
+ },
+ {
+  "clave": "c9-0-1",
+  "archivo": "audio/c9-0-1.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 1,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Contraseñas, códigos que te llegan al celular, números de tarjetas o cuentas, y datos de otras personas sin su permiso."
+ },
+ {
+  "clave": "c9-0-2",
+  "archivo": "audio/c9-0-2.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Ni siquiera para que me ayude?"
+ },
+ {
+  "clave": "c9-0-3",
+  "archivo": "audio/c9-0-3.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 1,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Ni siquiera. Para casi todo basta con un ejemplo sin datos reales."
+ },
+ {
+  "clave": "c9-1-0",
+  "archivo": "audio/c9-1-0.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué pasa con lo que escribo en un chat de IA?"
+ },
+ {
+  "clave": "c9-1-1",
+  "archivo": "audio/c9-1-1.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 2,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Depende de la empresa y de tus ajustes. Busca tres cosas: si tus chats se usan para entrenar, cuánto tiempo se guardan y si los puede leer una persona."
+ },
+ {
+  "clave": "c9-1-2",
+  "archivo": "audio/c9-1-2.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Eso lo reviso en la configuración de privacidad."
+ },
+ {
+  "clave": "c9-1-3",
+  "archivo": "audio/c9-1-3.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 2,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Exacto, en cada herramienta que uses."
+ },
+ {
+  "clave": "c9-2-0",
+  "archivo": "audio/c9-2-0.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y los datos de clientes o compañeros?"
+ },
+ {
+  "clave": "c9-2-1",
+  "archivo": "audio/c9-2-1.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 3,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "En Colombia, la Ley 1581 de 2012 protege los datos personales. Nombres, cédulas, teléfonos y correos no se pegan en una IA sin autorización."
+ },
+ {
+  "clave": "c9-2-2",
+  "archivo": "audio/c9-2-2.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y si mi empresa tiene una IA aprobada?"
+ },
+ {
+  "clave": "c9-2-3",
+  "archivo": "audio/c9-2-3.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 3,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Usa la que tu empresa permita y sigue sus reglas."
+ },
+ {
+  "clave": "c9-3-0",
+  "archivo": "audio/c9-3-0.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿La IA también se usa para estafar?"
+ },
+ {
+  "clave": "c9-3-1",
+  "archivo": "audio/c9-3-1.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 4,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Sí: hace mensajes y ofertas cada vez más creíbles. Si te piden pagar o dar un código, detente y verifica por el canal oficial."
+ },
+ {
+  "clave": "c9-3-2",
+  "archivo": "audio/c9-3-2.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Mensaje urgente con enlace: sospecho."
+ },
+ {
+  "clave": "c9-3-3",
+  "archivo": "audio/c9-3-3.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 4,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Esa es la actitud."
+ },
+ {
+  "clave": "c9-4-0-of",
+  "archivo": "audio/c9-4-0-of.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué datos debo cuidar en oficina y administración?"
+ },
+ {
+  "clave": "c9-4-0-co",
+  "archivo": "audio/c9-4-0-co.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué datos debo cuidar en comercio y ventas?"
+ },
+ {
+  "clave": "c9-4-0-pr",
+  "archivo": "audio/c9-4-0-pr.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué datos debo cuidar en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c9-4-0-cr",
+  "archivo": "audio/c9-4-0-cr.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué datos debo cuidar en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c9-4-0-mo",
+  "archivo": "audio/c9-4-0-mo.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué datos debo cuidar en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c9-4-0-ed",
+  "archivo": "audio/c9-4-0-ed.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué datos debo cuidar en educación?"
+ },
+ {
+  "clave": "c9-4-0-ot",
+  "archivo": "audio/c9-4-0-ot.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué datos debo cuidar en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c9-4-1-of",
+  "archivo": "audio/c9-4-1-of.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Datos de compañeros, clientes y proveedores: nombres, cédulas, salarios y cuentas. Usa cargos y ejemplos."
+ },
+ {
+  "clave": "c9-4-1-co",
+  "archivo": "audio/c9-4-1-co.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Teléfonos y deudas de tus clientes, y las claves del banco o del datáfono."
+ },
+ {
+  "clave": "c9-4-1-pr",
+  "archivo": "audio/c9-4-1-pr.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Todo lo del cliente: identificación, cifras y expedientes. El secreto profesional también aplica con la IA."
+ },
+ {
+  "clave": "c9-4-1-cr",
+  "archivo": "audio/c9-4-1-cr.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Las direcciones y chats de tus compradores, y las claves de tus redes y de tu tienda en línea."
+ },
+ {
+  "clave": "c9-4-1-mo",
+  "archivo": "audio/c9-4-1-mo.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Direcciones, fotos de casas y datos de tus clientes; y si cuidas a alguien, su información de salud."
+ },
+ {
+  "clave": "c9-4-1-ed",
+  "archivo": "audio/c9-4-1-ed.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Los datos de tus estudiantes, sobre todo si son menores de edad: nombres, notas y situaciones familiares."
+ },
+ {
+  "clave": "c9-4-1-ot",
+  "archivo": "audio/c9-4-1-ot.mp3",
+  "capsula": "Cuida tus datos y los de tu trabajo",
+  "escena": 5,
+  "personaje": "Locky",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Tu cédula, tus claves del banco y los códigos que te llegan al celular. Nadie legítimo te los pide por chat."
+ },
+ {
+  "clave": "c10-0-0",
+  "archivo": "audio/c10-0-0.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Byte, llegamos al final de la ruta. ¿Y ahora qué?"
+ },
+ {
+  "clave": "c10-0-1",
+  "archivo": "audio/c10-0-1.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 1,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Ahora armas tu plan. Ya sabes qué es la IA, cómo cambia el trabajo y qué habilidades importan."
+ },
+ {
+  "clave": "c10-0-2",
+  "archivo": "audio/c10-0-2.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 1,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Qué tipo de plan?"
+ },
+ {
+  "clave": "c10-0-3",
+  "archivo": "audio/c10-0-3.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 1,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Uno sencillo, con tres listas."
+ },
+ {
+  "clave": "c10-1-0",
+  "archivo": "audio/c10-1-0.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cuál es la primera lista?"
+ },
+ {
+  "clave": "c10-1-1",
+  "archivo": "audio/c10-1-1.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 2,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Una habilidad nueva. Para casi todos es la alfabetización en IA: pedir bien, entender sus límites y comprobar lo que entrega."
+ },
+ {
+  "clave": "c10-1-2",
+  "archivo": "audio/c10-1-2.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 2,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Y practicarla en una tarea real cada semana."
+ },
+ {
+  "clave": "c10-1-3",
+  "archivo": "audio/c10-1-3.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 2,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Exacto."
+ },
+ {
+  "clave": "c10-2-0",
+  "archivo": "audio/c10-2-0.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y la segunda?"
+ },
+ {
+  "clave": "c10-2-1",
+  "archivo": "audio/c10-2-1.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 3,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Un hábito que vas a cambiar. Por ejemplo, dejar de copiar y pegar sin revisar, o dejar de pegar datos de otras personas."
+ },
+ {
+  "clave": "c10-2-2",
+  "archivo": "audio/c10-2-2.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 3,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Uno solo, para que se cumpla."
+ },
+ {
+  "clave": "c10-2-3",
+  "archivo": "audio/c10-2-3.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 3,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Uno solo, y concreto."
+ },
+ {
+  "clave": "c10-3-0",
+  "archivo": "audio/c10-3-0.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y la tercera?"
+ },
+ {
+  "clave": "c10-3-1",
+  "archivo": "audio/c10-3-1.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 4,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Una habilidad humana que ya tienes y quieres hacer crecer, como la creatividad, la curiosidad o el trato con las personas."
+ },
+ {
+  "clave": "c10-3-2",
+  "archivo": "audio/c10-3-2.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 4,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Porque la IA rinde más en manos de quien la tiene."
+ },
+ {
+  "clave": "c10-3-3",
+  "archivo": "audio/c10-3-3.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 4,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Eso aprendimos."
+ },
+ {
+  "clave": "c10-4-0",
+  "archivo": "audio/c10-4-0.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Y después de TutorIA?"
+ },
+ {
+  "clave": "c10-4-1",
+  "archivo": "audio/c10-4-1.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Repite los retos de tu oficio con casos reales y, si quieres ir más lejos, usa las academias gratuitas de los proveedores de IA. Y date pausas: aprender a tu ritmo también es una habilidad."
+ },
+ {
+  "clave": "c10-4-2",
+  "archivo": "audio/c10-4-2.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 5,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "Caso cerrado… por ahora."
+ },
+ {
+  "clave": "c10-4-3",
+  "archivo": "audio/c10-4-3.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 5,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Por ahora."
+ },
+ {
+  "clave": "c10-5-0-of",
+  "archivo": "audio/c10-5-0-of.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo quedaría un plan para quien trabaja en oficina y administración?"
+ },
+ {
+  "clave": "c10-5-0-co",
+  "archivo": "audio/c10-5-0-co.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo quedaría un plan para quien trabaja en comercio y ventas?"
+ },
+ {
+  "clave": "c10-5-0-pr",
+  "archivo": "audio/c10-5-0-pr.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo quedaría un plan para quien trabaja en contabilidad, finanzas o derecho?"
+ },
+ {
+  "clave": "c10-5-0-cr",
+  "archivo": "audio/c10-5-0-cr.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo quedaría un plan para quien trabaja en creatividad o emprendimiento?"
+ },
+ {
+  "clave": "c10-5-0-mo",
+  "archivo": "audio/c10-5-0-mo.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo quedaría un plan para quien trabaja en oficios, campo o cuidado?"
+ },
+ {
+  "clave": "c10-5-0-ed",
+  "archivo": "audio/c10-5-0-ed.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo quedaría un plan para quien trabaja en educación?"
+ },
+ {
+  "clave": "c10-5-0-ot",
+  "archivo": "audio/c10-5-0-ot.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Detective DQ",
+  "voz": "es-CO-SalomeNeural",
+  "texto": "¿Cómo quedaría un plan para quien trabaja en busco empleo, estoy pensionado o en casa?"
+ },
+ {
+  "clave": "c10-5-1-of",
+  "archivo": "audio/c10-5-1-of.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: actas y resúmenes con IA. Cambiar: revisar cada acuerdo antes de enviar. Potenciar: tu capacidad de organizar al equipo."
+ },
+ {
+  "clave": "c10-5-1-co",
+  "archivo": "audio/c10-5-1-co.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: mensajes y listas de precios con IA. Cambiar: no publicar sin revisar los precios. Potenciar: el trato con tus clientes."
+ },
+ {
+  "clave": "c10-5-1-pr",
+  "archivo": "audio/c10-5-1-pr.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: revisión de documentos con IA. Cambiar: nunca usar una cita sin verificarla. Potenciar: tu criterio profesional."
+ },
+ {
+  "clave": "c10-5-1-cr",
+  "archivo": "audio/c10-5-1-cr.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: planear contenido con IA. Cambiar: no copiar estilos ajenos. Potenciar: tu voz propia."
+ },
+ {
+  "clave": "c10-5-1-mo",
+  "archivo": "audio/c10-5-1-mo.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: cotizaciones con IA. Cambiar: revisar medidas y cantidades. Potenciar: tu palabra con el cliente."
+ },
+ {
+  "clave": "c10-5-1-ed",
+  "archivo": "audio/c10-5-1-ed.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: planear clases y quices con IA. Cambiar: resolver cada quiz antes de aplicarlo. Potenciar: tu cercanía con los estudiantes."
+ },
+ {
+  "clave": "c10-5-1-ot",
+  "archivo": "audio/c10-5-1-ot.mp3",
+  "capsula": "Tu plan de habilidades",
+  "escena": 6,
+  "personaje": "Byte",
+  "voz": "es-CO-GonzaloNeural",
+  "texto": "Adquirir: hoja de vida y entrevistas con IA. Cambiar: verificar toda oferta antes de dar datos. Potenciar: contar tu experiencia con tus palabras."
+ }
+]

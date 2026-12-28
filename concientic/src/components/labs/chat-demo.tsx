@@ -3,8 +3,19 @@
 import { useEffect, useRef } from "react";
 import { GuardianAvatar } from "@/components/ecosistema/guardian-avatar";
 import { TextoConEnfasis } from "@/components/ecosistema/texto-enfasis";
-import type { MensajeChat } from "@/content/tutoria";
 
+export type MensajeChat =
+  | { tipo: "usuario"; avatar: string; texto: string; retraso: number }
+  | { tipo: "ruta"; texto: string; retraso: number }
+  | {
+      tipo: "guardian";
+      slug: "locky" | "detective-dq";
+      alt: string;
+      rotulo: string;
+      color: string;
+      texto: string;
+      retraso: number;
+    };
 type ChatDemoProps = {
   label: string;
   nombre: string;

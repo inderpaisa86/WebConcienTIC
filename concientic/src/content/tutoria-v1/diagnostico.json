@@ -1,0 +1,86 @@
+[
+ {
+  "pregunta": "¿A qué te dedicas?",
+  "opciones": [
+   {
+    "valor": "of",
+    "texto": "Oficina y administración"
+   },
+   {
+    "valor": "co",
+    "texto": "Comercio y ventas"
+   },
+   {
+    "valor": "pr",
+    "texto": "Contabilidad, finanzas o derecho"
+   },
+   {
+    "valor": "cr",
+    "texto": "Creatividad o emprendimiento"
+   },
+   {
+    "valor": "mo",
+    "texto": "Oficios, campo o cuidado"
+   },
+   {
+    "valor": "ed",
+    "texto": "Educación"
+   },
+   {
+    "valor": "ot",
+    "texto": "Busco empleo, estoy pensionado o en casa"
+   }
+  ]
+ },
+ {
+  "pregunta": "¿Cuánto has usado la IA?",
+  "opciones": [
+   {
+    "valor": "0",
+    "texto": "Nunca o casi nunca"
+   },
+   {
+    "valor": "1",
+    "texto": "Algunas veces"
+   },
+   {
+    "valor": "2",
+    "texto": "La uso seguido"
+   }
+  ]
+ },
+ {
+  "pregunta": "¿Qué quieres resolver primero?",
+  "opciones": [
+   {
+    "valor": "E",
+    "texto": "Entender qué es la IA"
+   },
+   {
+    "valor": "I",
+    "texto": "Saber si mi trabajo va a cambiar"
+   },
+   {
+    "valor": "H",
+    "texto": "Saber qué habilidades debo aprender"
+   }
+  ]
+ },
+ {
+  "pregunta": "¿Cuántas cápsulas quieres hacer a la semana?",
+  "opciones": [
+   {
+    "valor": "1",
+    "texto": "1 cápsula · unos 10 minutos"
+   },
+   {
+    "valor": "3",
+    "texto": "3 cápsulas · unos 30 minutos"
+   },
+   {
+    "valor": "6",
+    "texto": "6 cápsulas · una hora"
+   }
+  ]
+ }
+]

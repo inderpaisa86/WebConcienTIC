@@ -1,0 +1,2614 @@
+{
+ "decisiones": [
+  "¿Cómo se lo pedirías a la IA?",
+  "¿Qué haces con los datos antes de pedirlo?",
+  "¿Cómo compruebas el resultado?"
+ ],
+ "nota": "En cada decisión la opción correcta es la primera (índice 0); la interfaz las mezcla con un orden fijo por reto.",
+ "por_familia": {
+  "of": [
+   {
+    "id": "of-1",
+    "titulo": "Responder y clasificar correos",
+    "situacion": "Llegaron 40 correos el lunes y debes saber cuáles responder primero.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Clasifica estos asuntos en urgente, esta semana y solo informativo, y explica por qué en una línea»",
+       "«Organiza mi correo»",
+       "«Responde todos los correos por mí»"
+      ],
+      "correcta": 0,
+      "explicacion": "Una buena petición dice qué necesitas, con qué criterio y cómo quieres la respuesta. Responder todo sin revisar te quita el control."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Pego solo los asuntos y quito nombres, correos y datos de clientes",
+       "Pego los correos completos con firmas y teléfonos",
+       "Le doy mi contraseña del correo para que los lea"
+      ],
+      "correcta": 0,
+      "explicacion": "Para clasificar bastan los asuntos. Nombres, correos y teléfonos son datos personales, y una contraseña nunca se comparte."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso los marcados como urgentes y decido yo el orden final",
+       "Confío en el orden que dio la IA",
+       "Borro los que marcó como informativos"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA propone; tú conoces el contexto. Revisa lo urgente antes de actuar y no borres nada por su sugerencia."
+     }
+    ]
+   },
+   {
+    "id": "of-2",
+    "titulo": "Actas y resúmenes de reuniones",
+    "situacion": "Tienes tus notas desordenadas de una reunión de una hora.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Convierte estas notas en un acta con decisiones, responsables y fechas; si falta un dato, escribe por confirmar»",
+       "«Hazme un acta bonita»",
+       "«Inventa lo que falte para que quede completa»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir la estructura y prohibir que invente evita acuerdos que nadie tomó."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Cambio los nombres por cargos y quito teléfonos",
+       "Dejo todo tal cual, la IA es privada",
+       "Agrego los números de cédula para identificar a cada uno"
+      ],
+      "correcta": 0,
+      "explicacion": "Los nombres, teléfonos y cédulas son datos personales protegidos por la Ley 1581. Los cargos bastan para el acta."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada acuerdo con mis notas y lo envío a una persona de la reunión para confirmar",
+       "Lo envío de inmediato",
+       "Le pregunto a la IA si quedó bien"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA puede agregar acuerdos que no existieron. La comprobación es con tus notas y con quien estuvo ahí."
+     }
+    ]
+   },
+   {
+    "id": "of-3",
+    "titulo": "Agendar reuniones y recordatorios",
+    "situacion": "Debes cuadrar una reunión con cinco personas esta semana.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estas franjas libres de cada cargo, propón tres horarios posibles y un mensaje corto de invitación»",
+       "«Agéndame una reunión»",
+       "«Decide tú quién no asiste»"
+      ],
+      "correcta": 0,
+      "explicacion": "Dar las franjas y pedir opciones deja la decisión en tus manos."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso cargos y franjas horarias, sin agendas completas ni datos personales",
+       "Pego el calendario completo de cada persona",
+       "Comparto los teléfonos para que la IA los llame"
+      ],
+      "correcta": 0,
+      "explicacion": "Para proponer horarios no necesita ver agendas personales ni teléfonos."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico los horarios en el calendario real antes de enviar la invitación",
+       "Envío el primer horario que propuso",
+       "Asumo que la IA revisó los festivos"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA no ve tu calendario real ni siempre conoce los festivos de Colombia: compruébalo tú."
+     }
+    ]
+   },
+   {
+    "id": "of-4",
+    "titulo": "Pasar datos de facturas a una hoja de cálculo",
+    "situacion": "Tienes 20 facturas en PDF y debes registrar fecha, proveedor, valor e IVA.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Extrae de este texto fecha, proveedor, valor e IVA en una tabla; si un dato no aparece, déjalo vacío»",
+       "«Pásame las facturas a Excel»",
+       "«Calcula el IVA aunque no aparezca»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir columnas exactas y no rellenar lo que falta reduce errores."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso facturas de empresas y quito datos personales de personas naturales",
+       "Subo también los extractos bancarios completos",
+       "Comparto el número de la tarjeta empresarial"
+      ],
+      "correcta": 0,
+      "explicacion": "Una factura de persona natural tiene datos personales. Los números de cuenta o tarjeta nunca se comparten."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso al azar varias filas contra el PDF y sumo los totales",
+       "Confío en la tabla porque se ve ordenada",
+       "Comparo solo la primera fila"
+      ],
+      "correcta": 0,
+      "explicacion": "Una tabla ordenada puede tener cifras cambiadas. Revisar varias filas y los totales detecta errores."
+     }
+    ]
+   },
+   {
+    "id": "of-5",
+    "titulo": "Informe mensual recurrente",
+    "situacion": "Cada mes haces el mismo informe de gestión para tu jefe.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estas cifras, redacta un informe de una página: logros, alertas y próximos pasos, con tono formal»",
+       "«Escribe el informe del mes»",
+       "«Mejora las cifras para que se vea mejor»"
+      ],
+      "correcta": 0,
+      "explicacion": "Dar las cifras y la estructura produce un borrador útil. Maquillar cifras es engañar."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso cifras agregadas, sin datos de clientes ni empleados",
+       "Pego la base de datos completa de clientes",
+       "Incluyo salarios con nombres"
+      ],
+      "correcta": 0,
+      "explicacion": "Para un informe basta lo agregado. Datos de clientes y salarios con nombres son información sensible."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada cifra del texto con mi hoja de cálculo",
+       "Reviso solo la ortografía",
+       "Le pido a la IA que verifique sus propias cifras"
+      ],
+      "correcta": 0,
+      "explicacion": "Las cifras del texto deben coincidir con tu fuente. La IA no puede verificar lo que no ve."
+     }
+    ]
+   },
+   {
+    "id": "of-6",
+    "titulo": "Organizar y nombrar documentos",
+    "situacion": "Tu carpeta compartida tiene 300 archivos con nombres sin orden.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Propón una regla para nombrar archivos: año-mes, tipo de documento y tema, con cinco ejemplos»",
+       "«Ordena mi carpeta»",
+       "«Elimina los archivos repetidos»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA ayuda a diseñar la regla; tú decides cómo aplicarla."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Comparto solo ejemplos de nombres, no el contenido de los documentos",
+       "Subo todos los documentos a la IA",
+       "Comparto el acceso a la carpeta con un enlace público"
+      ],
+      "correcta": 0,
+      "explicacion": "Para proponer una regla bastan los nombres. Un enlace público expone información de la empresa."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Pruebo la regla con diez archivos y la valido con el equipo antes de cambiar todo",
+       "La aplico a todo de una vez",
+       "Dejo que la IA renombre todo sin revisar"
+      ],
+      "correcta": 0,
+      "explicacion": "Probar en pequeño y acordar con el equipo evita perder archivos o confundir a todos."
+     }
+    ]
+   },
+   {
+    "id": "of-7",
+    "titulo": "Redactar cartas y comunicados internos",
+    "situacion": "Debes informar al equipo un cambio de horario.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe un comunicado de 120 palabras, claro y amable, con fecha de inicio, motivo y a quién preguntar»",
+       "«Escribe un comunicado»",
+       "«Escríbelo como si lo firmara el gerente sin que él lo sepa»"
+      ],
+      "correcta": 0,
+      "explicacion": "Contexto, extensión y tono dan un buen borrador. Firmar por otra persona sin permiso no es correcto."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No incluyo datos personales de nadie",
+       "Incluyo los teléfonos personales del equipo",
+       "Pego quejas de compañeros con sus nombres"
+      ],
+      "correcta": 0,
+      "explicacion": "Un comunicado general no necesita datos personales ni quejas con nombres."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Confirmo fechas y condiciones con quien aprobó el cambio antes de enviarlo",
+       "Lo envío si suena bien",
+       "Dejo la fecha que la IA propuso"
+      ],
+      "correcta": 0,
+      "explicacion": "Si la fecha o el motivo están mal, el comunicado genera confusión. Confírmalos con la fuente."
+     }
+    ]
+   },
+   {
+    "id": "of-8",
+    "titulo": "Registro de proveedores y formularios",
+    "situacion": "Debes revisar que los formularios de proveedores nuevos estén completos.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Haz una lista de chequeo de los campos obligatorios de un registro de proveedor»",
+       "«Revisa si este proveedor es confiable»",
+       "«Aprueba los proveedores que estén bien»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA puede preparar la lista de chequeo; aprobar a un proveedor es una decisión de la empresa."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso un formulario de ejemplo sin datos reales",
+       "Pego las cuentas bancarias de los proveedores",
+       "Comparto los RUT completos de personas naturales"
+      ],
+      "correcta": 0,
+      "explicacion": "Las cuentas bancarias y documentos de personas son información sensible."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso la lista contra el procedimiento oficial de compras de la empresa",
+       "Uso la lista sin compararla",
+       "Le pregunto a otra IA si está bien"
+      ],
+      "correcta": 0,
+      "explicacion": "El procedimiento de tu empresa manda. La lista de la IA es un apoyo, no la norma."
+     }
+    ]
+   },
+   {
+    "id": "of-9",
+    "titulo": "Seguimiento de tareas del equipo",
+    "situacion": "Cada viernes debes recordar al equipo qué quedó pendiente.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con esta lista de tareas, responsables y fechas, escribe un resumen de pendientes ordenado por fecha»",
+       "«Dime qué está pendiente en mi equipo»",
+       "«Regaña a los que están atrasados»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA trabaja con lo que le das: sin la lista no sabe qué está pendiente."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso cargos o iniciales, sin evaluaciones de desempeño",
+       "Incluyo comentarios sobre la salud de un compañero",
+       "Pego conversaciones privadas del chat del equipo"
+      ],
+      "correcta": 0,
+      "explicacion": "Datos de salud y conversaciones privadas no deben compartirse."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Confirmo con cada responsable antes de publicar el resumen",
+       "Publico el resumen tal cual",
+       "Asumo que las fechas están bien"
+      ],
+      "correcta": 0,
+      "explicacion": "Una tarea marcada como atrasada por error afecta la confianza. Confirma antes de publicar."
+     }
+    ]
+   },
+   {
+    "id": "of-10",
+    "titulo": "Preguntas frecuentes internas",
+    "situacion": "Te preguntan muchas veces cómo pedir vacaciones o un certificado.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con este procedimiento oficial, escribe cinco preguntas frecuentes con respuestas cortas»",
+       "«Explica cómo se piden vacaciones en Colombia»",
+       "«Inventa un procedimiento sencillo»"
+      ],
+      "correcta": 0,
+      "explicacion": "Partir del procedimiento oficial de tu empresa evita respuestas genéricas o inventadas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso el procedimiento sin datos de empleados",
+       "Incluyo la lista de vacaciones de cada persona",
+       "Agrego los salarios para los ejemplos"
+      ],
+      "correcta": 0,
+      "explicacion": "Las preguntas frecuentes no necesitan datos de empleados."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Las revisa talento humano antes de publicarlas",
+       "Las publico en la intranet de inmediato",
+       "Le pido a la IA que confirme la ley"
+      ],
+      "correcta": 0,
+      "explicacion": "Talento humano conoce el procedimiento vigente y responde por él."
+     }
+    ]
+   }
+  ],
+  "co": [
+   {
+    "id": "co-1",
+    "titulo": "Pronosticar qué pedir al proveedor",
+    "situacion": "Cada semana decides cuánto pedir de cada producto.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con mis ventas de las últimas 8 semanas, sugiere cuánto pedir de cada producto y explica el porqué; considera la quincena»",
+       "«¿Cuánto debo pedir?»",
+       "«Pide tú al proveedor»"
+      ],
+      "correcta": 0,
+      "explicacion": "Con datos reales y el contexto (quincenas, festivos) la sugerencia es útil. Sin datos, la IA adivina."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso solo productos y cantidades, sin datos de clientes",
+       "Pego la lista de clientes que me deben",
+       "Comparto las claves de mi cuenta del banco"
+      ],
+      "correcta": 0,
+      "explicacion": "Para pedir inventario bastan productos y cantidades."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo la sugerencia con lo que sé del barrio y la ajusto antes de pedir",
+       "Pido exactamente lo que dijo",
+       "Pido el doble por si acaso"
+      ],
+      "correcta": 0,
+      "explicacion": "Tú conoces tu clientela y las fechas especiales. La IA da un punto de partida."
+     }
+    ]
+   },
+   {
+    "id": "co-2",
+    "titulo": "Mensaje de promoción por WhatsApp",
+    "situacion": "Quieres anunciar una promoción de fin de semana.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe un mensaje de 30 palabras para WhatsApp: dos bolsas de leche con descuento hasta el domingo, tono cercano»",
+       "«Escribe una promoción»",
+       "«Di que son los precios más bajos de la ciudad»"
+      ],
+      "correcta": 0,
+      "explicacion": "Datos concretos dan un mensaje claro. Prometer lo que no puedes demostrar es publicidad engañosa."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No incluyo números de clientes en la petición",
+       "Pego mi lista de contactos",
+       "Agrego deudas de clientes para presionar"
+      ],
+      "correcta": 0,
+      "explicacion": "La lista de contactos son datos personales y no se necesita para redactar."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico precio con impuestos, fechas y condiciones antes de enviar",
+       "Lo envío como salió",
+       "Dejo el precio que puso la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "El Estatuto del Consumidor exige información clara y precio total. Revísalo tú."
+     }
+    ]
+   },
+   {
+    "id": "co-3",
+    "titulo": "Responder preguntas frecuentes de clientes",
+    "situacion": "Te preguntan siempre horarios, domicilios y medios de pago.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con esta información de mi tienda, escribe respuestas cortas a las cinco preguntas más comunes»",
+       "«Responde a mis clientes»",
+       "«Inventa un horario si no lo sabes»"
+      ],
+      "correcta": 0,
+      "explicacion": "Dar la información real de tu negocio evita respuestas inventadas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Comparto solo datos del negocio, no de clientes",
+       "Pego los chats con nombres de clientes",
+       "Comparto el número de mi tarjeta para pagos"
+      ],
+      "correcta": 0,
+      "explicacion": "Los chats de clientes son datos personales."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso que horarios, costos y medios de pago sean los vigentes",
+       "Las uso sin leerlas",
+       "Asumo que la IA conoce mi tienda"
+      ],
+      "correcta": 0,
+      "explicacion": "Si un horario o costo está mal, el cliente reclama a ti, no a la IA."
+     }
+    ]
+   },
+   {
+    "id": "co-4",
+    "titulo": "Descripciones de productos para el catálogo",
+    "situacion": "Vas a subir 20 productos a un catálogo de WhatsApp.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe descripciones de 25 palabras con material, tamaño y uso; no exageres»",
+       "«Describe mis productos»",
+       "«Di que son importados aunque no lo sean»"
+      ],
+      "correcta": 0,
+      "explicacion": "Datos reales y límite de palabras dan descripciones útiles y honestas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Doy solo datos de los productos",
+       "Incluyo los costos y márgenes de mi proveedor",
+       "Agrego datos de clientes que los compraron"
+      ],
+      "correcta": 0,
+      "explicacion": "Costos y datos de clientes no son necesarios para describir."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada descripción con el producto real",
+       "Las publico todas de una vez",
+       "Dejo lo que la IA agregó por su cuenta"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA puede agregar características que el producto no tiene."
+     }
+    ]
+   },
+   {
+    "id": "co-5",
+    "titulo": "Lista de precios clara",
+    "situacion": "Tienes precios en un cuaderno y quieres una lista ordenada.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Ordena estos productos por categoría en una tabla con precio en pesos, IVA incluido»",
+       "«Hazme una lista de precios»",
+       "«Sube los precios un 10 % para ganar más»"
+      ],
+      "correcta": 0,
+      "explicacion": "Estructura y moneda claras. La decisión de precios es tuya."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Paso solo productos y precios",
+       "Incluyo lo que me debe cada cliente",
+       "Comparto facturas con datos de personas"
+      ],
+      "correcta": 0,
+      "explicacion": "Para una lista de precios bastan productos y valores."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso cada precio contra mi cuaderno",
+       "La imprimo sin revisar",
+       "Le pido que corrija los precios que crea errados"
+      ],
+      "correcta": 0,
+      "explicacion": "Un precio mal copiado te hace perder plata o un cliente."
+     }
+    ]
+   },
+   {
+    "id": "co-6",
+    "titulo": "Publicaciones para redes sociales",
+    "situacion": "Quieres publicar tres veces por semana y no tienes ideas.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Dame 6 ideas de publicaciones para mi tienda de barrio en diciembre, con texto corto y cuándo publicarlas»",
+       "«Hazme marketing»",
+       "«Copia lo que publica la competencia»"
+      ],
+      "correcta": 0,
+      "explicacion": "Contexto y formato producen ideas usables. Copiar a otros puede violar derechos y no te diferencia."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No comparto fotos de clientes sin su permiso",
+       "Subo fotos de clientes para los ejemplos",
+       "Publico datos de clientes para dar confianza"
+      ],
+      "correcta": 0,
+      "explicacion": "Las fotos de personas son datos personales y necesitan su autorización."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Elijo las ideas que se parecen a mi negocio y corrijo el texto",
+       "Publico todo lo que propuso",
+       "Dejo las promesas que no puedo cumplir"
+      ],
+      "correcta": 0,
+      "explicacion": "Tu voz y tu realidad hacen creíble la publicación."
+     }
+    ]
+   },
+   {
+    "id": "co-7",
+    "titulo": "Pedido a proveedores",
+    "situacion": "Debes enviar un pedido formal por correo.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Redacta un correo de pedido con esta lista de productos y cantidades, y pide fecha de entrega»",
+       "«Escríbele al proveedor»",
+       "«Negocia por mí y acepta lo que ofrezca»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA redacta; tú negocias y aceptas condiciones."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No incluyo datos bancarios en la petición",
+       "Pego mi número de cuenta",
+       "Comparto el usuario y clave del portal del proveedor"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos bancarios y claves no se comparten con la IA."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso cantidades y referencias antes de enviar",
+       "Lo envío tal cual",
+       "Confío en que la IA conoce las referencias"
+      ],
+      "correcta": 0,
+      "explicacion": "Una cantidad mal escrita llega como un pedido equivocado."
+     }
+    ]
+   },
+   {
+    "id": "co-8",
+    "titulo": "Resumen de ventas del día",
+    "situacion": "Anotas ventas en papel y quieres saber qué se vende más.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estas ventas de la semana, dime los 5 productos más vendidos y en qué día se vende más»",
+       "«¿Cómo va mi negocio?»",
+       "«Predice cuánto voy a ganar en el año»"
+      ],
+      "correcta": 0,
+      "explicacion": "Una pregunta concreta con datos da una respuesta útil."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso productos, cantidades y días, sin datos de clientes",
+       "Incluyo quién compró fiado",
+       "Comparto el extracto bancario completo"
+      ],
+      "correcta": 0,
+      "explicacion": "Para el resumen no se necesitan datos de clientes."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Sumo yo un día y lo comparo con el resumen",
+       "Confío en los totales",
+       "Uso las cifras para pedir un préstamo sin revisar"
+      ],
+      "correcta": 0,
+      "explicacion": "Comprobar un día te dice si la IA sumó bien."
+     }
+    ]
+   },
+   {
+    "id": "co-9",
+    "titulo": "Responder reseñas de clientes",
+    "situacion": "Un cliente dejó una reseña negativa en Google.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe una respuesta amable de 60 palabras que reconozca el problema y ofrezca una solución concreta»",
+       "«Responde esta reseña»",
+       "«Responde que el cliente miente»"
+      ],
+      "correcta": 0,
+      "explicacion": "Una respuesta empática y concreta cuida la reputación."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No repito datos personales del cliente en la respuesta",
+       "Publico su número de teléfono",
+       "Menciono lo que compró y cuánto debe"
+      ],
+      "correcta": 0,
+      "explicacion": "Exponer datos de un cliente en público es un error grave."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "La leo en voz alta y me pregunto si la firmaría yo",
+       "La publico de una vez",
+       "Dejo la disculpa genérica sin solución"
+      ],
+      "correcta": 0,
+      "explicacion": "Si no suena a ti o no ofrece nada, el cliente lo nota."
+     }
+    ]
+   },
+   {
+    "id": "co-10",
+    "titulo": "Mensajes para que el cliente vuelva",
+    "situacion": "Quieres recordarles a tus clientes frecuentes que estás abierto.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe un mensaje corto y cálido para clientes que no vienen hace un mes, sin presionar»",
+       "«Haz que vuelvan»",
+       "«Escribe que tiene una deuda pendiente aunque no la tenga»"
+      ],
+      "correcta": 0,
+      "explicacion": "Un mensaje cálido y honesto fideliza. Inventar deudas es engaño."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Envío solo a quienes aceptaron recibir mensajes",
+       "Envío a todos los números que tengo",
+       "Compro bases de datos de otros negocios"
+      ],
+      "correcta": 0,
+      "explicacion": "Escribir a quien no lo autorizó va contra la protección de datos."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Envío a cinco clientes primero y miro cómo responden",
+       "Lo envío masivo de inmediato",
+       "Envío el mismo mensaje cada día"
+      ],
+      "correcta": 0,
+      "explicacion": "Probar en pequeño evita molestar a todos con un mensaje que no funciona."
+     }
+    ]
+   }
+  ],
+  "pr": [
+   {
+    "id": "pr-1",
+    "titulo": "Clasificar gastos",
+    "situacion": "Tienes 200 movimientos del mes sin categoría.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Clasifica estos movimientos en las categorías de este plan de cuentas y marca los dudosos»",
+       "«Clasifica mis gastos»",
+       "«Inventa la categoría si no sabes»"
+      ],
+      "correcta": 0,
+      "explicacion": "Dar el plan de cuentas y pedir que marque dudas mejora la calidad."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso una empresa ficticia o datos sin identificar",
+       "Pego el extracto real del cliente con nombres",
+       "Comparto la clave del banco del cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos de clientes reales no van a una IA sin autorización y controles."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso los marcados como dudosos y una muestra de los demás",
+       "Acepto todas las categorías",
+       "Reviso solo los montos grandes"
+      ],
+      "correcta": 0,
+      "explicacion": "Una muestra aleatoria detecta errores sistemáticos de clasificación."
+     }
+    ]
+   },
+   {
+    "id": "pr-2",
+    "titulo": "Conciliación bancaria",
+    "situacion": "Debes cruzar el extracto con el libro auxiliar.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Compara estas dos listas y muestra las partidas que no coinciden, en una tabla»",
+       "«Concilia mis cuentas»",
+       "«Ajusta las diferencias para que cuadre»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir las diferencias, no que las ajuste, mantiene el control contable."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Trabajo con datos de prueba o anonimizados",
+       "Pego cuentas reales con titulares",
+       "Comparto el token del banco"
+      ],
+      "correcta": 0,
+      "explicacion": "Números de cuenta y titulares son datos sensibles."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico cada partida sin coincidir contra los soportes",
+       "Registro el ajuste que propuso la IA",
+       "Doy por conciliado si la diferencia es pequeña"
+      ],
+      "correcta": 0,
+      "explicacion": "Una diferencia pequeña puede esconder un error o un fraude."
+     }
+    ]
+   },
+   {
+    "id": "pr-3",
+    "titulo": "Calendario de vencimientos tributarios",
+    "situacion": "Debes saber qué obligaciones vencen el próximo mes para una empresa ficticia.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Para una empresa ficticia responsable de IVA bimestral, lista las obligaciones del próximo mes en una tabla»",
+       "«¿Qué impuestos debo pagar?»",
+       "«Dame las fechas exactas de todos los NIT»"
+      ],
+      "correcta": 0,
+      "explicacion": "Un caso ficticio y bien descrito da una lista que luego verificas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Nunca uso el NIT ni datos de un cliente real",
+       "Pego el RUT del cliente",
+       "Comparto la firma electrónica"
+      ],
+      "correcta": 0,
+      "explicacion": "NIT, RUT y firma electrónica de clientes no se comparten."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada fecha con el calendario oficial de la DIAN",
+       "Confío en las fechas de la IA",
+       "Las tomo de un blog"
+      ],
+      "correcta": 0,
+      "explicacion": "La fecha que vale es la de la DIAN. La IA puede equivocarse o estar desactualizada."
+     }
+    ]
+   },
+   {
+    "id": "pr-4",
+    "titulo": "Revisión de documentos y contratos",
+    "situacion": "Debes revisar un contrato de 30 páginas.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Resume este contrato ficticio y lista cláusulas de plazo, penalidad y terminación, con su número»",
+       "«¿Este contrato está bien?»",
+       "«Firma si te parece bien»"
+      ],
+      "correcta": 0,
+      "explicacion": "La revisión documental es el uso más común de la IA en lo legal, pero pedir ubicaciones precisas te deja verificar."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso un contrato modelo o quito nombres y cifras",
+       "Subo el contrato real del cliente sin autorización",
+       "Agrego datos de salud de las partes"
+      ],
+      "correcta": 0,
+      "explicacion": "El secreto profesional y los datos de las partes se protegen."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Leo cada cláusula señalada en el documento original",
+       "Uso solo el resumen",
+       "Asumo que no hay más cláusulas importantes"
+      ],
+      "correcta": 0,
+      "explicacion": "El resumen puede omitir cláusulas. El documento original manda."
+     }
+    ]
+   },
+   {
+    "id": "pr-5",
+    "titulo": "Investigación jurídica",
+    "situacion": "Necesitas jurisprudencia sobre un tema.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con un caso ficticio, explícame qué temas debo buscar y qué términos usar en el buscador de la Corte»",
+       "«Dame tres sentencias sobre esto»",
+       "«Escribe la demanda con las sentencias que conozcas»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir guía de búsqueda es más seguro que pedir citas, que la IA puede inventar."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Describo hechos ficticios sin datos del cliente",
+       "Doy nombre y cédula del cliente",
+       "Pego el expediente completo"
+      ],
+      "correcta": 0,
+      "explicacion": "El secreto profesional prohíbe exponer datos del cliente."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Busco cada sentencia en la relatoría oficial y leo la decisión",
+       "Copio las citas que dio la IA",
+       "Confío si el número parece real"
+      ],
+      "correcta": 0,
+      "explicacion": "Hay abogados sancionados por citar sentencias inventadas por IA. Siempre verifica en la fuente."
+     }
+    ]
+   },
+   {
+    "id": "pr-6",
+    "titulo": "Borrador de un escrito",
+    "situacion": "Debes preparar el borrador de un derecho de petición.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estos hechos ficticios, redacta un borrador con hechos, petición y fundamentos, y marca lo que debo completar»",
+       "«Escribe un derecho de petición»",
+       "«Escríbelo y radícalo»"
+      ],
+      "correcta": 0,
+      "explicacion": "Un borrador estructurado con espacios por completar te deja el criterio profesional."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Completo los datos reales solo en mi documento final, fuera de la IA",
+       "Pego los datos del cliente en la petición",
+       "Agrego datos de menores de edad del caso"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos reales se agregan después, en tu documento, no en la IA."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico cada norma citada en el texto vigente",
+       "Lo radico tal cual",
+       "Le pregunto a la IA si la norma sigue vigente"
+      ],
+      "correcta": 0,
+      "explicacion": "Las normas cambian. El texto vigente oficial es la fuente."
+     }
+    ]
+   },
+   {
+    "id": "pr-7",
+    "titulo": "Resumir una norma o concepto",
+    "situacion": "Salió una resolución nueva de 40 páginas.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Resume esta resolución en 10 puntos e indica el artículo de cada punto»",
+       "«¿Qué dice la nueva resolución?»",
+       "«Dime qué cambió aunque no tengas el texto»"
+      ],
+      "correcta": 0,
+      "explicacion": "Dar el texto y pedir artículos te permite comprobar. Sin texto, la IA adivina."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso el texto público oficial",
+       "Agrego casos de clientes para ejemplos",
+       "Pego correos de clientes con preguntas"
+      ],
+      "correcta": 0,
+      "explicacion": "El texto público no tiene riesgo; los casos de clientes sí."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada punto con el artículo indicado",
+       "Comparto el resumen sin revisar",
+       "Uso el resumen como concepto oficial"
+      ],
+      "correcta": 0,
+      "explicacion": "Un punto mal resumido puede llevar a un mal consejo."
+     }
+    ]
+   },
+   {
+    "id": "pr-8",
+    "titulo": "Comunicación a clientes",
+    "situacion": "Debes recordar a varios clientes documentos pendientes.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe un correo amable que liste los documentos pendientes y la fecha límite, sin tecnicismos»",
+       "«Escríbeles a mis clientes»",
+       "«Diles que habrá sanción aunque no sea cierto»"
+      ],
+      "correcta": 0,
+      "explicacion": "Claridad y honestidad. Asustar con información falsa daña la confianza."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso una plantilla sin datos y la personalizo fuera de la IA",
+       "Pego la base de clientes con NIT",
+       "Incluyo saldos de cada cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "La plantilla no necesita datos reales."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico fechas y documentos de cada cliente antes de enviar",
+       "Envío el mismo correo a todos sin revisar",
+       "Dejo las fechas que propuso la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "Cada cliente tiene su situación. Las fechas deben ser las reales."
+     }
+    ]
+   },
+   {
+    "id": "pr-9",
+    "titulo": "Alertas de gastos inusuales",
+    "situacion": "Quieres detectar gastos fuera de lo normal en una empresa.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estos gastos anonimizados, señala los que se salen del patrón y explica por qué»",
+       "«¿Hay fraude en esta empresa?»",
+       "«Acusa a quien hizo el gasto»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA señala patrones; investigar y concluir es tu trabajo profesional."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Anonimizo responsables y proveedores",
+       "Incluyo nombres de empleados",
+       "Comparto evaluaciones de desempeño"
+      ],
+      "correcta": 0,
+      "explicacion": "Una alerta no es una prueba: no expongas a personas."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso los soportes de cada gasto señalado",
+       "Reporto todo lo señalado como fraude",
+       "Ignoro los que la IA no señaló"
+      ],
+      "correcta": 0,
+      "explicacion": "Un gasto inusual puede tener explicación, y uno normal puede esconder un error."
+     }
+    ]
+   },
+   {
+    "id": "pr-10",
+    "titulo": "Informe de cierre para el cliente",
+    "situacion": "Debes explicar a un cliente los resultados del mes.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estas cifras, explica en lenguaje sencillo qué pasó este mes, en 5 puntos»",
+       "«Explica los estados financieros»",
+       "«Recomienda en qué invertir»"
+      ],
+      "correcta": 0,
+      "explicacion": "Explicar con lenguaje sencillo es útil. Recomendar inversiones requiere un asesor."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso cifras sin identificar a la empresa",
+       "Pego los estados con NIT y nombre",
+       "Incluyo datos de nómina con nombres"
+      ],
+      "correcta": 0,
+      "explicacion": "Para redactar la explicación no se necesita identificar a la empresa."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada cifra mencionada con los estados financieros",
+       "Lo envío como quedó",
+       "Reviso solo la redacción"
+      ],
+      "correcta": 0,
+      "explicacion": "Una cifra mal citada cambia el mensaje al cliente."
+     }
+    ]
+   }
+  ],
+  "cr": [
+   {
+    "id": "cr-1",
+    "titulo": "Contenido para redes sociales",
+    "situacion": "Necesitas publicar todas las semanas sobre tus productos.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Dame un plan de 8 publicaciones para un mes: tema, texto corto y día, con mi tono cercano»",
+       "«Hazme publicaciones»",
+       "«Copia el estilo de una marca famosa»"
+      ],
+      "correcta": 0,
+      "explicacion": "Las redes son el uso más común de la IA en pequeños negocios. Un plan con tu tono funciona mejor que copiar."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso fotos propias o con permiso",
+       "Uso fotos de clientes sin permiso",
+       "Publico conversaciones privadas con clientes"
+      ],
+      "correcta": 0,
+      "explicacion": "Las imágenes de personas necesitan su autorización."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Ajusto cada texto para que suene a mí antes de publicar",
+       "Publico todo sin cambios",
+       "Dejo frases que prometen resultados"
+      ],
+      "correcta": 0,
+      "explicacion": "Tu voz es tu sello. La IA da un borrador."
+     }
+    ]
+   },
+   {
+    "id": "cr-2",
+    "titulo": "Investigar el mercado y la competencia",
+    "situacion": "Quieres saber qué ofrecen otros negocios como el tuyo.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«¿Qué preguntas debo responder para conocer a mi competencia en mi ciudad? Dame una guía de 8 preguntas»",
+       "«¿Quién es mi competencia?»",
+       "«Dame los precios exactos de mi competencia»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA ayuda a organizar la investigación, pero no conoce los precios actuales de tu ciudad."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No comparto datos de mis clientes",
+       "Pego mi lista de clientes",
+       "Comparto mis costos y claves de la tienda en línea"
+      ],
+      "correcta": 0,
+      "explicacion": "La guía de investigación no necesita datos de clientes."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico la información visitando o consultando fuentes reales",
+       "Confío en los datos de la IA",
+       "Publico la comparación"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA puede tener datos viejos o inventados sobre negocios."
+     }
+    ]
+   },
+   {
+    "id": "cr-3",
+    "titulo": "Ideas para la imagen de tu marca",
+    "situacion": "Quieres renovar la imagen de tus productos.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Propón 3 conceptos visuales para mi marca de bolsos tejidos: colores, estilo de foto y palabras clave»",
+       "«Hazme un logo»",
+       "«Usa el logo de una marca famosa como base»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir conceptos te da dirección. Usar marcas ajenas viola derechos."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Describo mi marca sin datos de clientes",
+       "Subo fotos de clientes",
+       "Comparto contratos con proveedores"
+      ],
+      "correcta": 0,
+      "explicacion": "Para conceptos visuales basta describir tu marca."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Pruebo los conceptos con 3 clientes de confianza",
+       "Cambio todo de inmediato",
+       "Registro como mío algo que la IA copió"
+      ],
+      "correcta": 0,
+      "explicacion": "Validar con clientes reales evita cambios que no conectan."
+     }
+    ]
+   },
+   {
+    "id": "cr-4",
+    "titulo": "Descripciones para la tienda en línea",
+    "situacion": "Vas a vender en una tienda en línea.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe descripciones con material, medidas, precio con IVA y tiempo de entrega; sin exagerar»",
+       "«Describe mis productos»",
+       "«Di que es hecho a mano aunque no lo sea»"
+      ],
+      "correcta": 0,
+      "explicacion": "El Estatuto del Consumidor exige información veraz y suficiente."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Doy solo datos del producto",
+       "Incluyo costos y proveedores",
+       "Agrego datos de compradores anteriores"
+      ],
+      "correcta": 0,
+      "explicacion": "Costos y compradores no se necesitan para describir."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada descripción con el producto real",
+       "Publico sin leer",
+       "Dejo lo que la IA inventó"
+      ],
+      "correcta": 0,
+      "explicacion": "Una descripción falsa genera devoluciones y reclamos."
+     }
+    ]
+   },
+   {
+    "id": "cr-5",
+    "titulo": "Facturación y cuentas del negocio",
+    "situacion": "No tienes claro cuánto vendes y cuánto gastas.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Arma una plantilla de hoja de cálculo con ingresos, gastos y saldo mensual, con ejemplos ficticios»",
+       "«Lleva mis cuentas»",
+       "«Dime cuánto impuesto pagar»"
+      ],
+      "correcta": 0,
+      "explicacion": "La plantilla te organiza. Los impuestos se consultan con la DIAN o un contador."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso ejemplos ficticios para la plantilla",
+       "Pego mis extractos bancarios reales",
+       "Comparto mi clave de facturación electrónica"
+      ],
+      "correcta": 0,
+      "explicacion": "La plantilla no necesita tus datos reales."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Pruebo la plantilla con un mes real y reviso las sumas",
+       "La uso sin revisar las fórmulas",
+       "Confío en el saldo que calcula"
+      ],
+      "correcta": 0,
+      "explicacion": "Una fórmula mal hecha da un saldo falso."
+     }
+    ]
+   },
+   {
+    "id": "cr-6",
+    "titulo": "Boletín o correo a clientes",
+    "situacion": "Quieres mantener contacto con tus clientes cada mes.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe un boletín de 150 palabras: novedad del mes, un consejo de uso y una invitación»",
+       "«Escribe un newsletter»",
+       "«Escribe una oferta falsa de última hora»"
+      ],
+      "correcta": 0,
+      "explicacion": "Estructura clara y honestidad mantienen la confianza."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Envío solo a quienes autorizaron recibirlo",
+       "Envío a todos mis contactos",
+       "Compro una base de correos"
+      ],
+      "correcta": 0,
+      "explicacion": "La Ley 1581 exige autorización para usar datos de contacto."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso enlaces, fechas y precios antes de enviar",
+       "Lo envío sin leer",
+       "Dejo el precio que puso la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "Un precio o enlace equivocado llega a todos tus clientes."
+     }
+    ]
+   },
+   {
+    "id": "cr-7",
+    "titulo": "Ponerle precio a un producto",
+    "situacion": "Lanzas un producto nuevo y no sabes qué precio poner.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estos costos de material, horas y margen deseado, calcula un precio y muéstrame la fórmula»",
+       "«¿Cuánto debo cobrar?»",
+       "«Pon el precio más alto que acepte el mercado»"
+      ],
+      "correcta": 0,
+      "explicacion": "Con tus costos reales y la fórmula visible puedes revisar el cálculo."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso mis costos sin datos de proveedores identificados",
+       "Comparto contratos con proveedores",
+       "Incluyo datos de mis clientes"
+      ],
+      "correcta": 0,
+      "explicacion": "Para calcular basta el costo, no quién te lo vende."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Rehago el cálculo yo y comparo con precios del mercado",
+       "Uso el precio sin revisar",
+       "Copio el precio de otro"
+      ],
+      "correcta": 0,
+      "explicacion": "Revisar el cálculo y el mercado evita perder plata."
+     }
+    ]
+   },
+   {
+    "id": "cr-8",
+    "titulo": "Responder a clientes",
+    "situacion": "Te escriben a toda hora preguntando por pedidos.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe 5 respuestas modelo para preguntas sobre envíos, tiempos y cambios, con mi política real»",
+       "«Responde a mis clientes»",
+       "«Di que el pedido ya salió aunque no haya salido»"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuestas modelo con tu política real ahorran tiempo sin mentir."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso la política del negocio, no chats de clientes",
+       "Pego chats con datos de clientes",
+       "Comparto direcciones de entrega"
+      ],
+      "correcta": 0,
+      "explicacion": "Direcciones y chats son datos personales."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso que tiempos y condiciones sean los reales",
+       "Las uso sin leer",
+       "Dejo los tiempos que inventó la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "Un tiempo de entrega falso genera reclamos."
+     }
+    ]
+   },
+   {
+    "id": "cr-9",
+    "titulo": "Plan de lanzamiento",
+    "situacion": "Vas a lanzar una colección nueva en un mes.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Arma un plan de 4 semanas con tareas por semana para lanzar mi colección, con presupuesto bajo»",
+       "«Lanza mi colección»",
+       "«Garantízame que voy a vender»"
+      ],
+      "correcta": 0,
+      "explicacion": "Un plan por semanas con tu presupuesto es concreto. Nadie puede garantizar ventas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Comparto mi presupuesto general, no cuentas bancarias",
+       "Comparto mis claves de redes sociales",
+       "Doy datos de mis clientes para segmentar"
+      ],
+      "correcta": 0,
+      "explicacion": "Las claves de cuentas nunca se comparten."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Ajusto el plan a mi tiempo real y lo reviso cada semana",
+       "Sigo el plan al pie de la letra",
+       "Lo descarto si una semana falla"
+      ],
+      "correcta": 0,
+      "explicacion": "El plan es una guía; tú lo adaptas."
+     }
+    ]
+   },
+   {
+    "id": "cr-10",
+    "titulo": "Propuesta comercial o cotización",
+    "situacion": "Una empresa te pidió una cotización de 50 unidades.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Redacta una cotización con producto, cantidad, precio unitario, IVA, tiempo de entrega y validez»",
+       "«Hazme una cotización»",
+       "«Pon un descuento grande para ganar el cliente»"
+      ],
+      "correcta": 0,
+      "explicacion": "Los elementos completos hacen una cotización profesional. El descuento es tu decisión."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Agrego los datos del cliente en mi documento final, no en la IA",
+       "Pego el NIT y contactos del cliente",
+       "Comparto mi cuenta bancaria"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos del cliente y bancarios van en tu documento, no en la IA."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso cálculos, IVA y fechas antes de enviar",
+       "La envío como salió",
+       "Confío en los totales"
+      ],
+      "correcta": 0,
+      "explicacion": "Un total mal calculado te compromete con un precio equivocado."
+     }
+    ]
+   }
+  ],
+  "mo": [
+   {
+    "id": "mo-1",
+    "titulo": "Hacer una cotización",
+    "situacion": "Un cliente te pide precio para pintar un apartamento.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estas medidas, materiales y mi precio por día, arma una cotización clara con total y validez»",
+       "«¿Cuánto cobro por pintar?»",
+       "«Cobra lo que cobran en internet»"
+      ],
+      "correcta": 0,
+      "explicacion": "La cotización es donde más tiempo pierden los oficios. Con tus datos, la IA te da un borrador rápido."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso medidas y precios, sin datos del cliente",
+       "Pego la dirección y teléfono del cliente",
+       "Comparto su cédula"
+      ],
+      "correcta": 0,
+      "explicacion": "La dirección y la cédula del cliente no se necesitan para el cálculo."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso medidas, cantidades y total antes de enviarla",
+       "La envío sin revisar",
+       "Dejo los materiales que la IA agregó"
+      ],
+      "correcta": 0,
+      "explicacion": "Un error en la cotización lo pagas tú."
+     }
+    ]
+   },
+   {
+    "id": "mo-2",
+    "titulo": "Organizar la agenda de trabajos",
+    "situacion": "Tienes seis trabajos esta semana en distintos barrios.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estos trabajos, barrios y duraciones, propón un orden para la semana que reduzca desplazamientos»",
+       "«Organiza mi semana»",
+       "«Cancela los trabajos que no quepan»"
+      ],
+      "correcta": 0,
+      "explicacion": "Con barrios y duraciones, la IA propone un orden. Cancelar es tu decisión."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso barrios, no direcciones exactas ni nombres",
+       "Pego direcciones y teléfonos",
+       "Comparto las llaves digitales de los clientes"
+      ],
+      "correcta": 0,
+      "explicacion": "Para ordenar bastan barrios y tiempos."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Confirmo horarios con cada cliente antes de fijarlos",
+       "Aplico el orden sin avisar",
+       "Confío en los tiempos de viaje de la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "El tráfico y los clientes cambian. Confirmar evita viajes perdidos."
+     }
+    ]
+   },
+   {
+    "id": "mo-3",
+    "titulo": "De notas de voz a hoja de trabajo",
+    "situacion": "Al terminar un trabajo grabas un audio con lo que hiciste.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Convierte esta transcripción en una hoja de trabajo: qué se hizo, materiales usados y pendientes»",
+       "«Ordena mi audio»",
+       "«Agrega lo que falte para que se vea completo»"
+      ],
+      "correcta": 0,
+      "explicacion": "Convertir notas de voz en hojas de trabajo es uno de los usos más útiles en los oficios."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Quito el nombre y la dirección del cliente",
+       "Dejo todos los datos del cliente",
+       "Incluyo lo que dijo el cliente sobre su familia"
+      ],
+      "correcta": 0,
+      "explicacion": "La hoja de trabajo no necesita datos personales para redactarse."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Leo la hoja y corrijo materiales y cantidades",
+       "La entrego sin leer",
+       "Dejo trabajos que no hice"
+      ],
+      "correcta": 0,
+      "explicacion": "Una hoja con trabajos que no hiciste te puede traer problemas."
+     }
+    ]
+   },
+   {
+    "id": "mo-4",
+    "titulo": "Responder mensajes de clientes",
+    "situacion": "Te escriben mientras trabajas y no alcanzas a responder.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe 4 respuestas cortas para: estoy en un trabajo, te llamo a las 5; mi horario; cómo cotizo; formas de pago»",
+       "«Responde por mí»",
+       "«Promete que llego hoy a todos»"
+      ],
+      "correcta": 0,
+      "explicacion": "Respuestas modelo te ahorran tiempo sin prometer lo que no puedes cumplir."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso información de mi negocio, no de clientes",
+       "Pego los chats de clientes",
+       "Comparto ubicaciones de clientes"
+      ],
+      "correcta": 0,
+      "explicacion": "Los chats y ubicaciones son datos personales."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso que horarios y formas de pago sean reales",
+       "Las uso sin leer",
+       "Dejo las tarifas que inventó la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "Una tarifa inventada genera discusiones con el cliente."
+     }
+    ]
+   },
+   {
+    "id": "mo-5",
+    "titulo": "Facturas y cobros",
+    "situacion": "Varios clientes no te han pagado.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe un recordatorio de pago amable y firme, con valor, fecha del trabajo y medio de pago»",
+       "«Cóbrales»",
+       "«Amenaza con demandar»"
+      ],
+      "correcta": 0,
+      "explicacion": "Un recordatorio claro y respetuoso funciona mejor que una amenaza."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Escribo los datos del cliente solo en el mensaje final, fuera de la IA",
+       "Pego la lista de deudores con cédulas",
+       "Comparto mi clave del banco"
+      ],
+      "correcta": 0,
+      "explicacion": "Cédulas y claves no se comparten con la IA."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico valor y fecha contra mi registro antes de enviar",
+       "Lo envío sin revisar",
+       "Cobro el valor que puso la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "Cobrar un valor equivocado daña la relación con el cliente."
+     }
+    ]
+   },
+   {
+    "id": "mo-6",
+    "titulo": "Pedir y responder reseñas",
+    "situacion": "Quieres que tus clientes te recomienden en internet.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe un mensaje corto para pedir una reseña a un cliente satisfecho, con el enlace»",
+       "«Consígueme reseñas»",
+       "«Escribe reseñas falsas de clientes»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir reseñas a clientes reales es válido. Las reseñas falsas son engaño."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Escribo solo a clientes que quedaron contentos y aceptan",
+       "Escribo a todos mis contactos",
+       "Publico fotos de casas de clientes sin permiso"
+      ],
+      "correcta": 0,
+      "explicacion": "Las fotos de la casa de un cliente necesitan su permiso."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Leo el mensaje y lo adapto a cada cliente",
+       "Lo envío masivo",
+       "Repito el mensaje cada día"
+      ],
+      "correcta": 0,
+      "explicacion": "Un mensaje personal tiene más respuesta y no molesta."
+     }
+    ]
+   },
+   {
+    "id": "mo-7",
+    "titulo": "Contrato o alcance del trabajo",
+    "situacion": "Vas a hacer una remodelación grande.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Redacta un borrador de alcance: qué incluye, qué no, materiales, plazos y forma de pago»",
+       "«Hazme un contrato»",
+       "«Escribe que no respondo por nada»"
+      ],
+      "correcta": 0,
+      "explicacion": "Un alcance claro evita discusiones. Las cláusulas abusivas no son válidas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Agrego datos del cliente en el documento final",
+       "Pego cédula y dirección del cliente en la IA",
+       "Comparto fotos del interior de la casa"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos del cliente se agregan al final, fuera de la IA."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Lo reviso con el cliente y, si es grande, con un abogado",
+       "Lo firmo como salió",
+       "Confío en que la IA conoce la ley"
+      ],
+      "correcta": 0,
+      "explicacion": "Para contratos grandes, la IA no reemplaza una revisión legal."
+     }
+    ]
+   },
+   {
+    "id": "mo-8",
+    "titulo": "Planear compras de insumos",
+    "situacion": "Debes comprar materiales para tres trabajos.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estas medidas y trabajos, calcula materiales y cantidades con un 10 % de margen, en una lista»",
+       "«¿Qué compro?»",
+       "«Compra en la tienda más barata de internet»"
+      ],
+      "correcta": 0,
+      "explicacion": "Medidas y margen claros dan una lista útil. Comprar es tu decisión."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso medidas y trabajos, sin datos de clientes",
+       "Pego direcciones de clientes",
+       "Comparto mi tarjeta de crédito"
+      ],
+      "correcta": 0,
+      "explicacion": "La tarjeta nunca se comparte con la IA."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso cantidades con la ficha técnica del material",
+       "Compro exactamente lo que dijo",
+       "Confío en los rendimientos de la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "El rendimiento real de cada material está en su ficha técnica."
+     }
+    ]
+   },
+   {
+    "id": "mo-9",
+    "titulo": "Registro de turnos de cuidado",
+    "situacion": "Cuidas a una persona y debes dejar notas a quien sigue en el turno.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Organiza estas notas en: rutina, alimentación, novedades y pendientes, en frases cortas»",
+       "«Haz el informe del paciente»",
+       "«Dime qué medicamento cambiar»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA ordena tus notas. Los medicamentos los decide el personal de salud."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso iniciales y quito nombres, diagnósticos y documentos",
+       "Incluyo nombre completo y diagnóstico",
+       "Subo la historia clínica"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos de salud son sensibles y están protegidos por la ley."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso que cada novedad sea exacta antes de entregar",
+       "Entrego el informe sin leer",
+       "Agrego lo que la IA supuso"
+      ],
+      "correcta": 0,
+      "explicacion": "Una novedad equivocada puede afectar el cuidado de la persona."
+     }
+    ]
+   },
+   {
+    "id": "mo-10",
+    "titulo": "Explicar una instrucción técnica",
+    "situacion": "Debes explicarle a un ayudante cómo instalar algo.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Explica estos pasos del manual en lenguaje sencillo y numerado, sin omitir las advertencias»",
+       "«Explícale cómo instalar»",
+       "«Simplifica quitando las advertencias»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA traduce el manual a lenguaje sencillo, pero las advertencias de seguridad nunca se quitan."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso el manual del fabricante",
+       "Comparto datos del cliente",
+       "Comparto planos de la casa del cliente"
+      ],
+      "correcta": 0,
+      "explicacion": "El manual es la fuente; los datos del cliente no se necesitan."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo cada paso con el manual y la seguridad la decido yo",
+       "Sigo los pasos de la IA sin el manual",
+       "Dejo que la IA decida si es seguro"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA nunca debe decidir si un trabajo eléctrico o de gas es seguro. Esa decisión es tuya."
+     }
+    ]
+   }
+  ],
+  "ed": [
+   {
+    "id": "ed-1",
+    "titulo": "Planear una clase",
+    "situacion": "Debes preparar una clase de 45 minutos.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Planea una clase de 45 minutos sobre fracciones para grado 4: objetivo, inicio, actividad y cierre»",
+       "«Hazme una clase»",
+       "«Dame una clase para cualquier grado»"
+      ],
+      "correcta": 0,
+      "explicacion": "Planear clases es de los usos más comunes de la IA entre docentes. Tema, grado y tiempo la hacen útil."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No incluyo datos de estudiantes",
+       "Incluyo nombres y diagnósticos de estudiantes",
+       "Pego notas con nombres"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos de estudiantes, más si son menores, se protegen."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso que el contenido sea correcto y se ajuste a mi grupo",
+       "La uso tal cual",
+       "Confío en los datos que dio"
+      ],
+      "correcta": 0,
+      "explicacion": "Tú conoces a tu grupo y respondes por lo que enseñas."
+     }
+    ]
+   },
+   {
+    "id": "ed-2",
+    "titulo": "Crear un quiz",
+    "situacion": "Quieres evaluar lo visto en la semana.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Crea 8 preguntas de selección múltiple sobre este texto, con la respuesta correcta y una explicación»",
+       "«Hazme un examen»",
+       "«Haz preguntas sobre lo que creas que vimos»"
+      ],
+      "correcta": 0,
+      "explicacion": "Darle el texto base asegura que evalúe lo que enseñaste."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso el material de clase, sin datos de estudiantes",
+       "Incluyo la lista del curso",
+       "Subo trabajos de estudiantes con nombre"
+      ],
+      "correcta": 0,
+      "explicacion": "Para crear un quiz no se necesitan datos del curso."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Resuelvo yo el quiz antes de aplicarlo",
+       "Lo aplico sin leer",
+       "Confío en las respuestas que marcó"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA puede marcar mal una respuesta. Resolverlo tú lo detecta."
+     }
+    ]
+   },
+   {
+    "id": "ed-3",
+    "titulo": "Diseñar una rúbrica",
+    "situacion": "Debes calificar un trabajo escrito con criterios claros.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Diseña una rúbrica de 4 criterios y 3 niveles para un ensayo corto de grado 9»",
+       "«Hazme una rúbrica»",
+       "«Califica tú los ensayos»"
+      ],
+      "correcta": 0,
+      "explicacion": "La rúbrica te ayuda a calificar; la nota final es tuya."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No incluyo trabajos con nombres",
+       "Subo los ensayos con nombres",
+       "Comparto las notas del periodo"
+      ],
+      "correcta": 0,
+      "explicacion": "Los trabajos con nombres son datos de estudiantes."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "La pruebo con dos trabajos y ajusto los niveles",
+       "La uso sin probar",
+       "Dejo criterios que no enseñé"
+      ],
+      "correcta": 0,
+      "explicacion": "Una rúbrica con criterios que no enseñaste es injusta."
+     }
+    ]
+   },
+   {
+    "id": "ed-4",
+    "titulo": "Adaptar textos por nivel",
+    "situacion": "Tienes estudiantes con distintos niveles de lectura.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Adapta este texto a tres niveles de lectura, manteniendo las ideas principales»",
+       "«Simplifica el texto»",
+       "«Cambia el contenido para que sea más fácil»"
+      ],
+      "correcta": 0,
+      "explicacion": "Adaptar textos por nivel es un uso frecuente; pedir que mantenga las ideas evita perder contenido."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No identifico a los estudiantes por su nivel",
+       "Escribo los nombres de quién lee peor",
+       "Incluyo diagnósticos"
+      ],
+      "correcta": 0,
+      "explicacion": "Etiquetar estudiantes con nombre y diagnóstico expone datos sensibles."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo las tres versiones con el original",
+       "Las entrego sin leer",
+       "Confío en que mantuvo las ideas"
+      ],
+      "correcta": 0,
+      "explicacion": "Al simplificar, la IA puede cambiar el sentido."
+     }
+    ]
+   },
+   {
+    "id": "ed-5",
+    "titulo": "Comunicación con familias",
+    "situacion": "Debes informar a las familias una salida pedagógica.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Escribe una circular clara con fecha, hora, costo, qué llevar y a quién preguntar»",
+       "«Escribe a los papás»",
+       "«Exagera para que todos paguen»"
+      ],
+      "correcta": 0,
+      "explicacion": "Datos completos y tono claro evitan preguntas y confusiones."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No pego listas de familias ni teléfonos",
+       "Incluyo teléfonos de acudientes",
+       "Agrego quién no ha pagado"
+      ],
+      "correcta": 0,
+      "explicacion": "Datos de familias y deudas no se comparten."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Confirmo fecha, hora y costo con la coordinación",
+       "La envío sin revisar",
+       "Dejo los datos que propuso la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "Un dato errado en una circular confunde a todas las familias."
+     }
+    ]
+   },
+   {
+    "id": "ed-6",
+    "titulo": "Retroalimentación de trabajos",
+    "situacion": "Tienes 35 trabajos por revisar.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con esta rúbrica, sugiere comentarios de mejora para este trabajo sin nombre, en tono motivador»",
+       "«Califica estos trabajos»",
+       "«Ponle la nota tú»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA puede sugerir comentarios; la calificación y el criterio son tuyos."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Quito el nombre del estudiante",
+       "Dejo nombre y curso",
+       "Subo todo el portafolio con fotos"
+      ],
+      "correcta": 0,
+      "explicacion": "Quitar el nombre protege al estudiante."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Leo cada comentario y lo ajusto al estudiante",
+       "Copio el comentario a todos",
+       "Uso la nota de la IA"
+      ],
+      "correcta": 0,
+      "explicacion": "Un comentario genérico no ayuda. Tu conocimiento del estudiante lo hace útil."
+     }
+    ]
+   },
+   {
+    "id": "ed-7",
+    "titulo": "Material y guías de trabajo",
+    "situacion": "Necesitas una guía de ejercicios para la casa.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Crea una guía de 6 ejercicios graduales sobre este tema, con espacio para responder y respuestas al final»",
+       "«Hazme una guía»",
+       "«Copia una guía de internet»"
+      ],
+      "correcta": 0,
+      "explicacion": "Ejercicios graduales y respuestas te ahorran tiempo. Copiar puede violar derechos."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso solo el tema y el grado",
+       "Incluyo datos del curso",
+       "Agrego fotos de estudiantes"
+      ],
+      "correcta": 0,
+      "explicacion": "La guía no necesita datos de estudiantes."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Resuelvo los ejercicios y reviso las respuestas",
+       "La envío sin revisar",
+       "Confío en las respuestas finales"
+      ],
+      "correcta": 0,
+      "explicacion": "Una respuesta errada confunde a quien estudia en casa."
+     }
+    ]
+   },
+   {
+    "id": "ed-8",
+    "titulo": "Carta de recomendación",
+    "situacion": "Un exalumno te pidió una carta de recomendación.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estos logros reales del estudiante, redacta un borrador formal de una página»",
+       "«Escribe una carta de recomendación»",
+       "«Inventa logros para que se vea mejor»"
+      ],
+      "correcta": 0,
+      "explicacion": "Una carta honesta con logros reales tiene valor. Inventar logros es falso."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Agrego su nombre en el documento final, fuera de la IA",
+       "Pego su historial académico completo",
+       "Incluyo datos de su familia"
+      ],
+      "correcta": 0,
+      "explicacion": "El historial y los datos familiares son sensibles."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Leo la carta y confirmo que firmaría cada frase",
+       "La firmo sin leer",
+       "Dejo frases exageradas"
+      ],
+      "correcta": 0,
+      "explicacion": "Tu firma respalda lo que dice la carta."
+     }
+    ]
+   },
+   {
+    "id": "ed-9",
+    "titulo": "Analizar resultados del grupo",
+    "situacion": "Quieres saber en qué temas falla más tu curso.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estos resultados anonimizados por pregunta, dime en qué temas hay más errores»",
+       "«¿Qué estudiantes van mal?»",
+       "«Predice quién va a perder el año»"
+      ],
+      "correcta": 0,
+      "explicacion": "Mirar temas, no personas, orienta tu enseñanza sin etiquetar."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso resultados sin nombres",
+       "Pego notas con nombres",
+       "Incluyo situaciones familiares"
+      ],
+      "correcta": 0,
+      "explicacion": "Las notas con nombres de menores son datos sensibles."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo el análisis con mis propias observaciones",
+       "Lo tomo como diagnóstico",
+       "Lo comparto con las familias"
+      ],
+      "correcta": 0,
+      "explicacion": "El análisis complementa tu observación, no la reemplaza."
+     }
+    ]
+   },
+   {
+    "id": "ed-10",
+    "titulo": "Tareas administrativas",
+    "situacion": "Debes llenar un informe de periodo para coordinación.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con estos datos agregados, redacta el informe en el formato pedido: logros, dificultades y acciones»",
+       "«Haz mi informe»",
+       "«Inventa actividades para llenar»"
+      ],
+      "correcta": 0,
+      "explicacion": "Datos reales y formato producen un borrador honesto."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso datos agregados del curso",
+       "Incluyo casos de estudiantes con nombre",
+       "Pego actas de convivencia"
+      ],
+      "correcta": 0,
+      "explicacion": "Las actas de convivencia tienen información sensible de menores."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Reviso cifras y actividades antes de entregarlo",
+       "Lo entrego sin leer",
+       "Dejo las actividades que inventó"
+      ],
+      "correcta": 0,
+      "explicacion": "El informe es un documento oficial con tu nombre."
+     }
+    ]
+   }
+  ],
+  "ot": [
+   {
+    "id": "ot-1",
+    "titulo": "Actualizar la hoja de vida",
+    "situacion": "Buscas empleo y tu hoja de vida tiene 5 años.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con mi experiencia real, reescribe mi hoja de vida en una página, destacando logros con verbos de acción»",
+       "«Hazme una hoja de vida»",
+       "«Agrega experiencia que no tengo para que me llamen»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA ayuda a contar mejor lo que sí hiciste. Inventar experiencia te puede descalificar."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Quito cédula, dirección exacta y datos de familiares",
+       "Pego mi cédula y fecha de nacimiento",
+       "Incluyo mi número de cuenta para el pago"
+      ],
+      "correcta": 0,
+      "explicacion": "La hoja de vida para la IA no necesita cédula ni cuentas."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Leo cada frase y verifico que sea cierta y que suene a mí",
+       "La envío como salió",
+       "Dejo títulos que no tengo"
+      ],
+      "correcta": 0,
+      "explicacion": "Los reclutadores notan las hojas de vida genéricas, y lo falso se descubre en la entrevista."
+     }
+    ]
+   },
+   {
+    "id": "ot-2",
+    "titulo": "Carta de presentación",
+    "situacion": "Vas a aplicar a una vacante que te interesa.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con esta vacante y mi experiencia, escribe una carta de 200 palabras que conecte mis logros con lo que piden»",
+       "«Escribe una carta»",
+       "«Copia la carta de otra persona»"
+      ],
+      "correcta": 0,
+      "explicacion": "Conectar tu experiencia con la vacante hace la carta más fuerte."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No incluyo datos personales sensibles",
+       "Incluyo mi cédula y estado de salud",
+       "Agrego datos de mi pareja"
+      ],
+      "correcta": 0,
+      "explicacion": "Salud y familia no se necesitan ni conviene compartirlos."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "La adapto a mi forma de hablar antes de enviarla",
+       "La envío sin leer",
+       "Uso la misma carta para todas las vacantes"
+      ],
+      "correcta": 0,
+      "explicacion": "Una carta genérica se nota y no destaca."
+     }
+    ]
+   },
+   {
+    "id": "ot-3",
+    "titulo": "Preparar una entrevista",
+    "situacion": "Tienes una entrevista el jueves.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Hazme 6 preguntas típicas para este cargo y dame retroalimentación cuando responda»",
+       "«¿Qué me van a preguntar?»",
+       "«Dame respuestas para memorizar aunque no sean ciertas»"
+      ],
+      "correcta": 0,
+      "explicacion": "Practicar con la IA te da confianza; las respuestas deben ser tuyas y reales."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso el cargo y mi experiencia general",
+       "Comparto mi historia clínica",
+       "Comparto mis deudas"
+      ],
+      "correcta": 0,
+      "explicacion": "Para practicar no necesitas datos sensibles."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Practico en voz alta y ajusto con mis palabras",
+       "Memorizo lo que dijo la IA",
+       "Uso herramientas para que la IA responda en la entrevista"
+      ],
+      "correcta": 0,
+      "explicacion": "En la entrevista eres tú quien responde. Usar IA a escondidas es engaño."
+     }
+    ]
+   },
+   {
+    "id": "ot-4",
+    "titulo": "Detectar una oferta de empleo falsa",
+    "situacion": "Te llegó una oferta muy buena por WhatsApp que pide un pago.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«¿Qué señales de estafa tiene esta oferta?», pegando el texto sin mis datos",
+       "«¿Debo aceptar esta oferta?»",
+       "«Escribe al reclutador y acepta»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA ayuda a ver señales; tú decides y verificas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Quito mi nombre y teléfono antes de pegar el texto",
+       "Pego la oferta con mis datos",
+       "Envío mi cédula al reclutador para avanzar"
+      ],
+      "correcta": 0,
+      "explicacion": "Las estafas de empleo buscan datos personales y pagos."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico la empresa en sus canales oficiales y nunca pago por un empleo",
+       "Pago si la IA dice que es seguro",
+       "Confío porque la oferta está bien escrita"
+      ],
+      "correcta": 0,
+      "explicacion": "Con IA, las ofertas falsas se ven más reales. Una empresa seria no cobra por contratarte."
+     }
+    ]
+   },
+   {
+    "id": "ot-5",
+    "titulo": "Revisar un mensaje sospechoso",
+    "situacion": "Te llegó un mensaje del «banco» pidiendo actualizar datos.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«¿Qué señales de estafa ves en este mensaje?», sin mis datos ni enlaces",
+       "«¿Es real este mensaje?»",
+       "«Abre el enlace y dime qué hay»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir señales concretas te enseña a reconocerlas."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Borro mi nombre, números y enlaces antes de pegarlo",
+       "Pego el mensaje completo con mi número de cuenta",
+       "Comparto el código que me llegó"
+      ],
+      "correcta": 0,
+      "explicacion": "Un código o clave nunca se comparte con nadie."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Llamo al banco por su número oficial",
+       "Hago clic si la IA dice que es seguro",
+       "Respondo el mensaje para preguntar"
+      ],
+      "correcta": 0,
+      "explicacion": "Quien confirma es tu banco, por sus canales oficiales."
+     }
+    ]
+   },
+   {
+    "id": "ot-6",
+    "titulo": "Entender un documento",
+    "situacion": "Te llegó una carta o factura que no entiendes.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Explícame este documento en palabras sencillas: qué me piden, cuánto y para cuándo»",
+       "«¿Qué dice esto?»",
+       "«Dime si debo pagar»"
+      ],
+      "correcta": 0,
+      "explicacion": "Pedir qué, cuánto y cuándo te da lo esencial."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Tapo mi nombre, dirección y número de cuenta",
+       "Subo el documento completo",
+       "Agrego mi clave del portal"
+      ],
+      "correcta": 0,
+      "explicacion": "Para entenderlo no se necesitan tus datos."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Confirmo valores y fechas con la entidad que lo envió",
+       "Pago lo que dijo la IA",
+       "Ignoro el documento"
+      ],
+      "correcta": 0,
+      "explicacion": "La entidad que lo envió confirma los valores y plazos."
+     }
+    ]
+   },
+   {
+    "id": "ot-7",
+    "titulo": "Presupuesto del hogar",
+    "situacion": "Quieres saber en qué se va la plata del mes.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Arma una tabla simple de ingresos y gastos del hogar por categoría, con ejemplos»",
+       "«Organiza mis finanzas»",
+       "«Dime en qué invertir mis ahorros»"
+      ],
+      "correcta": 0,
+      "explicacion": "Una tabla simple te da claridad. Invertir requiere un asesor."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Uso categorías y valores aproximados, sin cuentas ni claves",
+       "Pego mis extractos bancarios",
+       "Comparto la clave de la aplicación del banco"
+      ],
+      "correcta": 0,
+      "explicacion": "Las claves y extractos no se comparten."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo la tabla con mis gastos reales de un mes",
+       "Confío en los cálculos",
+       "La uso para pedir un crédito sin revisar"
+      ],
+      "correcta": 0,
+      "explicacion": "Revisar un mes real te dice si la tabla refleja tu vida."
+     }
+    ]
+   },
+   {
+    "id": "ot-8",
+    "titulo": "Hacer un trámite en línea",
+    "situacion": "Debes sacar un certificado en una página del gobierno.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Explícame los pasos generales para este trámite y qué documentos suelo necesitar»",
+       "«Haz el trámite por mí»",
+       "«Dame un enlace para hacerlo»"
+      ],
+      "correcta": 0,
+      "explicacion": "La IA orienta; el trámite se hace en la página oficial."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No comparto mi cédula ni claves",
+       "Comparto mi usuario y clave",
+       "Envío fotos de mi cédula"
+      ],
+      "correcta": 0,
+      "explicacion": "Usuario, clave y documento son datos que no se comparten."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Entro a la página oficial escribiendo la dirección yo mismo",
+       "Uso el enlace que dio la IA",
+       "Pago a un intermediario que encontré en redes"
+      ],
+      "correcta": 0,
+      "explicacion": "Las páginas falsas copian a las oficiales. Escribe tú la dirección."
+     }
+    ]
+   },
+   {
+    "id": "ot-9",
+    "titulo": "Menú de la semana",
+    "situacion": "Quieres organizar las comidas con poco presupuesto.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con lo que tengo en la cocina y este presupuesto, propón almuerzos para 5 días y la lista de mercado»",
+       "«¿Qué cocino?»",
+       "«Dame una dieta para bajar de peso rápido»"
+      ],
+      "correcta": 0,
+      "explicacion": "Con ingredientes y presupuesto el menú es realista. Una dieta la indica un profesional de salud."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "No comparto diagnósticos médicos",
+       "Incluyo enfermedades de mi familia",
+       "Comparto la historia clínica"
+      ],
+      "correcta": 0,
+      "explicacion": "Los datos de salud son sensibles."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Comparo con las recomendaciones del Ministerio de Salud",
+       "Lo sigo tal cual",
+       "Ignoro las indicaciones del médico"
+      ],
+      "correcta": 0,
+      "explicacion": "Si alguien tiene una dieta indicada por su médico, esa manda."
+     }
+    ]
+   },
+   {
+    "id": "ot-10",
+    "titulo": "Descubrir tus habilidades transferibles",
+    "situacion": "Quieres cambiar de oficio y no sabes qué sabes hacer.",
+    "decisiones": [
+     {
+      "pregunta": "¿Cómo se lo pedirías a la IA?",
+      "opciones": [
+       "«Con mi experiencia de 10 años como ..., dime qué habilidades me sirven en otros trabajos y ejemplos de cargos»",
+       "«¿En qué puedo trabajar?»",
+       "«Dime qué trabajo me va a dar más plata»"
+      ],
+      "correcta": 0,
+      "explicacion": "Mapear habilidades a nuevos cargos es de los usos más valiosos para quien cambia de rumbo."
+     },
+     {
+      "pregunta": "¿Qué haces con los datos antes de pedirlo?",
+      "opciones": [
+       "Comparto mi experiencia sin datos personales",
+       "Comparto mi cédula y edad exacta",
+       "Comparto mis deudas"
+      ],
+      "correcta": 0,
+      "explicacion": "Para mapear habilidades no se necesitan datos personales."
+     },
+     {
+      "pregunta": "¿Cómo compruebas el resultado?",
+      "opciones": [
+       "Verifico los cargos sugeridos en ofertas reales del Servicio Público de Empleo",
+       "Tomo la sugerencia como un hecho",
+       "Pago un curso que la IA recomendó sin revisar"
+      ],
+      "correcta": 0,
+      "explicacion": "Las ofertas reales muestran qué piden hoy los empleadores."
+     }
+    ]
+   }
+  ]
+ }
+}

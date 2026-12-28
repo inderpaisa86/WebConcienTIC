@@ -1,0 +1,47 @@
+# Tareas: TutorIA v1
+
+- [ ] 0. Antes de empezar: enviar al desarrollador las solicitudes de `docs/solicitudes-al-desarrollador.md` y confirmar con él dónde vive la página y el hosting.
+- [ ] 1. Preparar la base
+  - [ ] 1.1 Crear la ruta `/laboratorios/tutoria` en el sitio, con metadatos (título, descripción) y sin indexar mientras esté en piloto.
+  - [ ] 1.2 Copiar `content/*.json` al proyecto y crear tipos para cápsulas, retos, guardianes y fuentes.
+  - [ ] 1.3 Copiar `public/tutoria/guardianes/*.webp`.
+  - [ ] 1.4 Crear el estado en el navegador `tutoria.v1` con `try/catch` (diseño, «Estado en el navegador»).
+  - _Requisitos: 1, 2.4, 11_
+- [ ] 2. Landing y diagnóstico
+  - [ ] 2.1 Hero claro de laboratorio con los tres ejes y sus Guardianes.
+  - [ ] 2.2 Componente `Diagnostico` con 4 preguntas, barra, volver y mensaje final de Byte.
+  - [ ] 2.3 Prueba: el mensaje final calcula semanas y fecha de cierre correctamente para 1, 3 y 6 cápsulas por semana.
+  - _Requisitos: 1, 2_
+- [ ] 3. Ruta y plan por semanas
+  - [ ] 3.1 Implementar las reglas de la ruta (diseño, puntos 1 a 5) con pruebas unitarias para las 9 combinaciones de nivel × objetivo.
+  - [ ] 3.2 Plan por semanas con fechas y estados; tachar las hechas.
+  - _Requisitos: 3_
+- [ ] 4. Conversación y voz
+  - [ ] 4.1 `Conversacion` con burbujas, aparición progresiva, «Ver todo», anterior y siguiente, y `prefers-reduced-motion`.
+  - [ ] 4.2 Reproducción por intervención desde `manifest.json` con texto sincronizado al audio.
+  - [ ] 4.3 Respaldo solo con voces de Azure del navegador; sin ellas, aviso y narración apagada. Prueba: con voces que no son de Azure no suena nada.
+  - [ ] 4.4 Reemplazo de `@` y `{fam}` según la familia.
+  - [ ] 4.5 `TarjetaGuardianes` con la voz usada por personaje.
+  - _Requisitos: 4, 5_
+- [ ] 5. Retos
+  - [ ] 5.1 `Reto` con 3 decisiones, orden fijo mezclado, retroalimentación y resumen.
+  - [ ] 5.2 Siguiente reto no hecho de la familia dentro de cada cápsula; «Saltar el reto por ahora».
+  - [ ] 5.3 `MisRetos` con los 10 retos de la familia y su estado.
+  - _Requisitos: 6, 7_
+- [ ] 6. Mini evaluación
+  - [ ] 6.1 `Evaluacion` con comprobar, explicaciones, siguiente cápsula o repaso con Emi.
+  - _Requisitos: 8_
+- [ ] 7. Salud mental y textos
+  - [ ] 7.1 Revisar que ningún texto de TutorIA ofrezca acompañamiento en salud mental; cualquier mención remite a un profesional de la salud.
+  - _Requisitos: 9_
+- [ ] 8. Accesibilidad y rendimiento
+  - [ ] 8.1 Letra grande, teclado, foco visible, contraste AA, `aria-live` en la conversación.
+  - [ ] 8.2 Probar en un Android de gama baja con datos móviles y en Edge, Chrome y Safari.
+  - _Requisitos: 10_
+- [ ] 9. Audios de Azure
+  - [ ] 9.1 Recibir del desarrollador la carpeta `audio/` con `manifest.json` y copiarla a `public/tutoria/audio/`.
+  - [ ] 9.2 Escuchar una muestra por cápsula: texto igual al aprobado y voz según el género del Guardián.
+  - _Requisitos: 5_
+- [ ] 10. Publicación
+  - [ ] 10.1 Comparar pantalla por pantalla con `referencia/prototipo-v11/index.html`.
+  - [ ] 10.2 Pedir aprobación de Jeimy antes de publicar. Sin su aprobación no se publica.

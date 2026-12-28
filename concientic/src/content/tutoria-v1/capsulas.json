@@ -1,0 +1,1609 @@
+[
+ {
+  "id": "c1",
+  "eje": "E",
+  "titulo": "Qué es la IA y qué no es",
+  "minutos": 8,
+  "experto": "byte",
+  "curioso": "dq",
+  "fuentes": [
+   "oecd",
+   "goo"
+  ],
+  "escenas": [
+   {
+    "titulo": "La IA no piensa como una persona",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Byte, todo el mundo habla de la IA. Pero, en serio, ¿qué es?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Es un sistema hecho con máquinas que, con lo que recibe, deduce cómo producir un resultado: una predicción, un texto, una recomendación o una decisión."
+     },
+     {
+      "habla": "curioso",
+      "texto": "O sea, ¿no piensa como nosotros?"
+     },
+     {
+      "habla": "experto",
+      "texto": "No. Produce resultados, pero no tiene ideas propias ni intenciones."
+     }
+    ]
+   },
+   {
+    "titulo": "Aprende de ejemplos, no de reglas",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y cómo aprende a hacer eso? ¿Alguien le escribe todas las reglas?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Al contrario. Encuentra patrones en millones de ejemplos. Por eso acierta mucho."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y por eso también se equivoca?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Exacto. Y a veces se equivoca con total seguridad."
+     }
+    ]
+   },
+   {
+    "titulo": "Un chat de IA predice palabras",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Cuando le escribo a un chat de IA, ¿de dónde saca la respuesta?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Calcula qué pedazo de texto es más probable que siga, y lo repite hasta formar la respuesta. A esos pedazos se les llama tokens."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Entonces escribe muy bien, pero eso no garantiza que sea cierto."
+     },
+     {
+      "habla": "experto",
+      "texto": "Esa es la clave: fluidez no es lo mismo que verdad."
+     }
+    ]
+   },
+   {
+    "titulo": "Lo que no es",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Déjame anotar lo que no es."
+     },
+     {
+      "habla": "experto",
+      "texto": "No es una persona, no tiene intenciones y no sabe lo que pasó después de que aprendió, salvo que busque en internet."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y si me da una respuesta equivocada, quién responde?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Quien decide qué hacer con la respuesta eres tú. La IA es una herramienta."
+     }
+    ]
+   },
+   {
+    "titulo": "Y en lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y esto qué tiene que ver con quien trabaja en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "En una oficina, la IA ya redacta borradores de correos, resume actas y ordena datos de una hoja de cálculo.",
+   "co": "En el comercio, la IA sugiere qué pedir, escribe mensajes de promoción y responde preguntas frecuentes de clientes.",
+   "pr": "En contabilidad o derecho, la IA resume documentos largos y propone borradores; pero una cifra o una cita inventada puede costar caro.",
+   "cr": "En un emprendimiento creativo, la IA ayuda con descripciones, nombres e ideas de publicaciones; la voz y el estilo siguen siendo tuyos.",
+   "mo": "En los oficios, el campo o el cuidado, la IA ayuda a cotizar, planear compras o explicar una instrucción técnica en palabras sencillas.",
+   "ed": "En educación, la IA ayuda a preparar guías y ejemplos; el criterio pedagógico y el trato con cada estudiante siguen siendo humanos.",
+   "ot": "En la vida diaria, la IA ayuda a escribir un mensaje, entender un documento o preparar una hoja de vida. También se usa para estafas, así que conviene conocerla."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Qué hace un chat de IA cuando te responde?",
+    "opciones": [
+     "Busca la respuesta correcta en una base de verdades",
+     "Predice qué texto es más probable que siga",
+     "Piensa como una persona experta"
+    ],
+    "correcta": 1,
+    "explicacion": "Predice texto a partir de patrones. Por eso suena seguro aunque se equivoque."
+   },
+   {
+    "pregunta": "Si la IA te responde con mucha seguridad…",
+    "opciones": [
+     "Es seguro que es verdad",
+     "Puede estar equivocada y conviene comprobarlo",
+     "Significa que buscó en internet"
+    ],
+    "correcta": 1,
+    "explicacion": "La seguridad con la que escribe no dice nada sobre si el dato es correcto."
+   },
+   {
+    "pregunta": "¿Quién responde por lo que hagas con la respuesta de una IA?",
+    "opciones": [
+     "La empresa que creó la IA",
+     "Tú",
+     "Nadie"
+    ],
+    "correcta": 1,
+    "explicacion": "La IA es una herramienta: la decisión y la responsabilidad siguen siendo tuyas."
+   }
+  ]
+ },
+ {
+  "id": "c2",
+  "eje": "E",
+  "titulo": "Por qué se equivoca y cómo comprobarlo",
+  "minutos": 7,
+  "experto": "lex",
+  "curioso": "dq",
+  "fuentes": [
+   "oai",
+   "oecd"
+  ],
+  "escenas": [
+   {
+    "titulo": "Una respuesta segura no es una respuesta cierta",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Lex, la IA me respondió con mucha seguridad. ¿Puedo confiar?"
+     },
+     {
+      "habla": "experto",
+      "texto": "No por la seguridad. A veces da respuestas falsas con total confianza; a eso se le llama alucinación."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y por qué pasa?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Porque predice el texto más probable, no comprueba si es verdad."
+     }
+    ]
+   },
+   {
+    "titulo": "Lo que más inventa",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué es lo que más suele inventar?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Citas, cifras, fechas, nombres de leyes o sentencias, y fuentes que no existen."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y lo que pasó hace poco?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Si no busca en internet, no sabe lo que pasó después de la fecha en que aprendió."
+     }
+    ]
+   },
+   {
+    "titulo": "Tres preguntas antes de usarla",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cómo la compruebo sin ser experta?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Pregúntate: ¿de dónde sale este dato?, ¿puedo verlo en una fuente oficial?, ¿qué pasa si está mal?"
+     },
+     {
+      "habla": "curioso",
+      "texto": "Si el error sale caro, reviso dos veces."
+     },
+     {
+      "habla": "experto",
+      "texto": "Exacto: cuanto más importa, más se comprueba."
+     }
+    ]
+   },
+   {
+    "titulo": "La fuente también se revisa",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y si le pido la fuente?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Sirve, pero abre el enlace y lee la parte que respalda el dato. Una fuente que no abre, o que no dice eso, no cuenta."
+     },
+     {
+      "habla": "curioso",
+      "texto": "O sea, la fuente también se comprueba."
+     },
+     {
+      "habla": "experto",
+      "texto": "Así es."
+     }
+    ]
+   },
+   {
+    "titulo": "Y en lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y esto cómo se ve en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Un acta con un acuerdo que nadie tomó o una fecha cambiada puede enredar a todo el equipo. Revisa cada acuerdo con tus notas.",
+   "co": "Un precio o una promoción mal escritos llegan a todos tus clientes. Revisa cifras y fechas antes de publicar.",
+   "pr": "Una cita de una sentencia o un artículo que no existe puede costarte un caso o una sanción. Búscala siempre en la fuente oficial.",
+   "cr": "Una característica inventada en la descripción de tu producto genera reclamos. Compara siempre con el producto real.",
+   "mo": "Una medida o una cantidad errada en una cotización la pagas tú. Y la seguridad de un trabajo nunca la decide la IA.",
+   "ed": "Un dato erróneo en una guía se multiplica en todo tu grupo. Comprueba las respuestas antes de entregarla.",
+   "ot": "Un dato falso en tu hoja de vida o un enlace equivocado en un trámite te puede perjudicar. Verifica en las páginas oficiales."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Qué es una alucinación de la IA?",
+    "opciones": [
+     "Cuando la IA se niega a responder",
+     "Una respuesta falsa dada con total seguridad",
+     "Un error de la conexión a internet"
+    ],
+    "correcta": 1,
+    "explicacion": "La IA puede inventar con un tono muy convincente: el tono no prueba nada."
+   },
+   {
+    "pregunta": "¿Qué conviene comprobar con más cuidado?",
+    "opciones": [
+     "El tono del texto",
+     "Citas, cifras, fechas y fuentes",
+     "La ortografía"
+    ],
+    "correcta": 1,
+    "explicacion": "Es lo que la IA inventa con más frecuencia."
+   },
+   {
+    "pregunta": "La IA te dio una fuente con enlace. ¿Qué haces?",
+    "opciones": [
+     "La acepto porque tiene enlace",
+     "Abro el enlace y verifico que diga lo mismo",
+     "Le pido otra fuente sin abrir la primera"
+    ],
+    "correcta": 1,
+    "explicacion": "Una fuente solo cuenta si existe y respalda el dato."
+   }
+  ]
+ },
+ {
+  "id": "c3",
+  "eje": "E",
+  "titulo": "De Turing a los agentes: la IA en siete eras",
+  "minutos": 9,
+  "experto": "byte",
+  "curioso": "dq",
+  "fuentes": [
+   "dart",
+   "oecd"
+  ],
+  "escenas": [
+   {
+    "titulo": "Raíces, 1943–1955",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Byte, ¿la IA es un invento de hace poco?"
+     },
+     {
+      "habla": "experto",
+      "texto": "No. Sus raíces van de 1943 a 1955, con las primeras ideas de neuronas artificiales. En 1950, Alan Turing preguntó si las máquinas pueden pensar."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¡Eso fue hace más de setenta años!"
+     },
+     {
+      "habla": "experto",
+      "texto": "Y la pregunta sigue viva."
+     }
+    ]
+   },
+   {
+    "titulo": "Nacimiento, 1956–1973",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cuándo nace oficialmente?"
+     },
+     {
+      "habla": "experto",
+      "texto": "En el verano de 1956, en Dartmouth College, un grupo de científicos dio nacimiento a la IA como campo de investigación."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y les fue bien?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Hubo mucho entusiasmo, y promesas que tardaron décadas en cumplirse."
+     }
+    ]
+   },
+   {
+    "titulo": "Inviernos y sistemas expertos, 1974–1993",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Por qué se habla de inviernos de la IA?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Porque los resultados no llegaron tan rápido, se recortó la financiación y el interés cayó. En medio, los sistemas expertos funcionaron con reglas escritas a mano."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Reglas escritas a mano… eso no alcanza para todo."
+     },
+     {
+      "habla": "experto",
+      "texto": "Por eso llegó otro enfoque."
+     }
+    ]
+   },
+   {
+    "titulo": "Aprendizaje, 1993–2016",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cuál enfoque?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Que las máquinas aprendan de los datos. Con más datos y computadores más potentes, el aprendizaje profundo dio saltos en reconocer imágenes y voz."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Ahí aparece la IA del celular?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Sí: traductores, recomendaciones y asistentes de voz."
+     }
+    ]
+   },
+   {
+    "titulo": "Generativa y agéntica, de 2017 a hoy",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y ChatGPT?"
+     },
+     {
+      "habla": "experto",
+      "texto": "En 2017 llegó la arquitectura Transformer, la base de los modelos de lenguaje. En 2022, ChatGPT llevó la IA generativa a millones de personas, y desde 2025 los agentes hacen tareas por su cuenta."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y cuál es la séptima era?"
+     },
+     {
+      "habla": "experto",
+      "texto": "La del criterio: aprender a usarla bien. Esa la construyes tú."
+     }
+    ]
+   },
+   {
+    "titulo": "Y en lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué significa esta historia para quien trabaja en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Cada era cambió el trabajo de oficina: de la máquina de escribir a las hojas de cálculo, y ahora a asistentes que redactan y resumen.",
+   "co": "El comercio pasó de la caja registradora a los pagos digitales y las recomendaciones; ahora la IA ayuda a vender y a atender.",
+   "pr": "De los sistemas expertos con reglas a modelos que leen documentos en segundos: el criterio profesional sigue siendo el centro.",
+   "cr": "La IA generativa puso herramientas de texto e imagen al alcance de cualquiera; lo que distingue tu trabajo es tu voz.",
+   "mo": "Muchas eras pasaron sin tocar los oficios; la generativa llega por el papeleo: cotizar, agendar y responder.",
+   "ed": "Cada era cambió la forma de aprender; hoy la pregunta es cómo enseñar con criterio en tiempos de IA.",
+   "ot": "Esta historia muestra que la IA no es magia ni una moda: es una herramienta que lleva décadas mejorando."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Dónde nació la IA como campo de investigación?",
+    "opciones": [
+     "En Silicon Valley, en 2022",
+     "En Dartmouth College, en 1956",
+     "En Ginebra, en 1990"
+    ],
+    "correcta": 1,
+    "explicacion": "En el verano de 1956, en Dartmouth College."
+   },
+   {
+    "pregunta": "¿Por qué se habla de inviernos de la IA?",
+    "opciones": [
+     "Porque solo funcionaba con frío",
+     "Porque los resultados tardaron y cayeron el interés y la financiación",
+     "Porque la IA fue prohibida"
+    ],
+    "correcta": 1,
+    "explicacion": "Las promesas fueron más rápido que los resultados."
+   },
+   {
+    "pregunta": "¿Qué hace un agente de IA?",
+    "opciones": [
+     "Solo responde preguntas",
+     "Hace tareas por su cuenta usando herramientas",
+     "Reemplaza al computador"
+    ],
+    "correcta": 1,
+    "explicacion": "Un agente arma pasos y usa herramientas, pero alguien debe supervisarlo."
+   }
+  ]
+ },
+ {
+  "id": "c4",
+  "eje": "I",
+  "titulo": "Cargos que disminuyen y cargos que crecen",
+  "minutos": 9,
+  "experto": "nexo",
+  "curioso": "dq",
+  "fuentes": [
+   "w1",
+   "w2",
+   "bid"
+  ],
+  "escenas": [
+   {
+    "titulo": "Se crean más empleos de los que se pierden",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Nexo, la pregunta que todos se hacen: ¿la IA nos va a quitar el trabajo?"
+     },
+     {
+      "habla": "experto",
+      "texto": "El Foro Económico Mundial espera 89 millones de empleos netos nuevos en el mundo hacia 2032. Se crean más de los que se pierden."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Suena bien… ¿pero hay letra pequeña?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Sí: no son los mismos empleos ni están en los mismos lugares."
+     }
+    ]
+   },
+   {
+    "titulo": "Lo que más disminuye",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cuáles son los que más disminuyen?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Cajeros, con 11 millones menos; asistentes administrativos, con 5 millones menos; también digitadores y servicio al cliente."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Qué tienen en común?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Muchas tareas repetitivas, que la IA y la automatización hacen rápido."
+     }
+    ]
+   },
+   {
+    "titulo": "Lo que más crece",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y los que crecen?"
+     },
+     {
+      "habla": "experto",
+      "texto": "El trabajo agrícola, con 12 millones más; los oficios de la construcción, con 10 millones más, y la enfermería, con 8 millones más."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Ninguno de tecnología?"
+     },
+     {
+      "habla": "experto",
+      "texto": "En porcentaje crecen más rápido los especialistas en IA, automatización y seguridad. Pero en número ganan los trabajos con las manos y el cuidado."
+     }
+    ]
+   },
+   {
+    "titulo": "Disminuir no es desaparecer",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Si mi cargo está entre los que bajan, ¿desaparece?"
+     },
+     {
+      "habla": "experto",
+      "texto": "No necesariamente. Lo primero que cambia son las tareas, no siempre el cargo."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y qué hace entonces la persona?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Muchas pasan de hacer la tarea a revisar lo que hace la IA y decidir."
+     }
+    ]
+   },
+   {
+    "titulo": "Una advertencia honesta",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Una duda de detective: ¿estas cifras aplican a Colombia?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Con cuidado. Son expectativas de grandes empleadores de 55 economías, no pronósticos, y el informe no trae cifras de América Latina."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Entonces qué sabemos de la región?"
+     },
+     {
+      "habla": "experto",
+      "texto": "El BID muestra que en América Latina la IA todavía se usa poco, y que hacen falta habilidades, datos e infraestructura para aprovecharla."
+     }
+    ]
+   },
+   {
+    "titulo": "¿Qué significa para ti?",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y para alguien que trabaja en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Tu área está entre las que más cambian. La oportunidad: pasar de digitar y transcribir a revisar, organizar y decidir.",
+   "co": "La caja y la venta en tienda están entre lo que más cae. Lo que suma valor: conocer a tus clientes y comunicarte mejor con ellos, con la IA como apoyo.",
+   "pr": "Contadores y auditores están entre los roles que más cambian. El trabajo operativo se automatiza; el análisis y el criterio profesional valen más.",
+   "cr": "El diseño gráfico está entre los roles que más cambian, pero la creatividad es una de las habilidades que más sube. Tu sello propio es la ventaja.",
+   "mo": "El campo, la construcción y el cuidado están entre lo que más crece. La IA no reemplaza tus manos: te ayuda a cotizar, planear y verte profesional.",
+   "ed": "La docencia de primaria e inicial crece (2 millones más). La IA puede ahorrarte tiempo de preparación para dedicarlo a tus estudiantes.",
+   "ot": "Si buscas empleo, esta lista muestra hacia dónde se mueve la demanda. Si estás en casa o pensionado, te ayuda a entender lo que viven tus hijos, nietos o vecinos."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "Según el Foro Económico Mundial, hacia 2032 en el mundo…",
+    "opciones": [
+     "Se pierden más empleos de los que se crean",
+     "Se crean más empleos de los que se pierden",
+     "El empleo se queda igual"
+    ],
+    "correcta": 1,
+    "explicacion": "Espera 89 millones de empleos netos nuevos, aunque distintos a los que se pierden."
+   },
+   {
+    "pregunta": "¿Cuál de estos grupos está entre los que más crecen?",
+    "opciones": [
+     "Cajeros",
+     "Digitadores",
+     "Trabajadores agrícolas"
+    ],
+    "correcta": 2,
+    "explicacion": "El trabajo agrícola es el que más empleos suma: 12 millones más."
+   },
+   {
+    "pregunta": "¿Qué cambia primero con la IA?",
+    "opciones": [
+     "Las tareas dentro del trabajo",
+     "El nombre de todos los cargos",
+     "Nada, solo las herramientas"
+    ],
+    "correcta": 0,
+    "explicacion": "Muchas personas siguen en su cargo, pero hacen tareas distintas: revisan, deciden y supervisan."
+   }
+  ]
+ },
+ {
+  "id": "c5",
+  "eje": "I",
+  "titulo": "América Latina: la promesa y la brecha",
+  "minutos": 8,
+  "experto": "nexo",
+  "curioso": "dq",
+  "fuentes": [
+   "bid",
+   "w1"
+  ],
+  "escenas": [
+   {
+    "titulo": "Las cifras globales tienen límite",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Nexo, lo que vimos de empleos, ¿aplica igual a Colombia?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Con cuidado. El Future of Jobs encuesta a grandes empleadores de 55 economías y no publica cifras para América Latina."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Entonces necesitamos otra fuente."
+     },
+     {
+      "habla": "experto",
+      "texto": "Por eso traemos al BID, que estudia la región."
+     }
+    ]
+   },
+   {
+    "titulo": "La promesa",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué dice el BID?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Que hay nuevas pruebas de que las tecnologías digitales, y la IA en especial, pueden mejorar la productividad y los servicios públicos."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y la región ya la está aprovechando?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Todavía poco: la adopción sigue siendo limitada."
+     }
+    ]
+   },
+   {
+    "titulo": "La brecha",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué hace falta?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Según el BID: instituciones más sólidas, mejores habilidades, datos digitales, infraestructura adecuada y resolver fallas de mercado y de coordinación."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Habilidades… ahí entramos nosotros."
+     },
+     {
+      "habla": "experto",
+      "texto": "Exacto: cada persona que aprende ayuda a cerrar la brecha."
+     }
+    ]
+   },
+   {
+    "titulo": "El trabajo por cuenta propia",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "En Colombia mucha gente trabaja por su cuenta. ¿Eso aparece en las encuestas globales?"
+     },
+     {
+      "habla": "experto",
+      "texto": "No bien. Las encuestas a grandes empleadores no representan el trabajo informal ni a los independientes. Para el país, las cifras de empleo están en el DANE."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Anotado: para Colombia, el DANE."
+     },
+     {
+      "habla": "experto",
+      "texto": "Y para la región, el BID."
+     }
+    ]
+   },
+   {
+    "titulo": "Y en lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué significa esto para quien trabaja en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Muchas oficinas apenas empiezan a usar IA. Quien aprende hoy a usarla con criterio llega primero.",
+   "co": "Frente a las cadenas grandes, un pequeño comercio que usa la IA para vender y organizarse gana tiempo y clientes.",
+   "pr": "Muchas pequeñas empresas necesitan apoyo para digitalizarse; contadores y abogados que entienden la IA pueden acompañarlas.",
+   "cr": "Emprender con IA es posible con herramientas gratuitas; la brecha está en saber usarlas bien.",
+   "mo": "En los oficios, aprender a cotizar o responder con IA te pone adelante sin cambiar tu trabajo.",
+   "ed": "La brecha de habilidades se cierra en las aulas: enseñar con criterio sobre IA es parte de la solución.",
+   "ot": "Cerrar la brecha empieza por cada persona: aprender lo básico de IA ya es avanzar."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Por qué no se usan tal cual las cifras globales del WEF para Colombia?",
+    "opciones": [
+     "Porque son secretas",
+     "Porque el informe no publica cifras de América Latina",
+     "Porque están en inglés"
+    ],
+    "correcta": 1,
+    "explicacion": "Son de grandes empleadores de 55 economías, sin datos de la región."
+   },
+   {
+    "pregunta": "Según el BID, ¿cómo va la adopción de IA en la región?",
+    "opciones": [
+     "Es la más alta del mundo",
+     "Todavía es limitada",
+     "Está prohibida"
+    ],
+    "correcta": 1,
+    "explicacion": "La promesa existe, pero aún se usa poco."
+   },
+   {
+    "pregunta": "¿Dónde están las cifras de empleo de Colombia?",
+    "opciones": [
+     "En el DANE",
+     "En redes sociales",
+     "En el informe del WEF"
+    ],
+    "correcta": 0,
+    "explicacion": "El DANE publica las cifras oficiales de empleo del país."
+   }
+  ]
+ },
+ {
+  "id": "c6",
+  "eje": "I",
+  "titulo": "De hacer la tarea a supervisar a la IA",
+  "minutos": 8,
+  "experto": "nova",
+  "curioso": "dq",
+  "fuentes": [
+   "ibm",
+   "ws"
+  ],
+  "escenas": [
+   {
+    "titulo": "Qué es un agente",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Nova, ¿qué es un agente de IA?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Un sistema que no solo responde: hace tareas por su cuenta, arma los pasos y usa herramientas como un buscador o un calendario."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Como un asistente que trabaja solo?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Sí, pero alguien tiene que decirle qué hacer y revisar lo que hizo."
+     }
+    ]
+   },
+   {
+    "titulo": "Tu nuevo papel",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y qué hace entonces la persona?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Pasa de hacer cada paso a definir la tarea, supervisar el resultado y decidir."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Como quien dirige un equipo."
+     },
+     {
+      "habla": "experto",
+      "texto": "Algo así: tú diriges y la IA ejecuta."
+     }
+    ]
+   },
+   {
+    "titulo": "Los puestos de entrada",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y quien está empezando su vida laboral?"
+     },
+     {
+      "habla": "experto",
+      "texto": "El Foro Económico Mundial advierte que la IA está reduciendo los puestos de entrada donde se aprendía trabajando."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Entonces cómo gano experiencia?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Practicando con casos reales, como los retos de TutorIA, y mostrando lo que sabes hacer."
+     }
+    ]
+   },
+   {
+    "titulo": "Lo que no se delega",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Hay algo que nunca le dejo a un agente?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Las decisiones que afectan a personas, el dinero, la seguridad y todo lo que no puedes revisar."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Si no lo puedo revisar, no lo delego."
+     },
+     {
+      "habla": "experto",
+      "texto": "Esa es la regla."
+     }
+    ]
+   },
+   {
+    "titulo": "Y en lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cómo se ve esto en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Un agente puede ordenar correos y preparar el resumen de pendientes; tú decides las prioridades y lo que se envía.",
+   "co": "Un agente puede responder preguntas frecuentes y avisar cuando algo se agota; tú decides precios y promociones.",
+   "pr": "Un agente puede revisar documentos y señalar cláusulas; la conclusión y la firma son tuyas.",
+   "cr": "Un agente puede programar publicaciones y responder mensajes simples; tu marca y tu voz las cuidas tú.",
+   "mo": "Un agente puede agendar visitas y enviar recordatorios; la seguridad y la calidad del trabajo son tuyas.",
+   "ed": "Un agente puede organizar materiales y recordatorios para las familias; la evaluación y el trato con cada estudiante son tuyos.",
+   "ot": "Un agente puede ayudarte a buscar ofertas y ordenar tus postulaciones; tú decides a cuáles aplicar y verificas que sean reales."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Qué diferencia a un agente de un chat de IA?",
+    "opciones": [
+     "El agente hace tareas por su cuenta usando herramientas",
+     "El agente solo responde más rápido",
+     "No hay ninguna diferencia"
+    ],
+    "correcta": 0,
+    "explicacion": "El agente actúa, no solo responde."
+   },
+   {
+    "pregunta": "Con agentes, ¿cuál es el papel de la persona?",
+    "opciones": [
+     "Desaparece",
+     "Define la tarea, supervisa y decide",
+     "Solo paga la herramienta"
+    ],
+    "correcta": 1,
+    "explicacion": "La persona dirige y responde por el resultado."
+   },
+   {
+    "pregunta": "¿Qué no conviene delegar a un agente?",
+    "opciones": [
+     "Ordenar archivos",
+     "Decisiones sobre dinero o seguridad sin revisión",
+     "Hacer una lista"
+    ],
+    "correcta": 1,
+    "explicacion": "Si no lo puedes revisar, no lo delegues."
+   }
+  ]
+ },
+ {
+  "id": "c7",
+  "eje": "H",
+  "titulo": "La habilidad número uno: alfabetización en IA",
+  "minutos": 8,
+  "experto": "lex",
+  "curioso": "dq",
+  "fuentes": [
+   "w0",
+   "ant",
+   "ws"
+  ],
+  "escenas": [
+   {
+    "titulo": "La habilidad que más piden",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Lex, si tuviera que aprender una sola habilidad para el trabajo que viene, ¿cuál sería?"
+     },
+     {
+      "habla": "experto",
+      "texto": "La alfabetización en IA. Encabeza la lista de habilidades clave del Future of Jobs 2027."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Eso es aprender a programar?"
+     },
+     {
+      "habla": "experto",
+      "texto": "No. Es saber usar la IA, entender sus límites y comprobar lo que entrega."
+     }
+    ]
+   },
+   {
+    "titulo": "Adquirir: pedir bien",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Por dónde empiezo?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Por pedir bien. Una buena petición dice qué necesitas, para qué es y cómo quieres la respuesta."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Como cuando le explico una tarea a alguien nuevo en el equipo."
+     },
+     {
+      "habla": "experto",
+      "texto": "Exactamente así."
+     }
+    ]
+   },
+   {
+    "titulo": "Cambiar: no copiar sin revisar",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y qué hábito tengo que cambiar?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Confiar en la primera respuesta. La IA puede inventar datos o citas."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Entonces el hábito nuevo es comprobar."
+     },
+     {
+      "habla": "experto",
+      "texto": "Sí, en una fuente oficial, antes de usar el resultado."
+     }
+    ]
+   },
+   {
+    "titulo": "Potenciar: lo humano",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y lo que ya sé hacer, sirve?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Muchísimo. Siete de las diez habilidades clave no son técnicas. Entre ellas: resiliencia, pensamiento analítico, creatividad, liderazgo, curiosidad y colaboración."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¡La curiosidad está en la lista!"
+     },
+     {
+      "habla": "experto",
+      "texto": "Por eso estás aquí. La IA rinde más en manos de quien tiene esas habilidades."
+     }
+    ]
+   },
+   {
+    "titulo": "Tu experiencia cuenta",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y los títulos, ya no importan?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Importan, pero 64 de cada 100 empleadores esperan evaluar a los candidatos sobre todo por su experiencia práctica."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Entonces practicar con la IA en tareas reales también cuenta como experiencia."
+     },
+     {
+      "habla": "experto",
+      "texto": "Así es."
+     }
+    ]
+   },
+   {
+    "titulo": "En lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cómo se ve esto en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Adquirir: pedirle el acta de una reunión con decisiones, responsables y fechas. Cambiar: revisar cada acuerdo antes de enviarla. Potenciar: tu capacidad de organizar.",
+   "co": "Adquirir: pedirle un mensaje de promoción de 30 palabras. Cambiar: no publicar precios sin revisarlos. Potenciar: el trato con tus clientes.",
+   "pr": "Adquirir: pedirle el resumen de una norma con un caso ficticio. Cambiar: nunca usar una cita sin buscarla en la fuente. Potenciar: tu criterio profesional.",
+   "cr": "Adquirir: pedirle tres ideas de publicación. Cambiar: no copiar su estilo tal cual. Potenciar: tu voz propia.",
+   "mo": "Adquirir: pedirle una cotización ordenada con tus precios. Cambiar: revisar medidas y cantidades. Potenciar: tu oficio y tu palabra con el cliente.",
+   "ed": "Adquirir: pedirle una guía con ejemplos para tu grupo. Cambiar: revisar que los datos sean correctos. Potenciar: tu cercanía con los estudiantes.",
+   "ot": "Adquirir: pedirle ayuda con tu hoja de vida. Cambiar: no inventar experiencia que no tienes. Potenciar: contar con tus palabras lo que sabes hacer."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Qué es la alfabetización en IA?",
+    "opciones": [
+     "Saber programar modelos de IA",
+     "Saber usar la IA, entender sus límites y comprobar lo que entrega",
+     "Tener la aplicación de IA más nueva"
+    ],
+    "correcta": 1,
+    "explicacion": "Es una habilidad de uso y criterio, no de programación."
+   },
+   {
+    "pregunta": "Una buena petición a la IA incluye…",
+    "opciones": [
+     "Solo una palabra clave",
+     "Qué necesitas, para qué es y cómo quieres la respuesta",
+     "Tus datos personales para que te conozca"
+    ],
+    "correcta": 1,
+    "explicacion": "Contexto, propósito y formato. Y nunca datos personales."
+   },
+   {
+    "pregunta": "¿Qué hábito conviene cambiar?",
+    "opciones": [
+     "Revisar lo que entrega la IA",
+     "Confiar en la primera respuesta sin comprobarla",
+     "Pedir con contexto"
+    ],
+    "correcta": 1,
+    "explicacion": "La primera respuesta es un borrador: compruébala antes de usarla."
+   }
+  ]
+ },
+ {
+  "id": "c8",
+  "eje": "H",
+  "titulo": "Habilidades humanas que la IA potencia",
+  "minutos": 8,
+  "experto": "emi",
+  "curioso": "dq",
+  "fuentes": [
+   "w0",
+   "ws"
+  ],
+  "escenas": [
+   {
+    "titulo": "Siete de diez",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Emi, con tanta IA, ¿todavía importan las habilidades humanas?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Más que nunca. En el Future of Jobs 2027, siete de las diez habilidades clave no son técnicas."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Cuáles son?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Entre ellas: resiliencia, pensamiento analítico, creatividad, liderazgo, curiosidad y colaboración."
+     }
+    ]
+   },
+   {
+    "titulo": "Las que ayudan a cambiar de rol",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Alguna sirve más para cambiar de trabajo?"
+     },
+     {
+      "habla": "experto",
+      "texto": "La curiosidad, la creatividad y el pensamiento analítico son las que más ayudan a pasar de un rol que disminuye a uno que crece."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¡La curiosidad otra vez!"
+     },
+     {
+      "habla": "experto",
+      "texto": "Es tu superpoder, detective."
+     }
+    ]
+   },
+   {
+    "titulo": "La IA no siente por ti",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y la empatía?"
+     },
+     {
+      "habla": "experto",
+      "texto": "La IA puede escribir un mensaje amable, pero escuchar, consolar o negociar con alguien sigue siendo humano."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Entonces la IA ayuda con el texto y yo pongo el trato."
+     },
+     {
+      "habla": "experto",
+      "texto": "Exacto."
+     }
+    ]
+   },
+   {
+    "titulo": "Resiliencia: aprender sin agotarte",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Por qué está la resiliencia en la lista?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Porque las herramientas cambian cada pocos meses. Quien se adapta sin agotarse aprende más. Ir a tu ritmo también cuenta."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Diez minutos a la vez."
+     },
+     {
+      "habla": "experto",
+      "texto": "Así es, y con pausas."
+     }
+    ]
+   },
+   {
+    "titulo": "Y en lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué habilidad humana conviene potenciar en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Tu capacidad de organizar y de anticipar lo que necesita el equipo. La IA redacta; tú coordinas.",
+   "co": "El trato con tus clientes: saber qué necesitan y lograr que vuelvan.",
+   "pr": "Tu pensamiento analítico y tu ética: la IA propone, tú respondes por el criterio.",
+   "cr": "Tu creatividad y tu voz propia: es lo que nadie puede copiar.",
+   "mo": "Tu oficio y tu palabra: cumplir, explicar con claridad y generar confianza.",
+   "ed": "La empatía con cada estudiante y la capacidad de motivar.",
+   "ot": "Tu experiencia de vida: escuchar, resolver problemas y adaptarte. Son habilidades que puedes contar en una hoja de vida."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "Según el WEF, ¿cuántas de las diez habilidades clave no son técnicas?",
+    "opciones": [
+     "Siete",
+     "Una",
+     "Ninguna"
+    ],
+    "correcta": 0,
+    "explicacion": "La mayoría de las habilidades clave son humanas."
+   },
+   {
+    "pregunta": "¿Qué habilidades ayudan más a pasar de un rol que disminuye a uno que crece?",
+    "opciones": [
+     "Curiosidad, creatividad y pensamiento analítico",
+     "Escribir más rápido",
+     "Memorizar datos"
+    ],
+    "correcta": 0,
+    "explicacion": "Son las que el informe destaca para cambiar de rol."
+   },
+   {
+    "pregunta": "Aunque la IA escriba el mensaje, ¿qué sigue siendo humano?",
+    "opciones": [
+     "La ortografía",
+     "Escuchar, consolar y negociar con la persona",
+     "El formato del mensaje"
+    ],
+    "correcta": 1,
+    "explicacion": "El trato con las personas no se delega."
+   }
+  ]
+ },
+ {
+  "id": "c9",
+  "eje": "H",
+  "titulo": "Cuida tus datos y los de tu trabajo",
+  "minutos": 7,
+  "experto": "locky",
+  "curioso": "dq",
+  "fuentes": [
+   "l1581",
+   "gpriv"
+  ],
+  "escenas": [
+   {
+    "titulo": "Lo que nunca se comparte",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Locky, ¿qué no le debo escribir nunca a una IA?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Contraseñas, códigos que te llegan al celular, números de tarjetas o cuentas, y datos de otras personas sin su permiso."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Ni siquiera para que me ayude?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Ni siquiera. Para casi todo basta con un ejemplo sin datos reales."
+     }
+    ]
+   },
+   {
+    "titulo": "Tus chats, ¿a dónde van?",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué pasa con lo que escribo en un chat de IA?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Depende de la empresa y de tus ajustes. Busca tres cosas: si tus chats se usan para entrenar, cuánto tiempo se guardan y si los puede leer una persona."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Eso lo reviso en la configuración de privacidad."
+     },
+     {
+      "habla": "experto",
+      "texto": "Exacto, en cada herramienta que uses."
+     }
+    ]
+   },
+   {
+    "titulo": "En el trabajo manda la ley",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y los datos de clientes o compañeros?"
+     },
+     {
+      "habla": "experto",
+      "texto": "En Colombia, la Ley 1581 de 2012 protege los datos personales. Nombres, cédulas, teléfonos y correos no se pegan en una IA sin autorización."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Y si mi empresa tiene una IA aprobada?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Usa la que tu empresa permita y sigue sus reglas."
+     }
+    ]
+   },
+   {
+    "titulo": "Las estafas con IA",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿La IA también se usa para estafar?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Sí: hace mensajes y ofertas cada vez más creíbles. Si te piden pagar o dar un código, detente y verifica por el canal oficial."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Mensaje urgente con enlace: sospecho."
+     },
+     {
+      "habla": "experto",
+      "texto": "Esa es la actitud."
+     }
+    ]
+   },
+   {
+    "titulo": "Y en lo tuyo…",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Qué datos debo cuidar en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Datos de compañeros, clientes y proveedores: nombres, cédulas, salarios y cuentas. Usa cargos y ejemplos.",
+   "co": "Teléfonos y deudas de tus clientes, y las claves del banco o del datáfono.",
+   "pr": "Todo lo del cliente: identificación, cifras y expedientes. El secreto profesional también aplica con la IA.",
+   "cr": "Las direcciones y chats de tus compradores, y las claves de tus redes y de tu tienda en línea.",
+   "mo": "Direcciones, fotos de casas y datos de tus clientes; y si cuidas a alguien, su información de salud.",
+   "ed": "Los datos de tus estudiantes, sobre todo si son menores de edad: nombres, notas y situaciones familiares.",
+   "ot": "Tu cédula, tus claves del banco y los códigos que te llegan al celular. Nadie legítimo te los pide por chat."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Qué nunca le escribes a una IA?",
+    "opciones": [
+     "Una pregunta general",
+     "Una contraseña o un código del banco",
+     "Un ejemplo inventado"
+    ],
+    "correcta": 1,
+    "explicacion": "Claves y códigos no se comparten con nadie."
+   },
+   {
+    "pregunta": "En Colombia, ¿qué ley protege los datos personales?",
+    "opciones": [
+     "La Ley 1581 de 2012",
+     "La Ley 100 de 1993",
+     "Ninguna ley"
+    ],
+    "correcta": 0,
+    "explicacion": "La Ley 1581 de 2012 es la ley de protección de datos personales."
+   },
+   {
+    "pregunta": "Te llega un mensaje urgente que pide un código. ¿Qué haces?",
+    "opciones": [
+     "Lo envío rápido",
+     "Me detengo y verifico por el canal oficial",
+     "Le pido a la IA que lo responda"
+    ],
+    "correcta": 1,
+    "explicacion": "La urgencia es una señal típica de estafa."
+   }
+  ]
+ },
+ {
+  "id": "c10",
+  "eje": "H",
+  "titulo": "Tu plan de habilidades",
+  "minutos": 10,
+  "experto": "byte",
+  "curioso": "dq",
+  "fuentes": [
+   "w0",
+   "bid",
+   "aa"
+  ],
+  "escenas": [
+   {
+    "titulo": "Mira lo que recorriste",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "Byte, llegamos al final de la ruta. ¿Y ahora qué?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Ahora armas tu plan. Ya sabes qué es la IA, cómo cambia el trabajo y qué habilidades importan."
+     },
+     {
+      "habla": "curioso",
+      "texto": "¿Qué tipo de plan?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Uno sencillo, con tres listas."
+     }
+    ]
+   },
+   {
+    "titulo": "Adquirir",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cuál es la primera lista?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Una habilidad nueva. Para casi todos es la alfabetización en IA: pedir bien, entender sus límites y comprobar lo que entrega."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Y practicarla en una tarea real cada semana."
+     },
+     {
+      "habla": "experto",
+      "texto": "Exacto."
+     }
+    ]
+   },
+   {
+    "titulo": "Cambiar",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y la segunda?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Un hábito que vas a cambiar. Por ejemplo, dejar de copiar y pegar sin revisar, o dejar de pegar datos de otras personas."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Uno solo, para que se cumpla."
+     },
+     {
+      "habla": "experto",
+      "texto": "Uno solo, y concreto."
+     }
+    ]
+   },
+   {
+    "titulo": "Potenciar",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y la tercera?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Una habilidad humana que ya tienes y quieres hacer crecer, como la creatividad, la curiosidad o el trato con las personas."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Porque la IA rinde más en manos de quien la tiene."
+     },
+     {
+      "habla": "experto",
+      "texto": "Eso aprendimos."
+     }
+    ]
+   },
+   {
+    "titulo": "Seguir aprendiendo",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Y después de TutorIA?"
+     },
+     {
+      "habla": "experto",
+      "texto": "Repite los retos de tu oficio con casos reales y, si quieres ir más lejos, usa las academias gratuitas de los proveedores de IA. Y date pausas: aprender a tu ritmo también es una habilidad."
+     },
+     {
+      "habla": "curioso",
+      "texto": "Caso cerrado… por ahora."
+     },
+     {
+      "habla": "experto",
+      "texto": "Por ahora."
+     }
+    ]
+   },
+   {
+    "titulo": "Tu plan en lo tuyo",
+    "lineas": [
+     {
+      "habla": "curioso",
+      "texto": "¿Cómo quedaría un plan para quien trabaja en {fam}?"
+     },
+     {
+      "habla": "experto",
+      "texto": "@"
+     }
+    ]
+   }
+  ],
+  "ejemplos_por_familia": {
+   "of": "Adquirir: actas y resúmenes con IA. Cambiar: revisar cada acuerdo antes de enviar. Potenciar: tu capacidad de organizar al equipo.",
+   "co": "Adquirir: mensajes y listas de precios con IA. Cambiar: no publicar sin revisar los precios. Potenciar: el trato con tus clientes.",
+   "pr": "Adquirir: revisión de documentos con IA. Cambiar: nunca usar una cita sin verificarla. Potenciar: tu criterio profesional.",
+   "cr": "Adquirir: planear contenido con IA. Cambiar: no copiar estilos ajenos. Potenciar: tu voz propia.",
+   "mo": "Adquirir: cotizaciones con IA. Cambiar: revisar medidas y cantidades. Potenciar: tu palabra con el cliente.",
+   "ed": "Adquirir: planear clases y quices con IA. Cambiar: resolver cada quiz antes de aplicarlo. Potenciar: tu cercanía con los estudiantes.",
+   "ot": "Adquirir: hoja de vida y entrevistas con IA. Cambiar: verificar toda oferta antes de dar datos. Potenciar: contar tu experiencia con tus palabras."
+  },
+  "evaluacion": [
+   {
+    "pregunta": "¿Cuáles son las tres listas de tu plan?",
+    "opciones": [
+     "Adquirir, cambiar y potenciar",
+     "Comprar, vender y ahorrar",
+     "Leer, copiar y pegar"
+    ],
+    "correcta": 0,
+    "explicacion": "Una habilidad nueva, un hábito por cambiar y una fortaleza por potenciar."
+   },
+   {
+    "pregunta": "¿Cuántos hábitos conviene cambiar a la vez?",
+    "opciones": [
+     "Todos",
+     "Uno concreto",
+     "Ninguno"
+    ],
+    "correcta": 1,
+    "explicacion": "Un cambio concreto se cumple; diez a la vez, no."
+   },
+   {
+    "pregunta": "¿Cómo sigues aprendiendo después de TutorIA?",
+    "opciones": [
+     "Ya no hace falta",
+     "Practicando con casos reales y con academias gratuitas",
+     "Solo leyendo noticias"
+    ],
+    "correcta": 1,
+    "explicacion": "La práctica con casos reales es la que más conecta la IA con tu oficio."
+   }
+  ]
+ }
+]

@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
+    "test:tutoria": "node --test \"src/lib/tutoria/*.test.ts\"",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
