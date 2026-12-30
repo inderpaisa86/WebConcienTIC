@@ -29,3 +29,7 @@ Correcciones aprobadas por Jeimy para ejecución directa con Kiro. Aplican en to
 
 ## Requisito 4. Coherencia de marca
 1. Los Guardianes DEBEN conservar nombre, color y competencia del manual de marca v2.0 (tabla en `.kiro/steering/product.md`).
+
+
+## Requisito mobile first
+1. CUANDO el ancho sea menor a 760 px, EL SISTEMA DEBERÁ cumplir en cada página corregida las reglas de `.kiro/steering/mobile-first.md` y los criterios de `tools/auditoria-mobile.js`.

@@ -10,6 +10,8 @@ Kiro debe enviar estas solicitudes al desarrollador que administra la licencia d
 | 4 | Confirmar la ubicación de TutorIA en concientic.com/laboratorios/tutoria y el hosting | Ruta y entorno de publicación | Tarea 1 |
 | 5 | Configurar alertas de gasto en Azure y en el hosting | Alertas activas; tope de 100 USD al mes | Publicación |
 | 6 | Nombrar una persona de respaldo para publicar | Nombre y accesos documentados | Publicación |
+| 8 | Dar acceso a un Android de gama baja real (o a un servicio de pruebas en dispositivos ya incluido en las licencias actuales, sin costo nuevo) y a un iPhone con Safari | Capturas del flujo de TutorIA y de cada página en ambos equipos | Publicación de mobile first |
+| 9 | Confirmar dónde se definen el encabezado, la barra de laboratorio y el banner de cookies (componentes compartidos) | Rutas de archivo para la tarea 3 de `mobile-first-concientic` | Tarea 3 |
 | 7 | (Opcional) Si se usan métricas anónimas del piloto, proponer el servicio | Propuesta para autorización de Jeimy | Ninguna |
 
 **Nota:** si el contenido de una cápsula cambia, se regenera solo el audio de esa intervención: el programa omite los archivos que ya existen, así que basta borrar los afectados y volver a ejecutarlo.

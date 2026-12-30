@@ -119,7 +119,7 @@ export function Reto({ familia, indice, guardian, alCompletar, acciones }: Props
         </div>
       ) : null}
 
-      <div className="tv1-acciones">
+      <div className="tv1-acciones tv1-acciones--barra">
         {respondida && !completo ? (
           <button type="button" className="tv1-btn" onClick={() => setDecisionActual((d) => d + 1)}>
             Siguiente decisión

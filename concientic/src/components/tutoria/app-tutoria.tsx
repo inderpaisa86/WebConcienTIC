@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { capsulas, esFamilia } from "@/lib/tutoria/datos";
 import { actualizarEstado } from "@/lib/tutoria/estado";
 import { rutaDesdeRespuestas, siguienteCapsula } from "@/lib/tutoria/ruta";
@@ -8,8 +8,11 @@ import { CapsulaVista } from "./capsula-vista";
 import { Diagnostico } from "./diagnostico";
 import { MisRetos } from "./mis-retos";
 import { RutaPlan } from "./ruta-plan";
-import { useHoy, useTutoria } from "./use-tutoria";
+import { useEsCelular, useHoy, useTutoria } from "./use-tutoria";
 import "./tutoria-app.css";
+
+/** Clase de <body> que oculta encabezado, pie y el resto de la página mientras la cápsula está enfocada. */
+const CLASE_ENFOCADA = "tv1-lock";
 
 function aRespuestas(diag: Array<string | null>) {
   const [familia, nivel, objetivo, ritmo] = diag;
@@ -24,6 +27,7 @@ function aRespuestas(diag: Array<string | null>) {
 export function AppTutoria() {
   const { estado, persiste } = useTutoria();
   const hoy = useHoy();
+  const esCelular = useEsCelular();
   const [abierta, setAbierta] = useState<string | null>(null);
   const raiz = useRef<HTMLDivElement>(null);
 
@@ -31,6 +35,16 @@ export function AppTutoria() {
   const ruta = respuestas
     ? rutaDesdeRespuestas(capsulas, [respuestas[0], respuestas[1], respuestas[2], respuestas[3]])
     : null;
+
+  // En celular la cápsula es una vista enfocada: se oculta el resto de la página.
+  const enfocada = esCelular && abierta !== null && respuestas !== null;
+
+  useEffect(() => {
+    if (!enfocada) return;
+    document.body.classList.add(CLASE_ENFOCADA);
+    window.scrollTo(0, 0);
+    return () => document.body.classList.remove(CLASE_ENFOCADA);
+  }, [enfocada]);
 
   const irA = (id: string) => {
     requestAnimationFrame(() =>
@@ -40,10 +54,14 @@ export function AppTutoria() {
 
   const abrirCapsula = (id: string) => {
     setAbierta(id);
-    irA("capsula");
+    if (!esCelular) irA("capsula");
   };
 
-  const verRuta = () => irA("ruta");
+  /** Cierra la cápsula (detiene la narración al desmontarse) y vuelve a la ruta. */
+  const verRuta = () => {
+    setAbierta(null);
+    irA("ruta");
+  };
 
   const aprobar = (id: string) =>
     actualizarEstado((actual) =>
@@ -59,8 +77,33 @@ export function AppTutoria() {
     if (primera) abrirCapsula(primera);
   };
 
+  const capsula =
+    respuestas && ruta && abierta ? (
+      <CapsulaVista
+        key={abierta}
+        idCapsula={abierta}
+        familia={respuestas[0]}
+        ruta={ruta}
+        hechas={estado.hechas}
+        enfocada={enfocada}
+        alAprobar={aprobar}
+        alAbrirCapsula={abrirCapsula}
+        alVerRuta={verRuta}
+      />
+    ) : null;
+
+  const claseRaiz = `tv1-raiz ${estado.letraGrande ? "tv1-raiz--grande" : ""}`;
+
+  if (enfocada) {
+    return (
+      <div ref={raiz} className={claseRaiz}>
+        {capsula}
+      </div>
+    );
+  }
+
   return (
-    <div ref={raiz} className={`tv1-raiz ${estado.letraGrande ? "tv1-raiz--grande" : ""}`}>
+    <div ref={raiz} className={claseRaiz}>
       <div className="tv1-herramientas">
         <button
           type="button"
@@ -95,18 +138,7 @@ export function AppTutoria() {
             hoy={hoy}
             alAbrir={abrirCapsula}
           />
-          {abierta ? (
-            <CapsulaVista
-              key={abierta}
-              idCapsula={abierta}
-              familia={respuestas[0]}
-              ruta={ruta}
-              hechas={estado.hechas}
-              alAprobar={aprobar}
-              alAbrirCapsula={abrirCapsula}
-              alVerRuta={verRuta}
-            />
-          ) : null}
+          {capsula}
           <MisRetos familia={respuestas[0]} />
         </>
       ) : null}

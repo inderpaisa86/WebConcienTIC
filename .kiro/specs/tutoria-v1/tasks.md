@@ -42,6 +42,18 @@
   - [ ] 9.1 Recibir del desarrollador la carpeta `audio/` con `manifest.json` y copiarla a `public/tutoria/audio/`.
   - [ ] 9.2 Escuchar una muestra por cápsula: texto igual al aprobado y voz según el género del Guardián.
   - _Requisitos: 5_
+- [ ] 11. Mobile first en producción (/laboratorios/tutoria/ruta)
+  - [ ] 11.1 Vista enfocada de la cápsula en celular con «← Mi ruta», Escape y regreso a la ruta.
+  - [ ] 11.2 `BarraAcciones` fija abajo en conversación, reto y evaluación.
+  - [ ] 11.3 Burbujas anchas, avatar de 32 px y seguimiento de la línea nueva.
+  - [ ] 11.4 Pestañas cortas en una línea; aviso de narración fuera de la barra; sin tarjeta lateral ni mensaje repetido en celular.
+  - [ ] 11.5 Verificar con `tools/auditoria-mobile.js` en 375 × 812 y 360 × 740 el flujo completo: diagnóstico → resultado → cápsula → reto → evaluación → volver a la ruta. Revisar escritorio a 1200 px.
+  - _Requisito: 12_
+- [ ] 12. Pendientes del informe anterior de Kiro (aprobados por Jeimy el 30 de diciembre de 2026)
+  - [ ] 12.1 `academia.ts`: quitar «validación acompañada por TutorIA», «siete estaciones» y «plan de 30 días» y describir TutorIA con el foco actual: cápsulas de 10 minutos o menos, ruta de 10 cápsulas en 3 ejes y retos por familia de oficio. Aprobado; ejecutar.
+  - [ ] 12.2 Archivos sin uso: `components/labs/selector-roles.tsx`, `content/tutoria-roles.ts`, `components/labs/chat-demo.tsx` y el bloque `tuRoles` de `content/tutoria.ts`. Borrado autorizado por Jeimy solo para estos cuatro elementos, después de confirmar que ningún archivo los importa y que el build pasa. Si algo los importa, no borrar y avisar. Ningún otro archivo se borra.
+  - [ ] 12.3 Contraste del degradado que termina en `#8f88ff`. Aprobado: si el texto sobre el degradado es oscuro (`#0b1b2b` o similar) se deja igual (contraste 5,9:1); si es blanco (2,9:1, no cumple), oscurecer el final del degradado a `#6b63e6` (4,6:1). Medir de nuevo y anotar el resultado.
 - [ ] 10. Publicación
-  - [ ] 10.1 Comparar pantalla por pantalla con `referencia/prototipo-v11/index.html`.
+  - [ ] 10.0 Pasar la lista obligatoria de `.kiro/steering/mobile-first.md`.
+  - [ ] 10.1 Comparar pantalla por pantalla con `referencia/prototipo-v12/index.html`.
   - [ ] 10.2 Pedir aprobación de Jeimy antes de publicar. Sin su aprobación no se publica.

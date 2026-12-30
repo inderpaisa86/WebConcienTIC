@@ -114,20 +114,22 @@ export function Diagnostico({ enlaceRuta, alEmpezar }: Props) {
       <div className="tv1-barra" aria-hidden="true">
         <i style={{ width: "100%" }} />
       </div>
-      <Burbuja id="byte">
-        Listo. Armé una ruta de <b>{ruta.total} cápsulas</b> para ti
-        {nivelAlto ? " (salté lo que ya sabes; puedes verlo si quieres)" : ""}. Cada cápsula dura
-        máximo 10 minutos. Con {ritmo} por semana, terminas en{" "}
-        <b>
-          {ruta.semanas} semana{ruta.semanas > 1 ? "s" : ""}
-        </b>
-        {hoy ? (
-          <>
-            , hacia el <b>{formatearFecha(fechaCierre(hoy, ruta.semanas))}</b>
-          </>
-        ) : null}
-        .
-      </Burbuja>
+      {enlaceRuta ? (
+        <Burbuja id="byte">
+          Listo. Armé una ruta de <b>{ruta.total} cápsulas</b> para ti
+          {nivelAlto ? " (salté lo que ya sabes; puedes verlo si quieres)" : ""}. Cada cápsula dura
+          máximo 10 minutos. Con {ritmo} por semana, terminas en{" "}
+          <b>
+            {ruta.semanas} semana{ruta.semanas > 1 ? "s" : ""}
+          </b>
+          {hoy ? (
+            <>
+              , hacia el <b>{formatearFecha(fechaCierre(hoy, ruta.semanas))}</b>
+            </>
+          ) : null}
+          .
+        </Burbuja>
+      ) : null}
       <div className="tv1-acciones">
         {enlaceRuta ? (
           <Link className="tv1-btn" href={enlaceRuta}>

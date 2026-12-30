@@ -119,21 +119,6 @@ export const tuHistoria = {
   inicial: 5,
 } as const;
 
-/**
- * OBSOLETO: lo usa solo components/labs/selector-roles.tsx, que ya no se muestra en ninguna página.
- * Se elimina junto con selector-roles.tsx y content/tutoria-roles.ts cuando Jose autorice borrarlos.
- */
-export const tuRoles = {
-  tablistLabel: "Roles",
-  acompana: "Te acompaña",
-  usosTitulo: "Hoy la IA te ayuda a",
-  nivelesTitulo: "Tu ruta en 4 niveles",
-  nivel: "Nivel",
-  retoTitulo: "Tu primer reto",
-  riesgoTitulo: "El riesgo que cuidamos",
-  inicial: 1,
-} as const;
-
 export const tuResponsable = {
   pill: "Una IA con criterio",
   titulo: "La IA tiene un papel.",

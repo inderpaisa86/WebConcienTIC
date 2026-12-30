@@ -1102,3 +1102,76 @@
     transform: none;
   }
 }
+
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .lab-sx .eco-pill {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-modtags li {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-dash__top small {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-kpi span {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-kpi em {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-areas li {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-dash__note {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-card__who small {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-card__nuevo {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-chart h3 small {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-chart__note {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-steps5__bar {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-steps5 > li > p {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-steps5__chips li {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-maturity > small {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-legend {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-norma__head small {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-norma__chips li {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-norma h4 {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-norma__aviso {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-plan__tag {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-plan__sub {
+    font-size: 0.875rem;
+  }
+  .lab-sx .sx-fine {
+    font-size: 0.875rem;
+  }
+}

@@ -779,3 +779,19 @@
     transform: none;
   }
 }
+
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .v14-home .v14-squad span {
+    font-size: 0.875rem;
+  }
+  .v14-home .v14-pillar__who small {
+    font-size: 0.875rem;
+  }
+  .v14-home .v14-lab__area {
+    font-size: 0.875rem;
+  }
+  .v14-home .v14-gdeck .guardian-card__role {
+    font-size: 0.875rem;
+  }
+}

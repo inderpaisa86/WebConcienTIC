@@ -1,7 +1,7 @@
 # Requisitos: TutorIA v1
 
 ## Introducción
-TutorIA v1 lleva a producción el prototipo v11 aprobado por Jeimy (28 de diciembre de 2026) en concientic.com/laboratorios/tutoria. Contenido: 10 cápsulas, 70 retos y diagnóstico en `content/`. Referencia visual y de comportamiento: `referencia/prototipo-v11/index.html`.
+TutorIA v1 lleva a producción el prototipo v12 aprobado por Jeimy (28 de diciembre de 2026) en concientic.com/laboratorios/tutoria. Contenido: 10 cápsulas, 70 retos y diagnóstico en `content/`. Referencia visual y de comportamiento: `referencia/prototipo-v12/index.html`.
 
 ## Requisito 1. Landing de TutorIA
 **Historia:** Como persona que llega por primera vez, quiero entender qué ofrece TutorIA y empezar sin registrarme.
@@ -73,3 +73,16 @@ TutorIA v1 lleva a producción el prototipo v11 aprobado por Jeimy (28 de diciem
 ## Requisito 11. Privacidad y gasto
 1. EL SISTEMA NO DEBE enviar a servidores el texto que la persona escriba ni sus respuestas, salvo métricas anónimas autorizadas por Jeimy.
 2. Ningún servicio con costo DEBE activarse sin autorización de Jeimy; tope de 100 USD al mes.
+
+## Requisito 12. Ruta y cápsula en celular (mobile first, crítica)
+Fuente: auditoría en producción de /laboratorios/tutoria/ruta el 30 de diciembre de 2026 y prototipo v12.
+1. CUANDO el ancho sea menor a 760 px y la persona abra una cápsula, EL SISTEMA DEBERÁ mostrarla como vista enfocada a pantalla completa, ocultando la ruta y el resto de la página (no un contenedor fijo con scroll propio), con una barra superior fija con «← Mi ruta» y el título de la cápsula.
+2. CUANDO la persona toque «← Mi ruta», pulse Escape o termine con «Ver mi ruta», EL SISTEMA DEBERÁ cerrar la vista, detener la narración y volver a la sección de la ruta.
+3. CUANDO el ancho sea menor a 760 px, EL SISTEMA DEBERÁ mostrar las acciones de cada fase en una barra fija abajo (con `env(safe-area-inset-bottom)`): Anterior · Escuchar · Ver todo · Siguiente/Ir al reto en la conversación; las acciones del reto; «Comprobar respuestas» en la evaluación. Cada botón con 50 px de alto como mínimo.
+4. EL SISTEMA DEBERÁ mostrar las burbujas con avatar de 32 px y ancho hasta `calc(100% - 40px)`, sin el marco interno de la pantalla de video en celular.
+5. CUANDO aparezca una línea nueva de la conversación, EL SISTEMA DEBERÁ desplazar la vista para que no quede detrás de la barra de acciones (respetando `prefers-reduced-motion`).
+6. EL SISTEMA DEBERÁ mostrar las pestañas en una línea con etiquetas cortas en celular: «1 Mira», «2 Reto», «3 Comprueba».
+7. EL SISTEMA DEBERÁ mostrar el aviso de narración (cuando no haya audios ni voces de Azure) fuera de la barra de acciones, una sola vez.
+8. EL SISTEMA DEBERÁ ocultar en celular la tarjeta lateral de Guardianes y la nota del prototipo, y no repetir en /ruta el mensaje de Byte de la landing.
+9. CUANDO cambie la escena o la fase, EL SISTEMA DEBERÁ volver al inicio de la vista.
+10. En escritorio (≥ 760 px) EL SISTEMA DEBERÁ conservar el comportamiento actual (reproductor junto a la tarjeta de Guardianes).

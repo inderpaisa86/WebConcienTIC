@@ -854,3 +854,40 @@
     transform: none;
   }
 }
+
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .lab-ec .ec-stages li {
+    font-size: 0.875rem;
+  }
+  .lab-ec .ec-board h3 small {
+    font-size: 0.875rem;
+  }
+  .lab-ec .ec-semaforo li {
+    font-size: 0.875rem;
+  }
+  .lab-ec .ec-semaforo b {
+    font-size: 0.875rem;
+  }
+  .lab-ec .ec-board__note {
+    font-size: 0.875rem;
+  }
+  .lab-ec .ec-board__bubble {
+    font-size: 0.875rem;
+  }
+  .lab-ec .ruta-fase__head span {
+    font-size: 0.875rem;
+  }
+  .lab-ec .ruta-paso__tog {
+    font-size: 0.875rem;
+  }
+  .lab-ec .tiempos__legend {
+    font-size: 0.875rem;
+  }
+  .lab-ec .tiempos__row h4 small {
+    font-size: 0.875rem;
+  }
+  .lab-ec .tiempos__note {
+    font-size: 0.875rem;
+  }
+}

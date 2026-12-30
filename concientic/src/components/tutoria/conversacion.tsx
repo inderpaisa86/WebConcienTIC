@@ -21,6 +21,8 @@ const MS_ESCRIBIENDO = 350;
 const MS_ENTRE_LINEAS_SIN_AUDIO = 900;
 const MS_ENTRE_LINEAS_CON_AUDIO = 350;
 const MS_ENTRE_ESCENAS = 700;
+/** Alto aproximado de la barra de acciones fija abajo, en px. */
+const MARGEN_BARRA_ACCIONES = 90;
 
 type Progreso = { n: number; proporcion: number };
 type Modo = "silencio" | "voz";
@@ -69,6 +71,7 @@ export function Conversacion({
   );
   const [hablando, setHablando] = useState(false);
   const ficha = useRef({ token: 0, audio: null as HTMLAudioElement | null });
+  const dialogo = useRef<HTMLDivElement>(null);
 
   const textoDe = useCallback(
     (indice: number) => resolverTexto(lineas[indice].texto, ejemplo, familias[familia]),
@@ -224,6 +227,15 @@ export function Conversacion({
     setProgreso({ n: lineas.length, proporcion: 1 });
   };
 
+  // Cuando aparece una línea nueva, la vista la sigue para que no quede tras la barra de acciones.
+  useEffect(() => {
+    const ultima = dialogo.current?.lastElementChild;
+    if (!ultima) return;
+    if (ultima.getBoundingClientRect().bottom > window.innerHeight - MARGEN_BARRA_ACCIONES) {
+      ultima.scrollIntoView({ block: "end", behavior: menosMovimiento ? "auto" : "smooth" });
+    }
+  }, [progreso.n, menosMovimiento]);
+
   const todoVisible = progreso.n >= lineas.length && progreso.proporcion >= 1;
   const escribiendo = !todoVisible && progreso.proporcion === 0;
 
@@ -236,7 +248,7 @@ export function Conversacion({
           explica, {guardianes[capsula.curioso].nombre} pregunta
         </p>
         <h3 className="tv1-escena-titulo">{datosEscena.titulo}</h3>
-        <div className="tv1-dialogo" aria-live="polite">
+        <div ref={dialogo} className="tv1-dialogo" aria-live="polite">
           {lineas.slice(0, progreso.n).map((linea, i) => {
             const id = guardianDe(i);
             const texto = textoDe(i);
@@ -275,7 +287,13 @@ export function Conversacion({
         ))}
       </div>
 
-      <div className="tv1-acciones">
+      {!puedeNarrar ? (
+        <p className="tv1-aviso tv1-aviso--movil" role="status">
+          {AVISO_SIN_AZURE}
+        </p>
+      ) : null}
+
+      <div className="tv1-acciones tv1-acciones--barra">
         <button
           type="button"
           className="tv1-btn tv1-btn--sec"
@@ -288,11 +306,7 @@ export function Conversacion({
           <button type="button" className="tv1-btn tv1-btn--sec" onClick={alternarVoz}>
             {hablando ? "Detener voz" : "Escuchar"}
           </button>
-        ) : (
-          <span className="tv1-aviso tv1-aviso--linea" role="status">
-            {AVISO_SIN_AZURE}
-          </span>
-        )}
+        ) : null}
         {!todoVisible ? (
           <button type="button" className="tv1-btn tv1-btn--sec" onClick={verTodo}>
             Ver todo

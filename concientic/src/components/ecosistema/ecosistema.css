@@ -202,13 +202,13 @@
 
 .eco-reveal[data-reveal] {
   transition:
-    opacity 0.7s ease,
-    transform 0.7s ease;
+    opacity 0.3s ease,
+    transform 0.3s ease;
 }
 
 .eco-reveal[data-reveal="pending"] {
   opacity: 0;
-  transform: translateY(26px);
+  transform: translateY(12px);
 }
 
 .eco-reveal[data-reveal="in"] {
@@ -1098,5 +1098,100 @@
   .eco-reveal[data-reveal="pending"] {
     opacity: 1;
     transform: none;
+  }
+}
+
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .eco-pill {
+    font-size: 0.875rem;
+  }
+  .eco-status {
+    font-size: 0.875rem;
+  }
+  .eco-lab-bar a:not(.eco-btn) {
+    font-size: 0.875rem;
+  }
+  .eco-lab-bar__name {
+    font-size: 0.875rem;
+  }
+  .eco-profile__nota {
+    font-size: 0.875rem;
+  }
+  .eco-dialog__eyebrow {
+    font-size: 0.875rem;
+  }
+  .eco-form label {
+    font-size: 0.875rem;
+  }
+  .eco-form .eco-form__check {
+    font-size: 0.875rem;
+  }
+  .eco-form__aviso {
+    font-size: 0.875rem;
+  }
+}
+
+/* ===== Mobile first: encabezado, barra de laboratorio, toques e inputs (< 760 px) ===== */
+@media (max-width: 759px) {
+  .eco {
+    --eco-header-h: 64px;
+  }
+  .eco-header__logo img {
+    height: 40px;
+  }
+  .eco-header__toggle {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  /* Una sola barra fija arriba: la barra del laboratorio se desplaza con la página. */
+  .eco-lab-bar {
+    position: static;
+  }
+  .eco-lab-bar a:not(.eco-btn),
+  .eco-header__nav a:not(.eco-btn),
+  .eco-footer a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .eco-header__nav ul {
+    gap: 4px;
+  }
+  .eco input,
+  .eco select,
+  .eco textarea {
+    font-size: 1rem;
+  }
+}
+@media (min-width: 1000px) {
+  .eco-header__labs {
+    display: none;
+  }
+}
+.eco-header__labs-titulo {
+  margin: 8px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+  font: 600 0.875rem var(--font-poppins), Poppins, sans-serif;
+}@media (max-width: 999px) {
+  .eco-header__nav {
+    max-height: calc(100dvh - var(--eco-header-h));
+    overflow-y: auto;
+  }
+  .eco-header__labs ul {
+    gap: 0;
+    padding-left: 12px;
+  }
+}
+/* Áreas de toque de 44 px. :where() deja especificidad 0: cualquier clase propia manda sobre estas reglas. */
+@media (max-width: 759px) {
+  :where(.eco :is(div, li, article, section) > a:not(.eco-btn)) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-block: 8px;
+  }
+  :where(.eco button) {
+    min-height: 44px;
   }
 }

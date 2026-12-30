@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useSyncExternalStore } from "react";
+import { useCallback, useMemo, useSyncExternalStore } from "react";
 import { obtenerAlmacen, obtenerAlmacenServidor, suscribir } from "@/lib/tutoria/estado";
 
 /** Estado de TutorIA guardado en el navegador. En el servidor devuelve el estado vacío. */
@@ -27,18 +27,31 @@ export function useHoy(): Date | null {
 }
 
 const CONSULTA_MENOS_MOVIMIENTO = "(prefers-reduced-motion: reduce)";
+/** Celular: menos de 760 px (el mismo corte que usa tutoria-app.css). */
+const CONSULTA_CELULAR = "(max-width: 759.98px)";
 
-function suscribirMovimiento(avisar: () => void) {
-  const consulta = window.matchMedia(CONSULTA_MENOS_MOVIMIENTO);
-  consulta.addEventListener("change", avisar);
-  return () => consulta.removeEventListener("change", avisar);
+function useConsulta(consulta: string): boolean {
+  const suscribir = useCallback(
+    (avisar: () => void) => {
+      const lista = window.matchMedia(consulta);
+      lista.addEventListener("change", avisar);
+      return () => lista.removeEventListener("change", avisar);
+    },
+    [consulta],
+  );
+  return useSyncExternalStore(
+    suscribir,
+    () => window.matchMedia(consulta).matches,
+    () => false,
+  );
 }
 
 /** True si la persona pidió menos movimiento. */
 export function usePrefiereMenosMovimiento(): boolean {
-  return useSyncExternalStore(
-    suscribirMovimiento,
-    () => window.matchMedia(CONSULTA_MENOS_MOVIMIENTO).matches,
-    () => false,
-  );
+  return useConsulta(CONSULTA_MENOS_MOVIMIENTO);
+}
+
+/** True en pantallas de menos de 760 px de ancho. */
+export function useEsCelular(): boolean {
+  return useConsulta(CONSULTA_CELULAR);
 }

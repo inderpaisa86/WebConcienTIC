@@ -3,9 +3,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 import { ctaHeader, navEcosistema } from "@/content/ecosistema";
+import { laboratorios } from "@/content/laboratorios";
 import { esRutaAutonoma } from "@/components/ecosistema/rutas";
 
 /** Desplazamiento (px) a partir del cual el encabezado de la home pasa a fondo oscuro. */
@@ -24,6 +25,34 @@ export function HeaderEcosistema() {
   const pathname = usePathname();
   const [abierto, setAbierto] = useState(false);
   const desplazado = useSyncExternalStore(suscribirScroll, leerScroll, leerScrollServidor);
+  const boton = useRef<HTMLButtonElement>(null);
+  const menu = useRef<HTMLElement>(null);
+
+  // Menú abierto: Escape lo cierra y el foco no sale de él (Tab y Mayús+Tab dan la vuelta).
+  useEffect(() => {
+    if (!abierto) return;
+    const alTeclear = (evento: KeyboardEvent) => {
+      if (evento.key === "Escape") {
+        setAbierto(false);
+        boton.current?.focus();
+        return;
+      }
+      if (evento.key !== "Tab") return;
+      const enlaces = Array.from(menu.current?.querySelectorAll<HTMLElement>("a[href]") ?? []);
+      const foco = [boton.current, ...enlaces].filter((el): el is HTMLElement => el !== null);
+      const primero = foco[0];
+      const ultimo = foco[foco.length - 1];
+      if (evento.shiftKey && document.activeElement === primero) {
+        evento.preventDefault();
+        ultimo.focus();
+      } else if (!evento.shiftKey && document.activeElement === ultimo) {
+        evento.preventDefault();
+        primero.focus();
+      }
+    };
+    document.addEventListener("keydown", alTeclear);
+    return () => document.removeEventListener("keydown", alTeclear);
+  }, [abierto]);
 
   if (esRutaAutonoma(pathname)) {
     return null;
@@ -50,16 +79,18 @@ export function HeaderEcosistema() {
           />
         </Link>
         <button
+          ref={boton}
           className="eco-header__toggle"
           type="button"
           aria-expanded={abierto}
           aria-controls={MENU_ID}
           onClick={() => setAbierto((valor) => !valor)}
         >
-          Menú
+          {abierto ? "Cerrar" : "Menú"}
         </button>
         <nav
           id={MENU_ID}
+          ref={menu}
           className="eco-header__nav"
           data-open={abierto ? "true" : "false"}
           aria-label="Navegación principal"
@@ -72,6 +103,18 @@ export function HeaderEcosistema() {
                 </a>
               </li>
             ))}
+            <li className="eco-header__labs">
+              <p className="eco-header__labs-titulo">Laboratorios</p>
+              <ul>
+                {laboratorios.map((lab) => (
+                  <li key={lab.slug}>
+                    <Link href={lab.ruta} onClick={cerrar}>
+                      {lab.nombre}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </li>
             <li>
               <a
                 className="eco-btn eco-btn--grad eco-btn--sm"

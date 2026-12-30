@@ -1,0 +1,11 @@
+// Auditoría mobile first ConcienTIC. Pegar en la consola con la vista en 375 x 812, cookies opcionales rechazadas.
+// Criterios: `anchoScroll` = ancho de la vista, `cortados` vacío, `toquesPequenos` = 0 en el contenido (los del pie se corrigen también), `textoMenor14` vacío, `inputsMenor16` = 0, suma de `fijos` ≤ 64 px arriba + barra de acciones abajo, `ctaY` < 600, `pantallas` ≤ 8.
+(()=>{const W=innerWidth,vis=e=>{const r=e.getBoundingClientRect(),s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none'};
+const clip=[...document.querySelectorAll('h1,h2,h3,p,a,button,li,img')].filter(e=>vis(e)&&e.getBoundingClientRect().right>W+2).map(e=>e.tagName+'«'+(e.innerText||e.alt||'').trim().slice(0,25)+'»→'+Math.round(e.getBoundingClientRect().right));
+const taps=[...document.querySelectorAll('a,button,input,select,summary,[role=button]')].filter(vis).filter(e=>e.getBoundingClientRect().height<44).map(e=>'«'+(e.innerText||e.getAttribute('aria-label')||'').trim().slice(0,22)+'» '+Math.round(e.getBoundingClientRect().height));
+const sm={};document.querySelectorAll('p,li,span,a,small,label,div,button').forEach(e=>{if(!vis(e)||![...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim().length>2))return;const f=Math.round(parseFloat(getComputedStyle(e).fontSize));if(f<14)sm[f]=(sm[f]||0)+1});
+const inp=[...document.querySelectorAll('input,select,textarea')].filter(vis).filter(e=>parseFloat(getComputedStyle(e).fontSize)<16).length;
+const fx=[...document.querySelectorAll('body *')].filter(e=>{const s=getComputedStyle(e);return(s.position==='fixed'||s.position==='sticky')&&vis(e)}).map(e=>(e.id||e.className||e.tagName).toString().slice(0,30)+' '+Math.round(e.getBoundingClientRect().height));
+const big=[...document.images].filter(vis).filter(i=>i.naturalWidth>2*i.getBoundingClientRect().width&&i.naturalWidth>800).length;
+const cta=[...document.querySelectorAll('main a,main button')].filter(vis).find(e=>e.getBoundingClientRect().height>=40);
+return {pagina:location.pathname,pantallas:+(document.documentElement.scrollHeight/812).toFixed(1),anchoScroll:document.documentElement.scrollWidth,cortados:clip.slice(0,8),toquesPequenos:taps.length,ejemplos:taps.slice(0,8),textoMenor14:sm,inputsMenor16:inp,fijos:fx,imagenesPesadas:big,ctaY:cta?Math.round(cta.getBoundingClientRect().top):null}})()

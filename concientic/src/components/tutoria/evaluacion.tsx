@@ -89,7 +89,7 @@ export function Evaluacion({
       })}
 
       {!comprobada ? (
-        <div className="tv1-acciones">
+        <div className="tv1-acciones tv1-acciones--barra">
           <button type="button" className="tv1-btn" disabled={!completa} onClick={comprobar}>
             Comprobar respuestas
           </button>
@@ -105,7 +105,7 @@ export function Evaluacion({
               ? `Tu siguiente cápsula es «${siguiente.titulo}».`
               : "Terminaste las cápsulas de tu ruta."}
           </Burbuja>
-          <div className="tv1-acciones">
+          <div className="tv1-acciones tv1-acciones--barra">
             {siguiente ? (
               <button
                 type="button"
@@ -126,7 +126,7 @@ export function Evaluacion({
             Acertaste {aciertos} de 3. Está bien: equivocarse aquí es parte de aprender. Te propongo
             repasar el video antes de seguir.
           </Burbuja>
-          <div className="tv1-acciones">
+          <div className="tv1-acciones tv1-acciones--barra">
             <button type="button" className="tv1-btn" onClick={alRepasar}>
               Repasar el video
             </button>

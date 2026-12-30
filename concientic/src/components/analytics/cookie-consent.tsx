@@ -74,18 +74,27 @@ export function CookieConsent() {
       role="dialog"
       aria-live="polite"
       aria-label="Aviso de cookies"
-      className="fixed inset-x-4 bottom-4 z-[60] mx-auto max-w-2xl rounded-xl border border-border bg-card p-5 text-card-foreground shadow-lg"
+      className="fixed inset-x-0 bottom-0 z-[60] mx-auto max-w-2xl rounded-t-xl border border-border bg-card px-4 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] text-card-foreground shadow-lg sm:inset-x-4 sm:bottom-4 sm:rounded-xl sm:p-5"
     >
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-muted-foreground">
+      <div className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+        <p className="text-sm leading-tight text-muted-foreground sm:leading-normal">
           Usamos cookies de analítica para entender cómo se usa el sitio y mejorarlo. Puedes
           aceptarlas o rechazarlas.
         </p>
         <div className="flex shrink-0 gap-2">
-          <Button variant="outline" size="sm" onClick={() => decide("denied")}>
+          <Button
+            variant="outline"
+            size="sm"
+            className="h-11 flex-1 text-sm sm:h-auto sm:flex-none"
+            onClick={() => decide("denied")}
+          >
             Rechazar
           </Button>
-          <Button size="sm" onClick={() => decide("granted")}>
+          <Button
+            size="sm"
+            className="h-11 flex-1 text-sm sm:h-auto sm:flex-none"
+            onClick={() => decide("granted")}
+          >
             Aceptar
           </Button>
         </div>

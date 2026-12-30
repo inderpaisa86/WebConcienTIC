@@ -859,3 +859,40 @@
     transform: none;
   }
 }
+
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .lab-dq .dq-badges li {
+    font-size: 0.875rem;
+  }
+  .lab-dq .dq-result__top small {
+    font-size: 0.875rem;
+  }
+  .lab-dq .dq-dims li {
+    font-size: 0.875rem;
+  }
+  .lab-dq .dq-result__note {
+    font-size: 0.875rem;
+  }
+  .lab-dq .dq-gcard__who {
+    font-size: 0.875rem;
+  }
+  .lab-dq .dq-gcard q {
+    font-size: 0.875rem;
+  }
+  .lab-dq .prueba__scale button {
+    font-size: 0.875rem;
+  }
+  .lab-dq .prueba__out span {
+    font-size: 0.875rem;
+  }
+  .lab-dq .prueba__panel .prueba__disc {
+    font-size: 0.875rem;
+  }
+  .lab-dq .dq-stop__tag {
+    font-size: 0.875rem;
+  }
+  .lab-dq .dq-ref__src {
+    font-size: 0.875rem;
+  }
+}

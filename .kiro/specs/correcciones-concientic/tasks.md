@@ -14,4 +14,4 @@
   - [ ] 4.1 Quitar las referencias a TutorIA como chat de preguntas y respuestas.
   - [ ] 4.2 Reemplazar cualquier ofrecimiento de acompañamiento en salud mental por la remisión a un profesional de la salud y a las líneas de atención de la ciudad o el país.
   - _Requisito: 3_
-- [ ] 5. Revisión final: búsqueda sin apariciones antiguas, capturas antes y después, y aprobación de Jeimy antes de publicar.
+- [ ] 5. Revisión final: pasar la lista de `.kiro/steering/mobile-first.md` en cada página tocada; búsqueda sin apariciones antiguas, capturas antes y después, y aprobación de Jeimy antes de publicar.

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { capsulaPorId, ejes, fuentes, retosPorFamilia } from "@/lib/tutoria/datos";
 import { siguienteCapsula } from "@/lib/tutoria/ruta";
 import type { FamiliaId, Ruta } from "@/lib/tutoria/tipos";
@@ -13,13 +13,19 @@ import { useTutoria } from "./use-tutoria";
 import { useManifiestoAudio, useVocesAzureDelNavegador } from "./use-voz";
 import "./tutoria-app.css";
 
-const FASES = ["1. Mira y escucha", "2. Reto práctico", "3. Comprueba"] as const;
+const FASES = [
+  { largo: "1. Mira y escucha", corto: "1 Mira" },
+  { largo: "2. Reto práctico", corto: "2 Reto" },
+  { largo: "3. Comprueba", corto: "3 Comprueba" },
+] as const;
 
 type Props = {
   idCapsula: string;
   familia: FamiliaId;
   ruta: Ruta;
   hechas: readonly string[];
+  /** Vista enfocada a pantalla completa (celular). */
+  enfocada: boolean;
   alAprobar: (idCapsula: string) => void;
   alAbrirCapsula: (idCapsula: string) => void;
   alVerRuta: () => void;
@@ -31,6 +37,7 @@ export function CapsulaVista({
   familia,
   ruta,
   hechas,
+  enfocada,
   alAprobar,
   alAbrirCapsula,
   alVerRuta,
@@ -49,6 +56,28 @@ export function CapsulaVista({
     const pendiente = retosPorFamilia[familia].findIndex((_, i) => !hechos.includes(i));
     return pendiente === -1 ? 0 : pendiente;
   });
+
+  const botonVolver = useRef<HTMLButtonElement>(null);
+  const verRutaRef = useRef(alVerRuta);
+  useEffect(() => {
+    verRutaRef.current = alVerRuta;
+  });
+
+  // Vista enfocada: el foco va a «← Mi ruta» al abrir y Escape cierra.
+  useEffect(() => {
+    if (!enfocada) return;
+    botonVolver.current?.focus();
+    const alTeclear = (evento: KeyboardEvent) => {
+      if (evento.key === "Escape") verRutaRef.current();
+    };
+    document.addEventListener("keydown", alTeclear);
+    return () => document.removeEventListener("keydown", alTeclear);
+  }, [enfocada]);
+
+  // Al cambiar de fase o de escena, la vista vuelve al inicio.
+  useEffect(() => {
+    if (enfocada) window.scrollTo(0, 0);
+  }, [enfocada, fase, escena]);
 
   if (!capsula) return null;
 
@@ -70,10 +99,18 @@ export function CapsulaVista({
 
   return (
     <section
-      className="tv1-banda tv1-banda--player"
+      className={`tv1-banda tv1-banda--player ${enfocada ? "tv1-banda--enfocada" : ""}`}
       id="capsula"
       aria-labelledby="tv1-capsula-titulo"
     >
+      {enfocada ? (
+        <div className="tv1-sheet-top">
+          <button ref={botonVolver} type="button" className="tv1-volver" onClick={alVerRuta}>
+            ← Mi ruta
+          </button>
+          <b>{capsula.titulo}</b>
+        </div>
+      ) : null}
       <div className="tv1-banda__in tv1-dos">
         <div className="tv1-card tv1-capsula">
           <div className="tv1-card__enc">
@@ -84,11 +121,12 @@ export function CapsulaVista({
           <ol className="tv1-tabs" aria-label="Partes de la cápsula">
             {FASES.map((nombre, i) => (
               <li
-                key={nombre}
+                key={nombre.largo}
                 className={i === fase ? "tv1-tab--on" : ""}
                 aria-current={i === fase ? "step" : undefined}
               >
-                {nombre}
+                <span className="tv1-tab-largo">{nombre.largo}</span>
+                <span className="tv1-tab-corto">{nombre.corto}</span>
               </li>
             ))}
           </ol>

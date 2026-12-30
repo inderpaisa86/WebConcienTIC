@@ -179,7 +179,7 @@ export const acProgramas = {
       etiquetas: ["Taller práctico", "Desde El Arte que Conecta"],
       titulo: "Emprendimiento creativo",
       descripcion:
-        "Lleva tu emprendimiento creativo de las manos a lo digital con la ruta de 10 pasos que documentamos en el laboratorio. Se enseña desde la práctica, con los Guardianes, y cierra con una validación de tu emprendimiento acompañada por TutorIA.",
+        "Lleva tu emprendimiento creativo de las manos a lo digital con la ruta de 10 pasos que documentamos en el laboratorio. Se enseña desde la práctica, con los Guardianes, y sigue con TutorIA: cápsulas de 10 minutos o menos, una ruta de 10 cápsulas en 3 ejes y retos por familia de oficio.",
       llevas:
         "tu marca, tus precios bien calculados, tu vitrina, tus primeras 9 publicaciones y un ciclo semanal para vender, operar y medir.",
       guardianes: ["nova", "emi"],
@@ -233,8 +233,9 @@ export const acProgramas = {
         },
         {
           color: "var(--ct-dq)",
-          titulo: "Validación con TutorIA",
-          detalle: "Siete estaciones, una por Guardián, y plan de 30 días",
+          titulo: "Sigue con TutorIA",
+          detalle:
+            "Cápsulas de 10 minutos o menos, ruta de 10 cápsulas en 3 ejes y retos por familia de oficio",
           guardian: "Todos",
         },
       ],

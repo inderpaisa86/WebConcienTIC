@@ -1034,3 +1034,103 @@
     transition: none;
   }
 }
+
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .lab-tu .chat__top small {
+    font-size: 0.875rem;
+  }
+  .lab-tu .chat__b small {
+    font-size: 0.875rem;
+  }
+  .lab-tu .chat__av {
+    font-size: 0.875rem;
+  }
+  .lab-tu .chat__route {
+    font-size: 0.875rem;
+  }
+  .lab-tu .tu-rung__n {
+    font-size: 0.875rem;
+  }
+  .lab-tu .tu-rung__tag {
+    font-size: 0.875rem;
+  }
+  .lab-tu .eras__btn small {
+    font-size: 0.875rem;
+  }
+  .lab-tu .eras__yrs {
+    font-size: 0.875rem;
+  }
+  .lab-tu .roles__side small {
+    font-size: 0.875rem;
+  }
+  .lab-tu .roles__meta span {
+    font-size: 0.875rem;
+  }
+  .lab-tu .roles__main h4 {
+    font-size: 0.875rem;
+  }
+  .lab-tu .roles__lvl {
+    font-size: 0.875rem;
+  }
+  .lab-tu .roles__lvl b {
+    font-size: 0.875rem;
+  }
+  .lab-tu .roles__lvl em {
+    font-size: 0.875rem;
+  }
+  .lab-tu .roles__foot b {
+    font-size: 0.875rem;
+  }
+  .lab-tu .orq__list span {
+    font-size: 0.875rem;
+  }
+  .lab-tu .orq__label small {
+    font-size: 0.875rem;
+  }
+  .lab-tu .tu-loop p {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 759.98px) {
+  .lab-tu .eras__nav button,
+  .lab-tu .tu-rung a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+/* Mobile first: el CTA y el diagnóstico quedan en la primera y segunda pantalla. */
+@media (max-width: 759.98px) {
+  .lab-tu .tu-hero {
+    padding: 28px 0 40px;
+  }
+  .lab-tu .tu-hero__wrap {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .lab-tu .tu-hero__lead {
+    margin: 14px 0 10px;
+    font-size: 1rem;
+  }
+  .lab-tu .tu-hero__nota {
+    margin-bottom: 18px;
+  }
+  .lab-tu .tu-section {
+    padding: 44px 0;
+  }
+  .lab-tu .tu-section--sin-arriba {
+    padding-top: 0;
+  }
+  .lab-tu .tu-section--cierre {
+    padding: 0 0 44px;
+  }
+  .lab-tu .eco-head {
+    margin-bottom: 24px;
+  }
+  .lab-tu .tu-ejes,
+  .lab-tu .tu-loop--tres {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

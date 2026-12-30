@@ -56,8 +56,22 @@ Lectura y escritura dentro de `try/catch`; si falla, la sesión funciona en memo
 - Fondo claro `#fbfcfd` con resplandores radiales verde y violeta; H1 con degradado oscuro (#008f70 → #0087a3 → #5a52e0); píldora «Laboratorio 04 · En entrenamiento» en #ddf7ef / #00785f.
 - Radios 12 / 18 / 24 / 30 px; botones píldora con degradado de TutorIA y texto #0d1b2a.
 - Cada Guardián con su color en avatar, burbuja y etiquetas (tabla en `product.md`).
-- Ver `referencia/prototipo-v11/index.html` para medidas y estados exactos.
+- Ver `referencia/prototipo-v12/index.html` para medidas y estados exactos.
 
 ## Manejo de errores
 - Sin internet o audio que no carga: texto completo y aviso; nunca pantalla vacía.
 - localStorage bloqueado: funciona en memoria y avisa que el avance no se guardará.
+
+## Mobile first (v12)
+Referencia exacta: `referencia/prototipo-v12/index.html` (buscar `MOB`, `openCap`, `closePlay`, `follow`, `.sheet-top`, `.ctl` y el bloque `@media(max-width:760px)` al final del `<style>`).
+
+| Pieza | Comportamiento |
+|---|---|
+| `Reproductor` | Prop/estado `enfocado` cuando `matchMedia('(max-width:760px)')`. Al abrir: clase `lock` en `body` que oculta todo lo que no sea el reproductor, `scrollTo(0,0)`, foco en «← Mi ruta». Al cerrar: quita la clase, detiene el audio y lleva a `#ruta`. Escape cierra. |
+| `BarraSuperiorCapsula` | Sticky arriba: botón «← Mi ruta» (44 px) y título con elipsis. El H2 del título se oculta en celular. |
+| `BarraAcciones` | Sticky abajo, grid de columnas iguales (`grid-auto-flow:column; grid-auto-columns:minmax(0,1fr)`), botones de 50 px, `padding-bottom: calc(10px + env(safe-area-inset-bottom))`. Se usa en conversación, reto y evaluación. |
+| `Conversacion` | Avatar 32 px; burbuja `max-width: calc(100% - 40px)`; texto 16 px. Función `seguir(linea)`: si el borde inferior de la línea pasa el borde superior de la barra, `scrollIntoView({block:'end'})`. |
+| `Pestanas` | Etiqueta larga en escritorio, corta en celular; `aria-current="step"` en la activa. |
+| `AvisoNarracion` | Párrafo fuera de la barra, 14 px, fondo ámbar suave. |
+
+No usar `position:fixed` con scroll interno para la vista enfocada: en Safari de iPhone y en algunos navegadores el área inferior deja de recibir toques. Usar el flujo normal de la página y ocultar lo demás.

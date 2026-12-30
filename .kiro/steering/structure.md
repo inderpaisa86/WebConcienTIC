@@ -10,7 +10,7 @@ inclusion: always
 | `content/` | Contenido aprobado en JSON: cápsulas, retos, diagnóstico, guardianes, fuentes, familias, ejes |
 | `public/tutoria/guardianes/` | Avatares de los 7 Guardianes (webp) |
 | `azure/` | Programa de generación de audios y guion de locución (316 intervenciones) |
-| `referencia/prototipo-v11/` | Prototipo aprobado por Jeimy: es la referencia de comportamiento y textos |
+| `referencia/prototipo-v12/` | Prototipo aprobado por Jeimy: es la referencia de comportamiento y textos |
 | `docs/solicitudes-al-desarrollador.md` | Lo que Kiro debe pedir al desarrollador antes de publicar |
 
 ## Reglas para Kiro

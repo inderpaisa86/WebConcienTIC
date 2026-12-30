@@ -626,3 +626,178 @@
     max-width: 90%;
   }
 }
+
+/* ===== Mobile first: pestañas cortas, aviso y vista enfocada (< 760 px) ===== */
+.tv1-tab-corto {
+  display: none;
+}
+.tv1-aviso--movil {
+  display: none;
+}
+.tv1-linea {
+  scroll-margin-bottom: 100px;
+}
+
+@media (max-width: 759.98px) {
+  /* Una sola columna: la tarjeta lateral de Guardianes no se muestra en celular. */
+  .tv1-lateral {
+    display: none;
+  }
+  .tv1-tab-largo {
+    display: none;
+  }
+  .tv1-tab-corto {
+    display: inline;
+  }
+  .tv1-aviso--movil {
+    display: block;
+    font-size: 0.875rem;
+  }
+  .tv1-tabs {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+  .tv1-tabs li {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 8px 4px;
+    text-align: center;
+    font-size: 0.875rem;
+  }
+
+  /* Vista enfocada: la cápsula ocupa toda la pantalla; el resto de la página se oculta. */
+  body.tv1-lock > *:not(main) {
+    display: none !important;
+  }
+  body.tv1-lock .tv1-intro {
+    display: none;
+  }
+  .tv1-banda--enfocada {
+    padding: 0;
+  }
+  .tv1-banda--enfocada .tv1-banda__in {
+    padding: 0;
+  }
+  .tv1-banda--enfocada .tv1-card {
+    border: 0;
+    border-radius: 0;
+    padding: 12px 16px 0;
+    box-shadow: none;
+  }
+  .tv1-banda--enfocada .tv1-capsula h2 {
+    display: none;
+  }
+  .tv1-sheet-top {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 56px;
+    padding: 6px 12px;
+    border-bottom: 1px solid var(--tv1-linea);
+    background: #ffffff;
+    color: var(--tv1-texto);
+  }
+  .tv1-sheet-top b {
+    min-width: 0;
+    overflow: hidden;
+    font-family: var(--font-poppins), Poppins, sans-serif;
+    font-size: 1rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .tv1-volver {
+    flex: none;
+    min-width: 44px;
+    min-height: 44px;
+    border: 1.5px solid #b8c7c3;
+    border-radius: 999px;
+    padding: 8px 14px;
+    background: #ffffff;
+    color: var(--tv1-texto);
+    font:
+      700 0.95rem var(--font-poppins),
+      Poppins,
+      sans-serif;
+    cursor: pointer;
+  }
+
+  /* Conversación a todo el ancho, sin el marco de pantalla de video. */
+  .tv1-pantalla {
+    margin-top: 12px;
+    border: 0;
+    padding: 0;
+    background: transparent;
+  }
+  .tv1-linea .tv1-av {
+    width: 32px;
+    height: 32px;
+  }
+  .tv1-linea__globo {
+    max-width: calc(100% - 40px);
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+  }
+
+  /* Barra de acciones abajo, en la zona del pulgar. */
+  .tv1-banda--enfocada .tv1-acciones--barra {
+    position: sticky;
+    bottom: 0;
+    z-index: 4;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin: 16px -16px 0;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--tv1-linea);
+    background: #ffffff;
+  }
+  .tv1-banda--enfocada .tv1-acciones--barra .tv1-btn {
+    min-height: 50px;
+    padding-inline: 6px;
+    font-size: 0.9rem;
+  }
+  .tv1-banda--enfocada .tv1-fuentes {
+    padding-bottom: 16px;
+  }
+}
+
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .tv1-sobretitulo {
+    font-size: 0.875rem;
+  }
+  .tv1-etiqueta {
+    font-size: 0.875rem;
+  }
+  .tv1-cap small {
+    font-size: 0.875rem;
+  }
+  .tv1-cap__estado {
+    font-size: 0.875rem;
+  }
+  .tv1-tabs li {
+    font-size: 0.875rem;
+  }
+  .tv1-fuentes {
+    font-size: 0.875rem;
+  }
+  .tv1-pantalla__rotulo {
+    font-size: 0.875rem;
+  }
+  .tv1-linea__globo b {
+    font-size: 0.875rem;
+  }
+  .tv1-pasos li {
+    font-size: 0.875rem;
+  }
+}
+
+.tv1-intro__volver {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}

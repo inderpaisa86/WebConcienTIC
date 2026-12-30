@@ -747,3 +747,92 @@
     transform: none;
   }
 }
+
+/* ===== Mobile first: nada se corta a la derecha ===== */
+/* `1fr` equivale a minmax(auto, 1fr): un hijo con texto sin cortes ensancha la columna. */
+@media (max-width: 1000px) {
+  .lab-ac .ac-hero__wrap,
+  .lab-ac .ac-prog {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab-ac .eco-pains,
+  .lab-ac .ac-flow,
+  .lab-ac .ac-fmts,
+  .lab-ac .ac-learn,
+  .lab-ac .ac-eco {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .lab-ac .eco-pains,
+  .lab-ac .ac-flow,
+  .lab-ac .ac-fmts,
+  .lab-ac .ac-learn,
+  .lab-ac .ac-eco {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab-ac .ac-ficha__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab-ac .ac-mods li {
+    grid-template-columns: 34px minmax(0, 1fr);
+  }
+  .lab-ac .ac-ficha__top small,
+  .lab-ac .ac-ficha__arrow i {
+    white-space: normal;
+  }
+}
+@media (max-width: 760px) {
+  .lab-ac .ac-hero__wrap > *,
+  .lab-ac .ac-prog > *,
+  .lab-ac .ac-ficha,
+  .lab-ac .ac-ficha > *,
+  .lab-ac .ac-ficha__grid > * {
+    min-width: 0;
+  }
+  .lab-ac :where(h1, h2, h3, h4, p, li, small, span) {
+    overflow-wrap: anywhere;
+  }
+}
+/* ===== Mobile first: texto mínimo de 14 px (generado) ===== */
+@media (max-width: 759px) {
+  .lab-ac .ac-formats li {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-ficha__top small {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-ficha__grid span {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-ficha__arrow i {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-ficha__note {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-prog__meta span {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-prog__fases span {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-mods__n {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-mods em {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-mods small {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-fmt small {
+    font-size: 0.875rem;
+  }
+  .lab-ac .ac-eco__n {
+    font-size: 0.875rem;
+  }
+  .lab-ac .eco-profile__nota {
+    font-size: 0.875rem;
+  }
+}
